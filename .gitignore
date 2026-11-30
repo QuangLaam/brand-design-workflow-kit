@@ -1,0 +1,11 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor temp files
+*.swp
+*~
