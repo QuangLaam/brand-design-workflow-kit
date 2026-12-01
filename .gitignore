@@ -9,3 +9,7 @@ __pycache__/
 # Editor temp files
 *.swp
 *~
+
+# Keep local brand workspaces untracked (preserve clean template repo)
+projects/*
+!projects/.gitkeep

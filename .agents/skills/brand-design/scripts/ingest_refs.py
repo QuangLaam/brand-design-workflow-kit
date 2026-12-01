@@ -1,0 +1,465 @@
+#!/usr/bin/env python3
+"""Source-agnostic visual reference pre-processor & optional Eagle (.library) importer.
+
+Supports 4 seamless input workflows:
+  1. Raw drop: flat images in <project_dir>/references/raw/ (downscales oversized images).
+  2. Finder/Explorer subfolders & prefixes: raw/star/, raw/wordmark/, raw/symbol/,
+     raw/palette/, raw/surfaces/, raw/benchmarks/, or prefixes star_, 5s_, ns_.
+  3. Plain-text notes: <project_dir>/references/raw/NOTES.md (`- filename: note`) or <stem>.txt.
+  4. Optional Eagle adapter: --from-eagle <path.library> [--eagle-folder <id_or_name>],
+     or automatic lossless merge of existing <project_dir>/references/eagle_source_map.json.
+
+Produces <project_dir>/references/source_manifest.json with canonical fields:
+  user_note, user_stars, user_pinned, user_tags, user_colors, role_hint, source_folders.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+from typing import Any
+
+from PIL import Image
+
+IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}
+RASTER_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+
+STAR_RE = re.compile(r"(?:⭐|north[_-]?star|kim[_-]?ch[ỉi][_-]?nam|5s(?:tar)?|star)", re.IGNORECASE)
+BENCHMARK_RE = re.compile(
+    r"(?:benchmark|competitor|doi[_-]?thu|đối[_-]?thủ|grab(?:food)?|shopeefood|merchant[_-]?list|avatar[_-]?grid|luoi[_-]?danh[_-]?sach|lưới[_-]?danh[_-]?sách|takeaway[_-]?kiosk[_-]?facade|mặt[_-]?tiền[_-]?quầy|guta)",
+    re.IGNORECASE,
+)
+WORDMARK_RE = re.compile(r"(?:wordmark|logotype|typeface|typography|lettering|font|bộ[_-]?chữ|chu[_-]?viet|script)", re.IGNORECASE)
+SYMBOL_RE = re.compile(r"(?:symbol|icon|monogram|badge|seal|mascot|emblem|biểu[_-]?tượng|huy[_-]?hiệu)", re.IGNORECASE)
+PALETTE_RE = re.compile(r"(?:palette|color|colour|craft|texture|swatches|bảng[_-]?màu|giấy|gốm)", re.IGNORECASE)
+SURFACES_RE = re.compile(
+    r"(?:surface|packaging|mockup|cup|bottle|label|sticker|signage|menu|bag|box|booth|ly[_-]?nhựa|tem|nhãn|bao[_-]?bì|biển|túi)",
+    re.IGNORECASE,
+)
+PREFIX_PIN_RE = re.compile(r"^(?:star|5s|5star|ns)[_-]+", re.IGNORECASE)
+NOTES_LINE_RE = re.compile(r"^\s*[-*]\s*`?([^:`\n]+?)`?\s*:\s*(.+?)\s*$")
+
+
+def slugify_name(text: str) -> str:
+    text = text.strip().lower()
+    text = re.sub(r"[^\w\s-]", "", text, flags=re.UNICODE)
+    text = re.sub(r"[-\s]+", "_", text).strip("_")
+    return text[:60] or "ref"
+
+
+def infer_role_hint(*texts: str) -> str:
+    combined = " ".join(t for t in texts if t)
+    if not combined:
+        return "auto"
+    if BENCHMARK_RE.search(combined):
+        return "benchmark"
+    if WORDMARK_RE.search(combined) and not SURFACES_RE.search(combined):
+        return "wordmark"
+    if SYMBOL_RE.search(combined) and not SURFACES_RE.search(combined):
+        return "symbol"
+    if SURFACES_RE.search(combined):
+        return "surfaces"
+    if PALETTE_RE.search(combined):
+        return "palette_craft"
+    if WORDMARK_RE.search(combined):
+        return "wordmark"
+    if SYMBOL_RE.search(combined):
+        return "symbol"
+    return "auto"
+
+
+def normalize_eagle_palettes(palettes: Any) -> list[str]:
+    out: list[str] = []
+    if not isinstance(palettes, list):
+        return out
+    for entry in palettes:
+        if isinstance(entry, str) and entry.startswith("#"):
+            out.append(entry.upper())
+        elif isinstance(entry, dict):
+            col = entry.get("color")
+            if isinstance(col, list) and len(col) >= 3:
+                r, g, b = (max(0, min(255, int(c))) for c in col[:3])
+                out.append(f"#{r:02X}{g:02X}{b:02X}")
+    return out[:6]
+
+
+def flatten_eagle_folders(folders: list[dict[str, Any]], parent_path: str = "") -> dict[str, dict[str, Any]]:
+    mapping: dict[str, dict[str, Any]] = {}
+    for folder in folders or []:
+        fid = str(folder.get("id", ""))
+        name = str(folder.get("name", "")).strip()
+        full_path = f"{parent_path}/{name}" if parent_path else name
+        children = folder.get("children") or []
+        child_map = flatten_eagle_folders(children, full_path)
+        desc_ids = {fid} | set(child_map.keys())
+        mapping[fid] = {
+            "id": fid,
+            "name": name,
+            "path": full_path,
+            "descendants": desc_ids,
+        }
+        mapping.update(child_map)
+    return mapping
+
+
+def downscale_image_if_needed(
+    src: Path, dst: Path, max_dim: int, max_bytes: int, in_place: bool = False
+) -> tuple[int, bool]:
+    """Copy or optimize image so dimensions <= max_dim and size <= max_bytes."""
+    ext = src.suffix.lower()
+    src_size = src.stat().st_size
+
+    if ext not in RASTER_EXTS:
+        if not in_place:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+        return dst.stat().st_size, False
+
+    needs_resize = src_size > max_bytes
+    with Image.open(src) as im:
+        w, h = im.size
+        if max(w, h) > max_dim:
+            needs_resize = True
+
+        if not needs_resize:
+            if not in_place:
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst)
+            return dst.stat().st_size, False
+
+        work = im.copy()
+        if max(work.size) > max_dim:
+            work.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
+
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        save_ext = ext
+        if save_ext in (".jpg", ".jpeg"):
+            if work.mode not in ("RGB", "L"):
+                work = work.convert("RGB")
+            for q in (90, 82, 74):
+                work.save(dst, format="JPEG", quality=q, optimize=True)
+                if dst.stat().st_size <= max_bytes:
+                    break
+        elif save_ext == ".webp":
+            work.save(dst, format="WEBP", quality=86, method=4)
+        else:
+            work.save(dst, format="PNG", optimize=True)
+            if dst.stat().st_size > max_bytes and max(work.size) > 1280:
+                work.thumbnail((1280, 1280), Image.Resampling.LANCZOS)
+                work.save(dst, format="PNG", optimize=True)
+
+    return dst.stat().st_size, True
+
+
+def parse_notes_md(notes_path: Path) -> dict[str, str]:
+    notes: dict[str, str] = {}
+    if not notes_path.exists():
+        return notes
+    for line in notes_path.read_text(encoding="utf-8").splitlines():
+        m = NOTES_LINE_RE.match(line)
+        if not m:
+            continue
+        key = m.group(1).strip().lstrip("./")
+        val = m.group(2).strip()
+        if key and val:
+            notes[key] = val
+            notes[Path(key).name] = val
+            notes[Path(key).stem] = val
+    return notes
+
+
+def load_legacy_eagle_map(ref_dir: Path) -> dict[str, dict[str, Any]]:
+    legacy_path = ref_dir / "eagle_source_map.json"
+    if not legacy_path.exists():
+        return {}
+    try:
+        data = json.loads(legacy_path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    by_name: dict[str, dict[str, Any]] = {}
+    if isinstance(data, list):
+        for item in data:
+            fname = item.get("filename")
+            if fname:
+                by_name[fname] = item
+                by_name[Path(fname).name] = item
+    return by_name
+
+
+def ingest_from_eagle(
+    lib_path: Path,
+    raw_dir: Path,
+    folder_filter: str | None,
+    max_dim: int,
+    max_bytes: int,
+    read_only_raw: bool,
+) -> list[dict[str, Any]]:
+    meta_file = lib_path / "metadata.json"
+    if not meta_file.exists():
+        raise FileNotFoundError(f"Eagle library metadata.json not found in {lib_path}")
+
+    lib_meta = json.loads(meta_file.read_text(encoding="utf-8"))
+    folder_map = flatten_eagle_folders(lib_meta.get("folders", []))
+
+    allowed_folder_ids: set[str] | None = None
+    if folder_filter:
+        allowed_folder_ids = set()
+        flt_low = folder_filter.strip().lower()
+        for fid, finfo in folder_map.items():
+            if fid == folder_filter or flt_low in finfo["name"].lower() or flt_low in finfo["path"].lower():
+                allowed_folder_ids.update(finfo["descendants"])
+        if not allowed_folder_ids:
+            raise ValueError(f"No Eagle folder matched {folder_filter!r} in {lib_path}")
+
+    images_root = lib_path / "images"
+    info_dirs = sorted(p for p in images_root.glob("*.info") if p.is_dir())
+    records: list[dict[str, Any]] = []
+    idx = 0
+
+    for info_dir in info_dirs:
+        imeta_path = info_dir / "metadata.json"
+        if not imeta_path.exists():
+            continue
+        imeta = json.loads(imeta_path.read_text(encoding="utf-8"))
+        if imeta.get("isDeleted"):
+            continue
+
+        item_folders = [str(f) for f in (imeta.get("folders") or [])]
+        if allowed_folder_ids is not None and not any(fid in allowed_folder_ids for fid in item_folders):
+            continue
+
+        ext = "." + str(imeta.get("ext", "")).lstrip(".").lower()
+        if ext not in IMAGE_EXTS:
+            continue
+
+        # Locate actual media file inside *.info/
+        candidates = [
+            p
+            for p in info_dir.iterdir()
+            if p.is_file()
+            and not p.name.endswith("_thumbnail.png")
+            and p.suffix.lower() in IMAGE_EXTS
+        ]
+        if not candidates:
+            continue
+        src_img = candidates[0]
+
+        idx += 1
+        orig_name = str(imeta.get("name") or src_img.stem).strip()
+        out_name = f"ref_{idx:02d}_{slugify_name(orig_name)}{src_img.suffix.lower()}"
+        dst_img = raw_dir / out_name
+
+        if read_only_raw and dst_img.exists():
+            final_bytes = dst_img.stat().st_size
+            resized = False
+        else:
+            final_bytes, resized = downscale_image_if_needed(src_img, dst_img, max_dim, max_bytes, in_place=False)
+
+        folder_names = [folder_map[fid]["name"] for fid in item_folders if fid in folder_map]
+        tags = [str(t) for t in (imeta.get("tags") or [])]
+        star_val = imeta.get("star")
+        user_stars = int(star_val) if isinstance(star_val, (int, float)) and star_val > 0 else None
+        annotation = str(imeta.get("annotation") or "").strip()
+
+        folder_star_hit = any(STAR_RE.search(fn) for fn in folder_names)
+        tag_star_hit = any(STAR_RE.search(t) for t in tags)
+        user_pinned = bool((user_stars is not None and user_stars >= 5) or folder_star_hit or tag_star_hit)
+
+        role_hint = infer_role_hint(" ".join(folder_names), " ".join(tags), orig_name, annotation)
+
+        records.append(
+            {
+                "index": idx,
+                "filename": out_name,
+                "source": "eagle",
+                "source_id": imeta.get("id", info_dir.stem.replace(".info", "")),
+                "original_name": orig_name,
+                "user_stars": user_stars,
+                "user_pinned": user_pinned,
+                "user_note": annotation,
+                "user_tags": tags,
+                "user_colors": normalize_eagle_palettes(imeta.get("palettes")),
+                "source_folders": folder_names,
+                "role_hint": role_hint,
+                "bytes": final_bytes,
+                "resized": resized,
+            }
+        )
+    return records
+
+
+def ingest_local_raw(
+    raw_dir: Path,
+    ref_dir: Path,
+    max_dim: int,
+    max_bytes: int,
+    read_only_raw: bool,
+) -> list[dict[str, Any]]:
+    if not raw_dir.exists():
+        return []
+
+    notes_map = parse_notes_md(raw_dir / "NOTES.md")
+    legacy_eagle = load_legacy_eagle_map(ref_dir)
+
+    img_files = sorted(
+        p
+        for p in raw_dir.rglob("*")
+        if p.is_file()
+        and p.suffix.lower() in IMAGE_EXTS
+        and not p.name.startswith(".")
+    )
+
+    records: list[dict[str, Any]] = []
+    for idx, img_path in enumerate(img_files, 1):
+        rel_path = img_path.relative_to(raw_dir).as_posix()
+        subfolders = list(img_path.relative_to(raw_dir).parts[:-1])
+        folder_text = " ".join(subfolders)
+
+        if read_only_raw:
+            final_bytes = img_path.stat().st_size
+            resized = False
+        else:
+            final_bytes, resized = downscale_image_if_needed(
+                img_path, img_path, max_dim, max_bytes, in_place=True
+            )
+
+        # Look up sidecar .txt or NOTES.md
+        sidecar_txt = img_path.with_suffix(".txt")
+        user_note = ""
+        if sidecar_txt.exists():
+            user_note = sidecar_txt.read_text(encoding="utf-8").strip()
+        elif rel_path in notes_map:
+            user_note = notes_map[rel_path]
+        elif img_path.name in notes_map:
+            user_note = notes_map[img_path.name]
+        elif img_path.stem in notes_map:
+            user_note = notes_map[img_path.stem]
+
+        user_stars: int | None = None
+        user_pinned = bool(STAR_RE.search(folder_text) or PREFIX_PIN_RE.search(img_path.name))
+        if user_pinned:
+            user_stars = 5
+
+        user_tags: list[str] = []
+        user_colors: list[str] = []
+        source_folders = subfolders[:]
+        orig_name = img_path.stem
+        source_kind = "local_raw"
+        source_id = None
+
+        # Merge legacy eagle_source_map.json if present
+        leg = legacy_eagle.get(rel_path) or legacy_eagle.get(img_path.name)
+        if leg:
+            source_kind = "eagle_source_map"
+            source_id = leg.get("eagle_id")
+            orig_name = str(leg.get("original_name") or orig_name)
+            if not user_note:
+                user_note = str(leg.get("eagle_annotation") or "").strip()
+            e_star = leg.get("eagle_star")
+            if isinstance(e_star, (int, float)) and e_star > 0:
+                user_stars = int(e_star)
+            e_folders = [str(f) for f in (leg.get("eagle_folders") or [])]
+            e_tags = [str(t) for t in (leg.get("eagle_tags") or [])]
+            source_folders = e_folders or source_folders
+            user_tags = e_tags
+            user_colors = [str(c) for c in (leg.get("eagle_palettes") or []) if isinstance(c, str)]
+            if (
+                (user_stars is not None and user_stars >= 5)
+                or any(STAR_RE.search(f) for f in e_folders)
+                or any(STAR_RE.search(t) for t in e_tags)
+            ):
+                user_pinned = True
+
+        role_hint = infer_role_hint(folder_text, " ".join(source_folders), " ".join(user_tags), img_path.name, orig_name)
+
+        records.append(
+            {
+                "index": idx,
+                "filename": rel_path,
+                "source": source_kind,
+                **({"source_id": source_id} if source_id else {}),
+                "original_name": orig_name,
+                "user_stars": user_stars,
+                "user_pinned": user_pinned,
+                "user_note": user_note,
+                "user_tags": user_tags,
+                "user_colors": user_colors,
+                "source_folders": source_folders,
+                "role_hint": role_hint,
+                "bytes": final_bytes,
+                "resized": resized,
+            }
+        )
+    return records
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Pre-process local raw references (and optional Eagle .library) into source_manifest.json."
+    )
+    parser.add_argument("project", help="Project path (e.g. ./projects/uminu) or slug")
+    parser.add_argument("--from-eagle", default=None, help="Optional path to Eagle *.library directory")
+    parser.add_argument("--eagle-folder", default=None, help="Optional Eagle folder ID or name filter")
+    parser.add_argument("--max-dim", type=int, default=2048, help="Max width/height for raw image copies (default 2048)")
+    parser.add_argument("--max-bytes", type=int, default=4 * 1024 * 1024, help="Max file size in bytes (default 4MB)")
+    parser.add_argument(
+        "--read-only-raw",
+        action="store_true",
+        help="Do not resize or overwrite files inside references/raw/",
+    )
+    parser.add_argument(
+        "--manifest",
+        default=None,
+        help="Output manifest JSON path (default <project_dir>/references/source_manifest.json)",
+    )
+    args = parser.parse_args()
+
+    proj = Path(args.project)
+    if not proj.exists():
+        repo_proj = Path(__file__).resolve().parents[4] / "projects" / args.project
+        if repo_proj.exists():
+            proj = repo_proj
+    proj = proj.resolve()
+
+    ref_dir = proj / "references"
+    raw_dir = ref_dir / "raw"
+    manifest_path = Path(args.manifest).resolve() if args.manifest else (ref_dir / "source_manifest.json")
+
+    if args.from_eagle:
+        lib_path = Path(args.from_eagle).expanduser().resolve()
+        records = ingest_from_eagle(
+            lib_path=lib_path,
+            raw_dir=raw_dir,
+            folder_filter=args.eagle_folder,
+            max_dim=args.max_dim,
+            max_bytes=args.max_bytes,
+            read_only_raw=args.read_only_raw,
+        )
+    else:
+        records = ingest_local_raw(
+            raw_dir=raw_dir,
+            ref_dir=ref_dir,
+            max_dim=args.max_dim,
+            max_bytes=args.max_bytes,
+            read_only_raw=args.read_only_raw,
+        )
+
+    manifest_path.parent.mkdir(parents=True, exist_ok=True)
+    manifest_path.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    pinned_cnt = sum(1 for r in records if r.get("user_pinned"))
+    notes_cnt = sum(1 for r in records if r.get("user_note"))
+    resized_cnt = sum(1 for r in records if r.get("resized"))
+    print(
+        f"[✓] Ingested {len(records)} references ({pinned_cnt} pinned, {notes_cnt} with user notes, "
+        f"{resized_cnt} optimized) -> {manifest_path}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
