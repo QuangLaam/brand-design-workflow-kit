@@ -1,5 +1,9 @@
 # Brand Design Workflow Kit (Art Director Brain + Surface Production Engine)
 
+[![Kit Engine CI](https://github.com/QuangLaam/brand-design-workflow-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/QuangLaam/brand-design-workflow-kit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Python 3.10+ | stdlib + Pillow](https://img.shields.io/badge/Python-3.10%2B%20%7C%20stdlib%20%2B%20Pillow-3776AB.svg)](#testing-contributing--license)
+
 A hard-gated **AI Agent Brand Identity Workflow Kit** that transforms either a raw moodboard (Finder folders, Pinterest drops, `NOTES.md`, or local `.library` Eagle archives) **or** a zero-moodboard text brief into **taste-matched brand concepts and pure-`<path>` SVG + offline Google Fonts production masters**.
 
 Compatible out of the box with **Google Antigravity**, **Claude Code**, **Cursor**, and any agent supporting `.agents/skills/`.
@@ -117,12 +121,16 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 
 ---
 
-## Testing & Attribution
+## Testing, Contributing & License
 
 Run the full automated verification suite (zero external dependencies beyond Python 3 stdlib + `Pillow`):
 
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+- **Open Source License:** Released freely for personal and commercial use under the [**MIT License**](./LICENSE).
+- **Contribute:** Pull Requests, new surface physics benchmarks, and craft improvements are welcome — see [**CONTRIBUTING.md**](./CONTRIBUTING.md).
+- **Community:** Ask questions or share showcase outputs in [**GitHub Discussions**](https://github.com/QuangLaam/brand-design-workflow-kit/discussions) or report bugs via [**Issues**](https://github.com/QuangLaam/brand-design-workflow-kit/issues).
 
 *Acknowledgments:* Universal logo principles, 8 mark-type frameworks, empirical complexity benchmarks (`1,432`-logo dataset statistics), and 10-dimension peer critique checklists distilled and adapted under MIT License from [`kaankiziltug/logo-design-skill`](https://github.com/kaankiziltug/logo-design-skill), fused with this kit's original **Surface-First Physics**, **Ref-Grounded User Taste Contract**, **Organic Cubic Bézier Tracing**, and **Multilingual Google Fonts Verification**.
