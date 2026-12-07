@@ -82,15 +82,15 @@ Target **Overlay IoU `>= 85%`** and clean survival on the `1-bit` & `avatar40`/`
 
 ### C. Stage 5 Production Audit, Proof Sheet & Offline Font Pack
 1. Derive all approved roster SVGs strictly from `_00_master_lockup.svg` / `/tmp/{sym,wm}.svg`, then move `_00_master_lockup.svg` into `<project_dir>/concepts/_00_master_lockup.svg` (keeping `<g id="submark">` or `<g id="monogram">` for `wordmark_led` micro assets).
-2. Run audit + luminance-aware proof sheet:
+2. Run audit + luminance-aware proof sheet (add `--check-cmyk` for physical print brands and `--cvd-strip` for color-vision accessibility verification):
    ```bash
    python3 .agents/skills/brand-design/scripts/verify_svg_suite.py audit \
-     <project_dir>/deliverables/logo-svg --style <geometric|organic> --strict-warn
+     <project_dir>/deliverables/logo-svg --style <geometric|organic> --check-cmyk --strict-warn
    python3 .agents/skills/brand-design/scripts/verify_svg_suite.py render-proof \
      <project_dir>/deliverables/logo-svg --light-bg "#F5EFE0" --dark-bg "#1E1712" \
-     --out <project_dir>/deliverables/logo-svg/_preview_all_variants.png
+     --cvd-strip --out <project_dir>/deliverables/logo-svg/_preview_all_variants.png
    ```
-3. Inspect `_preview_all_variants.png` via `read_file` (zero invisible dark-on-dark or light-on-light cards).
+3. Inspect `_preview_all_variants.png` via `read_file` (zero invisible dark-on-dark or light-on-light cards, legible CVD strip).
 4. Bundle verified offline Google Fonts + CSS tokens + `.zip`:
    ```bash
    python3 .agents/skills/brand-design/scripts/package_google_fonts.py \
@@ -98,4 +98,12 @@ Target **Overlay IoU `>= 85%`** and clean survival on the `1-bit` & `avatar40`/`
      --out <project_dir>/deliverables/fonts \
      --font "display=<Family>:600,700" --font "sans=<Family>:400,500,600" --zip
    ```
-5. Write complete HEX/CMYK/Substrate/Typography usage handoff in `<project_dir>/deliverables/README.md`.
+5. *(Optional Design-System Handoff)* Export machine-readable W3C DTCG tokens (`tokens/brand-tokens.json`), `tokens/tokens.css`, and `DESIGN.md`:
+   ```bash
+   python3 .agents/skills/brand-design/scripts/export_brand_tokens.py \
+     --brand "<BrandName>" --brief <project_dir>/BRIEF.md \
+     --svg-dir <project_dir>/deliverables/logo-svg \
+     --font "display=<Family>:600,700" --font "sans=<Family>:400,500,600" \
+     --radius-style <sharp|soft|pill> --out <project_dir>/deliverables
+   ```
+6. Write complete HEX/CMYK/Substrate/Typography usage handoff in `<project_dir>/deliverables/README.md`.

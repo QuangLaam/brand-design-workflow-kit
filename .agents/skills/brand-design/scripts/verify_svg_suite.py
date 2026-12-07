@@ -561,8 +561,65 @@ def _is_symbol_like_id(gid: str) -> bool:
     return any(tok in low for tok in ("symbol", "submark", "monogram"))
 
 
+def is_out_of_cmyk_gamut(hx: str) -> bool:
+    """Flag saturated screen-only sRGB hues (neon greens, electric cyans/blues, vivid magentas) that dull in CMYK."""
+    r, g, b = (c / 255.0 for c in hex_to_rgb(hx))
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    hue_deg = h * 360.0
+    if s < 0.78 or v < 0.72:
+        return False
+    if 85.0 <= hue_deg <= 255.0 and s >= 0.80 and v >= 0.78:
+        return True
+    if 285.0 <= hue_deg <= 335.0 and s >= 0.85 and v >= 0.82:
+        return True
+    return False
+
+
+# Machado et al. (2009) severity 1.0 linear-sRGB simulation matrices for CVD checks
+_CVD_MATRICES: dict[str, tuple[tuple[float, float, float], ...]] = {
+    "deuteranopia": (
+        (0.367322, 0.860646, -0.227968),
+        (0.280085, 0.672501, 0.047413),
+        (-0.011820, 0.042940, 0.968881),
+    ),
+    "protanopia": (
+        (0.152286, 1.052583, -0.204868),
+        (0.114503, 0.786281, 0.099216),
+        (-0.003882, -0.048116, 1.051998),
+    ),
+}
+
+
+def simulate_cvd_image(rgb_img: Image.Image, kind: str) -> Image.Image:
+    """Simulate deuteranopia or protanopia on an RGB Pillow image using Machado (2009) matrices."""
+    mat = _CVD_MATRICES[kind]
+    srgb_to_lin = [
+        (i / 255.0) / 12.92 if (i / 255.0) <= 0.04045 else ((i / 255.0 + 0.055) / 1.055) ** 2.4
+        for i in range(256)
+    ]
+
+    def _lin_to_u8(val: float) -> int:
+        clamped = max(0.0, min(1.0, val))
+        s = clamped * 12.92 if clamped <= 0.0031308 else 1.055 * (clamped ** (1.0 / 2.4)) - 0.055
+        return max(0, min(255, round(s * 255.0)))
+
+    src = rgb_img.convert("RGB")
+    pix = list(getattr(src, "get_flattened_data", src.getdata)())
+    m0, m1, m2 = mat
+    out_pix = []
+    for r, g, b in pix:
+        lr, lg, lb = srgb_to_lin[r], srgb_to_lin[g], srgb_to_lin[b]
+        nr = m0[0] * lr + m0[1] * lg + m0[2] * lb
+        ng = m1[0] * lr + m1[1] * lg + m1[2] * lb
+        nb = m2[0] * lr + m2[1] * lg + m2[2] * lb
+        out_pix.append((_lin_to_u8(nr), _lin_to_u8(ng), _lin_to_u8(nb)))
+    out = Image.new("RGB", src.size)
+    out.putdata(out_pix)
+    return out
+
+
 def audit_single_svg(
-    svg_path: Path, style: str = "geometric", bg: str | None = None
+    svg_path: Path, style: str = "geometric", bg: str | None = None, check_cmyk: bool = False
 ) -> tuple[list[str], list[str]]:
     """Return (hard_errors, warnings) for one SVG file."""
     hard_errors: list[str] = []
@@ -835,6 +892,14 @@ def audit_single_svg(
             f"{svg_path.name} [complexity]: symbol={sym_anchors} anchors/{sym_shapes} shapes, "
             f"{len(non_muted_colors)} active color(s) (target <={anchor_cap} anchors, <={shape_cap} shapes, <=6 colors)."
         )
+
+    if check_cmyk:
+        gamut_hits = [c for c in sorted(non_muted_colors) if is_out_of_cmyk_gamut(c)]
+        if gamut_hits:
+            warnings.append(
+                f"{svg_path.name} [cmyk-gamut]: Vivid sRGB ink(s) may dull noticeably in CMYK print "
+                f"(verify Pantone/press proof): {', '.join(gamut_hits)}"
+            )
 
     return hard_errors, warnings
 
@@ -1274,7 +1339,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
     all_errors: list[str] = []
     all_warnings: list[str] = []
     for f in files:
-        errs, warns = audit_single_svg(f, style=args.style, bg=args.bg)
+        errs, warns = audit_single_svg(f, style=args.style, bg=args.bg, check_cmyk=getattr(args, "check_cmyk", False))
         all_errors.extend(errs)
         all_warnings.extend(warns)
 
@@ -1837,6 +1902,29 @@ def cmd_render_proof(args: argparse.Namespace) -> int:
             else:
                 paste_centered(canvas, fit_into_box(img, card_w - 64, card_h - 64), x0 + 32, y0 + 42, card_w - 64, card_h - 54)
 
+    if getattr(args, "cvd_strip", False):
+        strip_h = 270
+        body_snap = canvas.crop((0, header_h, canvas_w, canvas_h))
+        thumb_w = (canvas_w - pad * 4) // 3
+        thumb_h = strip_h - 70
+        norm_thumb = fit_into_box(body_snap, thumb_w - 16, thumb_h)
+        deut_thumb = simulate_cvd_image(norm_thumb, "deuteranopia")
+        prot_thumb = simulate_cvd_image(norm_thumb, "protanopia")
+
+        extended = Image.new("RGB", (canvas_w, canvas_h + strip_h), "#16191F")
+        extended.paste(canvas, (0, 0))
+        edraw = ImageDraw.Draw(extended)
+        sy0 = canvas_h + 4
+        edraw.text((pad, sy0), "COLOR-VISION DEFICIENCY CHECK (MACHADO 2009 SIMULATION)", fill="#F5F3EE", font=font_sub)
+        for idx_c, (lbl, im_c) in enumerate(
+            [("Normal Vision", norm_thumb), ("Deuteranopia (Red-Green)", deut_thumb), ("Protanopia (Red-Weak)", prot_thumb)]
+        ):
+            cx = pad + idx_c * (thumb_w + pad)
+            edraw.rounded_rectangle([cx, sy0 + 26, cx + thumb_w, sy0 + strip_h - 18], radius=10, fill="#0F1115", outline="#2D333E", width=2)
+            edraw.text((cx + 12, sy0 + 34), lbl, fill="#9BA3B0", font=font_sub)
+            paste_centered(extended, im_c, cx + 8, sy0 + 54, thumb_w - 16, thumb_h - 14)
+        canvas = extended
+
     out_png.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(out_png)
     print(f"[✓] Rendered composite proof sheet -> {out_png}")
@@ -1851,6 +1939,7 @@ def main() -> int:
     p_audit.add_argument("target", help="Path to logo-svg directory or single .svg file")
     p_audit.add_argument("--style", choices=["geometric", "organic"], default="geometric", help="Symbol style mode")
     p_audit.add_argument("--bg", default=None, help="Optional background HEX to verify >=3:1 WCAG contrast")
+    p_audit.add_argument("--check-cmyk", action="store_true", help="Warn on vivid screen-only sRGB inks outside typical CMYK print gamut")
     p_audit.add_argument("--strict-warn", action="store_true", help="Treat warnings as non-zero exit failures")
 
     p_diff = sub.add_parser("gate4-diff", help="Create side-by-side Concept vs Master SVG diff PNG")
@@ -1885,6 +1974,11 @@ def main() -> int:
     p_proof.add_argument("--out", required=True, help="Output PNG path")
     p_proof.add_argument("--dark-bg", default="#0B0D10")
     p_proof.add_argument("--light-bg", default="#F5F3EE")
+    p_proof.add_argument(
+        "--cvd-strip",
+        action="store_true",
+        help="Append a Deuteranopia/Protanopia (Machado 2009) simulation strip at the bottom of the proof sheet",
+    )
 
     args = parser.parse_args()
     if args.cmd == "audit":

@@ -61,6 +61,13 @@ Inspect `_peer_taste_sheet_<track>.png` with `read_file` and ruthlessly audit ev
 | **9. Tone, Voice & Cultural Read** | Matches `3–5` brief adjectives AND reads right in the local target culture? | Cold corporate look for playful F&B, OR unintended local silhouette misread in `1-bit` (e.g. wide shallow bowl `W:H > 1.6` reading as dinner *"chén cơm"* in Vietnam) |
 | **10. Longevity & System Fit** | Will it anchor Stage 3B cups/signage/UI without visual clash? | Relies on transient filter/shadow tricks |
 
+### Independent Blind-Critic Pass (Separation of Duties)
+When your runtime supports read-only subagents, do **not** let the same prompt-authoring context grade its own Gate 3A / Gate 4 outputs alone. Spawn an independent read-only critic subagent given **only**:
+1. Section 2 (`User Taste Contract` + `First Principle`) of `<project_dir>/BRIEF.md`, and
+2. The rendered `_peer_taste_sheet*.png` (Stage 3A) or `_gate4_concept_vs_master.png` (Stage 4) — **omitting** the generator's prompt rationale.
+
+Require a concise 10-Dimension scorecard ending with an explicit verdict: **`PASS`** (ready to present to user), **`REVISE`** (fix named defects before stopping at gate), or **`REFUSE`** (missing/unreadable visual evidence — never treat refusal as pass).
+
 ### Quick Diagnosis & Regeneration Fixes
 - **Reads like stock clip-art next to `5★` Anchor?** Strip 1 element (enforce Restraint Budget `<= 2` moves), break bilateral symmetry explicitly, pass ONLY crisp mark/wordmark crops (`<= 3` in `ImagePaths`), and specify the 6-Point Micro-Grammar angles/weights.
 - **Sausage script / wrong `i` dots?** Re-crop anchor letterform to exclude neighbors/watermarks via `stage_clean_refs.py`, restate exact angle (`e.g., 16° italic wave`), thick-to-thin modulation, and explicit `Character & Dot-Count Lock`.

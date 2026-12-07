@@ -97,7 +97,7 @@ Load **ONLY** the specific reference file(s) required for the active stage—nev
      --micro-mode <avatar40|favicon16> \
      --out <project_dir>/concepts/_peer_taste_sheet.png
    ```
-   Inspect `_peer_taste_sheet.png` via `read_file` and score against the **10-Dimension Critique & Taste Contract Table** in [04_surface_physics_and_peer_critique.md](./references/04_surface_physics_and_peer_critique.md). Reject and regenerate any draft showing stock clip-art symmetry, sausage lettering, dot errors, or `Personal Anti-Taste` breaches *before* presenting to the user.
+   Inspect `_peer_taste_sheet.png` via `read_file` and run the **Independent Blind-Critic Pass** (`PASS | REVISE | REFUSE`) against the **10-Dimension Critique & Taste Contract Table** in [04_surface_physics_and_peer_critique.md](./references/04_surface_physics_and_peer_critique.md) (passing only `BRIEF.md` Taste Contract + `_peer_taste_sheet.png`, never the generator's prompt rationale). Reject and regenerate any draft showing stock clip-art symmetry, sausage lettering, dot errors, or `Personal Anti-Taste` breaches *before* presenting to the user.
 6. **🛑 Gate 3A (Turn Stop):** Present `_peer_taste_sheet.png` + concise 1-sentence idea comparisons, wait for selection/refinement, then crop clean 2D masters into `<project_dir>/concepts/_locked_3a/` (`locked_wordmark.png`, plus `locked_symbol.png` or `locked_avatar_submark.png` per architecture) and set `Gate 3A = APPROVED`.
 
 ---
@@ -131,4 +131,4 @@ Follow exact CLI recipes and optical checks in [05_optical_and_svg_production.md
    - **🛑 Gate 4 (Turn Stop):** Present `_gate4_concept_vs_master.png` for explicit user approval before multiplying variants.
 2. **Stage 5 (`gate_check.py <project_dir> --stage 5`):**
    - Derive all surface-mapped `.svg` variants strictly from master geometry (using `<g id="submark">` or `<g id="monogram">` for `wordmark_led` square tiles; archiving `_00_master_lockup.svg` into `<project_dir>/concepts/`).
-   - Run `verify_svg_suite.py audit --style <geometric|organic> --strict-warn` and `verify_svg_suite.py render-proof`, inspect `_preview_all_variants.png` via `read_file`, package verified offline fonts via `package_google_fonts.py --brief <project_dir>/BRIEF.md --zip`, and write `<project_dir>/deliverables/README.md`.
+   - Run `verify_svg_suite.py audit --style <geometric|organic> --check-cmyk --strict-warn` and `verify_svg_suite.py render-proof --cvd-strip`, inspect `_preview_all_variants.png` via `read_file`, package verified offline fonts via `package_google_fonts.py --brief <project_dir>/BRIEF.md --zip`, optionally export W3C DTCG `tokens/brand-tokens.json` + `tokens/tokens.css` + `DESIGN.md` via `export_brand_tokens.py`, and write `<project_dir>/deliverables/README.md`.
