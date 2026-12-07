@@ -1,0 +1,13 @@
+{
+  "concept": "board_2_amber_surface_proof.png",
+  "concept_sha256": "840d01506316aed4ee5cc35ffa678d7a063de5dad485f816e1db774223572ee6",
+  "master_svg": "_00_master_lockup.svg",
+  "master_svg_sha256": "18298e6cacff58b74c2bb9f2d0cb305a187fa37a6b61ec8cbfd834103ee8cb6d",
+  "style": "geometric",
+  "micro_mode": "favicon16",
+  "iou_pct": 93.96,
+  "min_iou": 85.0,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "passed": true
+}
