@@ -65,8 +65,9 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 | [`verify_google_fonts.py`](./.agents/skills/brand-design/scripts/verify_google_fonts.py) | Verifies required language subsets (`--brief` auto-inferred, e.g. `latin` or `vietnamese`) & static `glyf` TTF availability *before* Stage 3B proposals |
 | [`font_to_svg_path.py`](./.agents/skills/brand-design/scripts/font_to_svg_path.py) | Zero-dependency TrueType + OpenType `GPOS` kerning extractor → pure-`<path>` glyph outlines |
 | [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, or omit `--symbol-svg` for `wordmark_led`) |
-| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), and luminance-aware `render-proof` |
+| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`, `--check-cmyk`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), and luminance-aware `render-proof` (`--cvd-strip`) |
 | [`package_google_fonts.py`](./.agents/skills/brand-design/scripts/package_google_fonts.py) | Bundles offline `.ttf`, `OFL.txt`, `.woff2`, `fonts.css`, and client-ready `.zip` |
+| [`export_brand_tokens.py`](./.agents/skills/brand-design/scripts/export_brand_tokens.py) | Emits Stage 5 W3C DTCG `tokens/brand-tokens.json`, `tokens/tokens.css`, and Google Labs `DESIGN.md` for downstream UI/Figma handoff |
 
 ---
 
