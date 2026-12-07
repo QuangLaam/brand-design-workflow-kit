@@ -24,11 +24,11 @@ After running `ingest_refs.py` and `build_moodboard.py`, read `<project_dir>/ref
      - *(c) User authorizes Agent Supplemental Search* (`5–8` vetted candidates from reputable design archives anchored strictly to the initial refs' taste DNA, recorded in `supplemental_sources.json` and promoted to `00_north_star/` only after user review).
 
 ### Mode B — Zero-Moodboard Fast Discovery (When `Gate 1 = SKIPPED`)
-Ask at most **5 concise questions** at Stage 2 start (or confirm stated assumptions against Section 1 of `BRIEF.md`):
+Ask at most **5 concise questions** at Stage 2 start (or confirm stated assumptions against Section 1 of `BRIEF.md`) so the **User Taste Contract** is locked alongside Stage 2 framing before `gate_check.py --stage 3a`:
 1. **Exact Name & Casing** (`uminu`, `Kestrel`, spacing, tagline).
 2. **Primary Audience & Surfaces** (who must notice/trust it, and where it must survive).
-3. **`3–5` Brand Adjectives** (the single highest-leverage input for visual form, e.g., *warm, unpretentious, sharp, tactile*).
-4. **Competitors & Clichés to Avoid** (plus any real-world marks admired and *why*).
+3. **`3–5` Brand Adjectives & Selected Aesthetic Lane** (e.g., *warm, unpretentious, sharp, tactile* → `geometric_minimal` | `papercut_craft` | `fluid_ink_clay` | `woodcut_editorial`).
+4. **Mark Architecture, Exemplary Archetype & Personal Anti-Taste** (lock `wordmark_led | combination | integrated`, pick `1–2` named exemplary archetypes from `02_exemplary_patterns_and_wit.md` as the Hero Taste Anchor bar, and name explicit clichés/motifs to veto).
 5. **Hard Constraints** (target languages/subsets, physical substrates, colors to keep/ban).
 
 ---

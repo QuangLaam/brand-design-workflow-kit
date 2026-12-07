@@ -195,6 +195,23 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
                 else "Complete Stage 1 and obtain user confirmation at Gate 1 before starting Stage 2."
             )
             errors.append(f"Gate 1 is {g1} (expected APPROVED or SKIPPED). {hint}")
+        elif g1 == "SKIPPED":
+            raw_dir = project_dir / "references" / "raw"
+            raw_count = (
+                sum(
+                    1
+                    for p in raw_dir.rglob("*")
+                    if p.is_file() and p.suffix.lower() in IMAGE_EXTS | {".gif", ".svg"}
+                )
+                if raw_dir.exists()
+                else 0
+            )
+            g1_note = gate_notes.get("Gate 1", "")
+            if raw_count > 0 and not re.search(r"(zero[- ]?moodboard|ignore[- ]?raw|skip[- ]?raw)", g1_note, re.IGNORECASE):
+                errors.append(
+                    f"Gate 1 is SKIPPED but references/raw/ contains {raw_count} image(s). "
+                    "Complete Stage 1 or note 'zero-moodboard' / 'ignore raw' explicitly in Gate 1 Notes."
+                )
         elif g1 == "APPROVED":
             _check_gate_note_not_placeholder("Gate 1", gate_notes, errors)
             ref_index = project_dir / "references" / "index.json"

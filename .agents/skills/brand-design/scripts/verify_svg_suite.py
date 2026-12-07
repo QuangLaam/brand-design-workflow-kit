@@ -1654,6 +1654,13 @@ def cmd_gate4_diff(args: argparse.Namespace) -> int:
         rasterize_svg(mono_svg, mono_png, width=420)
 
         isolated_symbol = extract_symbol_square_svg(master_svg, sym_svg)
+        submark_arg = getattr(args, "submark_svg", None)
+        sibling_submark = master_svg.with_name("_00_master_submark.svg")
+        if not isolated_symbol:
+            if submark_arg and Path(submark_arg).exists():
+                isolated_symbol = extract_symbol_square_svg(Path(submark_arg), sym_svg)
+            elif sibling_submark.exists():
+                isolated_symbol = extract_symbol_square_svg(sibling_submark, sym_svg)
         icon_src = sym_svg if isolated_symbol else master_svg
         if micro_mode == "avatar40":
             make_ground_adapted_svg(icon_src, sym_dark_svg, "dark", ground_hex_override="#B85D3B", swap_hex_override="#FAF4EC")
@@ -1956,6 +1963,11 @@ def main() -> int:
         choices=["auto", "favicon16", "avatar40"],
         default="auto",
         help="Micro-surface test mode: favicon16 (SaaS) or avatar40 (F&B/Craft circle-crop + ink-spread)",
+    )
+    p_diff.add_argument(
+        "--submark-svg",
+        default=None,
+        help="Optional 1:1 submark/monogram SVG for wordmark_led micro-surface check (auto-detects sibling _00_master_submark.svg)",
     )
     p_diff.add_argument(
         "--min-iou",

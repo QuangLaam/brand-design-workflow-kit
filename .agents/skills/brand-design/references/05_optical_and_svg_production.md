@@ -55,7 +55,7 @@ Plain straight segments tangent to circular `A r r ...` arcs look pinched at the
     --mode mono --fill "#2B1B12" --smoothness 1.25 --group-id wordmark \
     --out /tmp/wm.svg
 
-  # Compose Combination Lockup (or omit --symbol-svg for wordmark_led master)
+  # Compose Combination Lockup (or use --layout wordmark_led + --submark-svg /tmp/sub.svg for wordmark_led masters)
   python3 .agents/skills/brand-design/scripts/trace_organic_svg.py \
     --compose-lockup --symbol-svg /tmp/sym.svg --wordmark-svg /tmp/wm.svg \
     --layout stacked --symbol-scale 0.50 --wordmark-width-ratio 0.90 --gap-ratio 0.06 \

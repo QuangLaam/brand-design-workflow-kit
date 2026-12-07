@@ -204,6 +204,7 @@ def compose_3b_specimen_panel(
     out_path: Path,
     wordmark_path: Path,
     symbol_path: Path | None = None,
+    submark_path: Path | None = None,
     layout: str = "stacked",
     panel_width_ratio: float = 0.45,
     ground_hex: str | None = None,
@@ -235,7 +236,8 @@ def compose_3b_specimen_panel(
     wm_rgba = extract_foreground_rgba(wordmark_path, recolor_hex=wordmark_hex)
     sym_rgba = extract_foreground_rgba(symbol_path, recolor_hex=symbol_hex) if symbol_path else None
 
-    has_footer = bool(swatches) or bool(dark_chip_hex)
+    eff_dark_chip = dark_chip_hex or ("#1E1712" if (submark_path and not symbol_path) else None)
+    has_footer = bool(swatches) or bool(eff_dark_chip)
     hero_y0 = int(round(0.08 * bh)) if has_footer else int(round(0.10 * bh))
     hero_y1 = int(round(0.76 * bh)) if has_footer else int(round(0.90 * bh))
     hero_h = max(1, hero_y1 - hero_y0)
@@ -259,6 +261,7 @@ def compose_3b_specimen_panel(
             "canvas": "1200x440",
             "layout": "wordmark_only",
             "wordmark_width_ratio": round(wm_fit.width / max(1, split_x), 3),
+            **({"submark_mode": True} if submark_path else {}),
         }
     elif layout == "horizontal":
         max_total_w = int(round(split_x * 0.84))
@@ -324,10 +327,10 @@ def compose_3b_specimen_panel(
         pad_side = max(16, int(round(split_x * 0.04)))
         footer_y = int(round(bh * 0.82))
         chip_h = int(round(bh * 0.13))
-        items_cnt = len(sw_list) + (1 if dark_chip_hex else 0)
+        items_cnt = len(sw_list) + (1 if eff_dark_chip else 0)
         gap_f = max(8, int(round(split_x * 0.018)))
         avail_w = split_x - 2 * pad_side - gap_f * max(0, items_cnt - 1)
-        dark_w = int(round(avail_w * 0.30)) if (dark_chip_hex and sw_list) else (avail_w if dark_chip_hex else 0)
+        dark_w = int(round(avail_w * 0.30)) if (eff_dark_chip and sw_list) else (avail_w if eff_dark_chip else 0)
         sw_w = max(24, (avail_w - dark_w) // max(1, len(sw_list))) if sw_list else 0
         f_hex = _load_label_font(max(11, int(round(bh * 0.017))))
 
@@ -349,16 +352,17 @@ def compose_3b_specimen_panel(
             draw.text((cur_x + (sw_w - (tb[2] - tb[0])) // 2, footer_y + chip_h - (tb[3] - tb[1]) - 8), lbl, fill=txt_c, font=f_hex)
             cur_x += sw_w + gap_f
 
-        if dark_chip_hex:
-            d_rgb = parse_hex(dark_chip_hex)
+        if eff_dark_chip:
+            d_rgb = parse_hex(eff_dark_chip)
             draw.rounded_rectangle(
                 [cur_x, footer_y, cur_x + dark_w, footer_y + chip_h],
                 radius=max(6, int(round(chip_h * 0.14))),
                 fill=d_rgb,
             )
             wm_rev = extract_foreground_rgba(wordmark_path, recolor_hex="#FAF7F0")
-            if symbol_path:
-                sym_rev = extract_foreground_rgba(symbol_path, recolor_hex="#FAF7F0")
+            badge_src = symbol_path or submark_path
+            if badge_src:
+                sym_rev = extract_foreground_rgba(badge_src, recolor_hex="#FAF7F0")
                 sr = _fit_box(sym_rev, int(round(dark_w * 0.24)), int(round(chip_h * 0.62)))
                 wr = _fit_box(wm_rev, int(round(dark_w * 0.56)), int(round(chip_h * 0.52)))
                 mgap = max(6, int(round(dark_w * 0.04)))
@@ -434,6 +438,11 @@ def main() -> int:
     parser.add_argument("--compose-3b-panel", default=None, help="Stage 3B 16:9 board PNG to replace left 2D specimen panel deterministically")
     parser.add_argument("--wordmark", default=None, help="Locked Stage 3A wordmark PNG for --compose-3b-panel")
     parser.add_argument("--symbol", default=None, help="Optional locked Stage 3A symbol PNG for --compose-3b-panel")
+    parser.add_argument(
+        "--submark",
+        default=None,
+        help="Optional locked Stage 3A 1:1 submark/monogram PNG for wordmark_led footer chip",
+    )
     parser.add_argument("--layout", choices=["stacked", "horizontal"], default="stacked", help="2D lockup layout for --compose-3b-panel")
     parser.add_argument("--panel-width-ratio", type=float, default=0.45, help="Left specimen panel width ratio (default 0.45)")
     parser.add_argument("--ground-hex", default=None, help="Optional solid left panel ground HEX (default: sample board top-left)")
@@ -456,6 +465,7 @@ def main() -> int:
             out_path=out_p,
             wordmark_path=Path(args.wordmark).resolve(),
             symbol_path=Path(args.symbol).resolve() if args.symbol else None,
+            submark_path=Path(args.submark).resolve() if args.submark else None,
             layout=args.layout,
             panel_width_ratio=args.panel_width_ratio,
             ground_hex=args.ground_hex,
