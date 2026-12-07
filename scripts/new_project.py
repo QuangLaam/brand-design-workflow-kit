@@ -46,8 +46,18 @@ def main() -> int:
         print(f"Error: Template not found at {TEMPLATE_PATH}", file=sys.stderr)
         return 1
 
-    slug = normalize_slug(args.slug)
+    try:
+        slug = normalize_slug(args.slug)
+    except ValueError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
     project_dir = PROJECTS_DIR / slug
+    try:
+        project_dir.resolve().relative_to(PROJECTS_DIR.resolve())
+    except (OSError, ValueError):
+        print(f"Error: Project path escapes projects/ directory: {project_dir}", file=sys.stderr)
+        return 1
     brief_path = project_dir / "BRIEF.md"
 
     if brief_path.exists() and not args.force:
@@ -71,7 +81,9 @@ def main() -> int:
 
     content = TEMPLATE_PATH.read_text(encoding="utf-8")
     if args.name:
-        content = content.replace("<e.g., Kestrel / Lumina / Verve>", args.name.strip())
+        clean_name = " ".join(args.name.replace("\r", " ").replace("\n", " ").replace("|", "/").replace("`", "").split())
+        if clean_name:
+            content = content.replace("<e.g., Kestrel / Lumina / Verve>", clean_name)
     brief_path.write_text(content, encoding="utf-8")
 
     rel_project = project_dir.relative_to(REPO_ROOT).as_posix()
@@ -90,7 +102,7 @@ def main() -> int:
 Next steps (5-Gate Unified `brand-design` Workflow: Gate 1 -> Gate 2 -> Gate 3A -> Gate 3B -> Gate 4):
 1. [Moodboard Mode] Drop 15–50 inspiration images into {rel_project}/references/raw/
    (Optional: organize into raw/star/, raw/wordmark/, raw/symbol/, raw/surfaces/ + raw/NOTES.md,
-    or import from Eagle via .agents/skills/brand-design/scripts/ingest_refs.py --from-eagle <path.library>)
+    or import from Eagle via python3 .agents/skills/brand-design/scripts/ingest_refs.py {rel_project} --from-eagle <path.library>)
    *(Zero-Moodboard Mode: leave references/raw/ empty and tell the agent to start at Stage 2 Discovery.)*
 2. Fill in Section 1 of {rel_project}/BRIEF.md
 3. Start in your AI agent (stops at Gate 1 for the Ref-Grounded Taste Interview before Stage 2):

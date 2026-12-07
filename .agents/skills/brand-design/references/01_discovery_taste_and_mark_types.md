@@ -9,7 +9,7 @@
 ### Mode A — Ref-Grounded Taste Interview (When `references/raw/` has images)
 Never passively summarize references and force every brand into one generic `Combination Mark`. Real moodboards almost always mix conflicting structures (e.g., standalone wordmarks like `#09`, integrated letterforms like `#24`/`#08`, and symbol+text badges like `#10`/`#22`) and multiple `aesthetic_lane` clusters.
 
-After running `ingest_refs.py` and `build_moodboard.py`, read `references/north_star_digest.md`'s **`Gate 1 Taste & Architecture Signals`** and interview the user in `3–5` crisp multiple-choice questions (referencing exact `#ID` numbers) at **Gate 1** to lock the **5-Axis User Taste Contract**:
+After running `ingest_refs.py` and `build_moodboard.py`, read `<project_dir>/references/north_star_digest.md`'s **`Gate 1 Taste & Architecture Signals`** and interview the user in `3–5` crisp multiple-choice questions (referencing exact `#ID` numbers) at **Gate 1** to lock the **5-Axis User Taste Contract**:
 1. **Confirm `Mark Architecture`:** Does the user want **`wordmark_led`**, **`combination`**, or **`integrated`** (or exploratory contrast in Stage 3A)?
 2. **Confirm `Hero Taste Anchors` (`1–2` `#ID`s):** Which `1–2` `5★` benchmark images set the non-negotiable aesthetic bar (e.g., `#13` / `#14` restraint & craft quality)?
 3. **Confirm `Selected Aesthetic Lane(s)`:** Should Stage 3A go **Convergent** (deepen 1 chosen lane + `1` controlled Challenger) or **Divergent** (dedicate each Stage 3A option exclusively to 1 isolated lane — never averaging lanes)?

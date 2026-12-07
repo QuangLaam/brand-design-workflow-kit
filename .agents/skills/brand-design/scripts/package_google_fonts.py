@@ -116,18 +116,23 @@ def download_desktop_from_github(
                 static_items = json.loads(
                     http_get(static_dir["url"], user_agent=BASIC_UA).decode("utf-8")
                 )
-                ttf_items = [
-                    item
-                    for item in static_items
-                    if item.get("type") == "file"
-                    and item.get("name", "").lower().endswith((".ttf", ".otf"))
-                    and item.get("download_url")
-                ]
+                if isinstance(static_items, list):
+                    ttf_items = [
+                        item
+                        for item in static_items
+                        if isinstance(item, dict)
+                        and item.get("type") == "file"
+                        and item.get("name", "").lower().endswith((".ttf", ".otf"))
+                        and item.get("download_url")
+                    ]
 
         for item in ttf_items:
+            raw_name = str(item.get("name") or "")
+            if not raw_name or Path(raw_name).name != raw_name or "/" in raw_name or "\\" in raw_name or ".." in raw_name:
+                raise ValueError(f"Unsafe font filename from upstream API: {raw_name!r}")
             raw = http_get(item["download_url"], user_agent=BASIC_UA)
-            validate_magic(raw, TTF_MAGICS, item["name"])
-            out_path = dest_dir / item["name"]
+            validate_magic(raw, TTF_MAGICS, raw_name)
+            out_path = dest_dir / raw_name
             out_path.write_bytes(raw)
             downloaded.append(out_path)
 
@@ -410,15 +415,22 @@ def create_zip_archive(out_dir: Path, zip_path: Path, root_folder: str) -> None:
             zf.write(file_path, arcname.as_posix())
 
 
+def _strip_template_placeholders(text: str) -> str:
+    """Remove unfilled BRIEF.template.md example/pending markers before subset matching."""
+    cleaned = re.sub(r"\*\(Pending\b[^)]*\)\*", "", text, flags=re.IGNORECASE)
+    cleaned = re.sub(r"<e\.g\.,[^>]*>", "", cleaned, flags=re.IGNORECASE)
+    return cleaned
+
+
 def infer_subsets_from_brief(brief_path: Path) -> list[str]:
     """Infer required Google Fonts subsets from Target Languages / Typography lines in BRIEF.md."""
     text = brief_path.read_text(encoding="utf-8")
     relevant_lines = [
-        line
+        _strip_template_placeholders(line)
         for line in text.splitlines()
         if re.search(r"(Target Languages|Typography|Script Constraints|Wordmark Mode)", line, re.IGNORECASE)
     ]
-    hay = "\n".join(relevant_lines) if relevant_lines else text
+    hay = "\n".join(relevant_lines) if relevant_lines else _strip_template_placeholders(text)
     hay_l = hay.lower()
 
     subsets = ["latin"]

@@ -17,13 +17,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import shutil
 import sys
+import tempfile
 from pathlib import Path
 from typing import Any
 
-from PIL import Image
+from PIL import Image, ImageOps, UnidentifiedImageError
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}
 RASTER_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
@@ -44,6 +46,33 @@ PREFIX_PIN_RE = re.compile(r"^(?:star|5s|5star|ns)[_-]+", re.IGNORECASE)
 NOTES_LINE_RE = re.compile(r"^\s*[-*]\s*`?([^:`\n]+?)`?\s*:\s*(.+?)\s*$")
 
 
+def _is_within_dir(path: Path, root: Path) -> bool:
+    """Return True if resolved path stays inside resolved root directory."""
+    try:
+        path.resolve().relative_to(root.resolve())
+        return True
+    except (OSError, ValueError):
+        return False
+
+
+def _validate_raster_image(path: Path) -> bool:
+    """Return True if raster file opens as a valid Pillow image (non-empty)."""
+    if path.suffix.lower() not in RASTER_EXTS:
+        return path.stat().st_size > 0
+    try:
+        with Image.open(path) as im:
+            im.verify()
+        return True
+    except (UnidentifiedImageError, OSError, ValueError):
+        return False
+
+
+def _find_projects_root() -> Path:
+    """Walk upward from script directory to locate a workspace projects/ root."""
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "projects").is_dir():
+            return parent / "projects"
+    return Path.cwd() / "projects"
 def slugify_name(text: str) -> str:
     text = text.strip().lower()
     text = re.sub(r"[^\w\s-]", "", text, flags=re.UNICODE)
@@ -121,6 +150,7 @@ def downscale_image_if_needed(
 
     needs_resize = src_size > max_bytes
     with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im)
         w, h = im.size
         if max(w, h) > max_dim:
             needs_resize = True
@@ -132,25 +162,38 @@ def downscale_image_if_needed(
             return dst.stat().st_size, False
 
         work = im.copy()
-        if max(work.size) > max_dim:
-            work.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
 
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        save_ext = ext
+    if max(work.size) > max_dim:
+        work.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
+
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    save_ext = ext
+    fd, tmp_name = tempfile.mkstemp(prefix=".ingest_", suffix=save_ext, dir=dst.parent)
+    os.close(fd)
+    tmp_path = Path(tmp_name)
+    try:
         if save_ext in (".jpg", ".jpeg"):
             if work.mode not in ("RGB", "L"):
                 work = work.convert("RGB")
             for q in (90, 82, 74):
-                work.save(dst, format="JPEG", quality=q, optimize=True)
-                if dst.stat().st_size <= max_bytes:
+                work.save(tmp_path, format="JPEG", quality=q, optimize=True)
+                if tmp_path.stat().st_size <= max_bytes:
                     break
         elif save_ext == ".webp":
-            work.save(dst, format="WEBP", quality=86, method=4)
+            if work.mode not in ("RGB", "RGBA", "L"):
+                work = work.convert("RGBA" if "A" in work.mode else "RGB")
+            work.save(tmp_path, format="WEBP", quality=86, method=4)
         else:
-            work.save(dst, format="PNG", optimize=True)
-            if dst.stat().st_size > max_bytes and max(work.size) > 1280:
+            if work.mode not in ("RGB", "RGBA", "L", "LA", "P", "1"):
+                work = work.convert("RGB")
+            work.save(tmp_path, format="PNG", optimize=True)
+            if tmp_path.stat().st_size > max_bytes and max(work.size) > 1280:
                 work.thumbnail((1280, 1280), Image.Resampling.LANCZOS)
-                work.save(dst, format="PNG", optimize=True)
+                work.save(tmp_path, format="PNG", optimize=True)
+        os.replace(tmp_path, dst)
+    except Exception:
+        tmp_path.unlink(missing_ok=True)
+        raise
 
     return dst.stat().st_size, True
 
@@ -314,7 +357,26 @@ def ingest_local_raw(
     )
 
     records: list[dict[str, Any]] = []
-    for idx, img_path in enumerate(img_files, 1):
+    skipped_unsafe = 0
+    skipped_corrupt = 0
+    idx = 0
+    for img_path in img_files:
+        if not _is_within_dir(img_path, raw_dir):
+            skipped_unsafe += 1
+            print(
+                f"[WARN] Skipping reference outside raw/ (symlink escape): {img_path.name}",
+                file=sys.stderr,
+            )
+            continue
+        if not _validate_raster_image(img_path):
+            skipped_corrupt += 1
+            print(
+                f"[WARN] Skipping corrupt or unreadable image: {img_path.relative_to(raw_dir).as_posix()}",
+                file=sys.stderr,
+            )
+            continue
+
+        idx += 1
         rel_path = img_path.relative_to(raw_dir).as_posix()
         subfolders = list(img_path.relative_to(raw_dir).parts[:-1])
         folder_text = " ".join(subfolders)
@@ -327,10 +389,10 @@ def ingest_local_raw(
                 img_path, img_path, max_dim, max_bytes, in_place=True
             )
 
-        # Look up sidecar .txt or NOTES.md
+        # Look up sidecar .txt or NOTES.md (keep sidecar confined inside raw_dir)
         sidecar_txt = img_path.with_suffix(".txt")
         user_note = ""
-        if sidecar_txt.exists():
+        if sidecar_txt.exists() and _is_within_dir(sidecar_txt, raw_dir):
             user_note = sidecar_txt.read_text(encoding="utf-8").strip()
         elif rel_path in notes_map:
             user_note = notes_map[rel_path]
@@ -394,6 +456,11 @@ def ingest_local_raw(
                 "resized": resized,
             }
         )
+    if skipped_unsafe or skipped_corrupt:
+        print(
+            f"[WARN] Ingest summary: {len(records)} accepted, {skipped_unsafe} unsafe skipped, {skipped_corrupt} corrupt skipped.",
+            file=sys.stderr,
+        )
     return records
 
 
@@ -420,7 +487,7 @@ def main() -> int:
 
     proj = Path(args.project)
     if not proj.exists():
-        repo_proj = Path(__file__).resolve().parents[4] / "projects" / args.project
+        repo_proj = _find_projects_root() / args.project
         if repo_proj.exists():
             proj = repo_proj
     proj = proj.resolve()

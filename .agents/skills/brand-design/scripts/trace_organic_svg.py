@@ -767,17 +767,33 @@ def extract_paths_from_svg(svg_path: Path) -> list[dict[str, str]]:
     tree = ET.parse(svg_path)
     root = tree.getroot()
     out: list[dict[str, str]] = []
-    for elem in root.iter():
+
+    def _style_prop(elem: ET.Element, key: str) -> str | None:
+        style_raw = elem.attrib.get("style", "")
+        for part in style_raw.split(";"):
+            if ":" in part:
+                k, v = part.split(":", 1)
+                if k.strip().lower() == key:
+                    return v.strip()
+        return None
+
+    def _walk(elem: ET.Element, cur_fill: str, cur_rule: str) -> None:
+        next_fill = _style_prop(elem, "fill") or elem.attrib.get("fill") or cur_fill
+        next_rule = _style_prop(elem, "fill-rule") or elem.attrib.get("fill-rule") or cur_rule
         tag = elem.tag.split("}", 1)[-1]
         if tag == "path" and elem.attrib.get("d"):
             out.append(
                 {
                     "id": elem.attrib.get("id", ""),
-                    "fill": elem.attrib.get("fill", "#141414"),
-                    "fill_rule": elem.attrib.get("fill-rule", "evenodd"),
+                    "fill": next_fill,
+                    "fill_rule": next_rule,
                     "d": elem.attrib["d"],
                 }
             )
+        for child in elem:
+            _walk(child, next_fill, next_rule)
+
+    _walk(root, "#141414", "evenodd")
     return out
 
 
@@ -1055,7 +1071,12 @@ def main() -> int:
     parser.add_argument("--compose-lockup", action="store_true", help="Compose symbol + wordmark SVGs (or wordmark alone) into one master")
     parser.add_argument("--symbol-svg", default=None, help="Optional Symbol SVG input for --compose-lockup (omit for wordmark_led)")
     parser.add_argument("--wordmark-svg", default=None, help="Wordmark SVG input for --compose-lockup")
-    parser.add_argument("--layout", choices=["stacked", "horizontal"], default="stacked")
+    parser.add_argument(
+        "--layout",
+        choices=["stacked", "horizontal", "wordmark_only", "wordmark_led"],
+        default="stacked",
+        help="Lockup layout (use 'wordmark_only'/'wordmark_led' or omit --symbol-svg for wordmark-led masters)",
+    )
     parser.add_argument("--symbol-scale", type=float, default=0.58, help="Symbol width/height ratio inside lockup (default 0.58)")
     parser.add_argument("--wordmark-width-ratio", type=float, default=0.92, help="Wordmark width ratio of available canvas width (default 0.92)")
     parser.add_argument("--pad-ratio", type=float, default=0.10, help="Outer padding ratio inside master canvas (default 0.10)")
@@ -1079,11 +1100,17 @@ def main() -> int:
     if args.compose_lockup:
         if not args.wordmark_svg:
             parser.error("--compose-lockup requires --wordmark-svg")
+        effective_symbol = (
+            None
+            if args.layout in {"wordmark_only", "wordmark_led"}
+            else (Path(args.symbol_svg).resolve() if args.symbol_svg else None)
+        )
+        effective_layout = "stacked" if args.layout in {"wordmark_only", "wordmark_led"} else args.layout
         compose_lockup_svg(
-            symbol_svg=Path(args.symbol_svg).resolve() if args.symbol_svg else None,
+            symbol_svg=effective_symbol,
             wordmark_svg=Path(args.wordmark_svg).resolve(),
             out_svg=Path(args.out).resolve(),
-            layout=args.layout,
+            layout=effective_layout,
             symbol_scale=args.symbol_scale,
             gap_ratio=args.gap_ratio,
             canvas_str=args.canvas,

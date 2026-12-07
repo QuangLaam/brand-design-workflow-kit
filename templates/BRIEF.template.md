@@ -46,7 +46,7 @@
   - **Encouraged Tactile Category Cues:** *(Pending Gate 2 — solid/knockout craft motifs within Restraint Budget `<= 2` moves, never symmetric stock clip-art)*
   - **Typography & Wordmark Mode:** *(Pending Gate 2 — declare `Wordmark Mode: ttf_derived | custom_bezier` + required language subsets e.g. `latin` for English-only or `latin,latin-ext,vietnamese` for multilingual Companion Google Fonts)*
   - **Physical & Vector Integrity:** *(Pending Gate 2)*
-- **Locked Stage 3A Drafts:** *(Pending Gate 3A — `wordmark_led`: `concepts/_locked_3a/locked_wordmark.png` + optional `locked_avatar_submark.png`; `combination`: `concepts/_locked_3a/locked_symbol.png` + `locked_wordmark.png`; `integrated`: `locked_wordmark.png`)*
+- **Locked Stage 3A Drafts:** *(Pending Gate 3A — `wordmark_led`: `concepts/_locked_3a/locked_wordmark.png` + optional `locked_avatar_submark.png`; `combination`: `concepts/_locked_3a/locked_symbol.png` + `locked_wordmark.png`; `integrated`: `concepts/_locked_3a/locked_wordmark.png`)*
 - **Approved Concept / Lockup Direction:** *(Pending Gate 3B)*
 - **Reference Concept Image:** *(Pending Gate 3B — e.g., `concepts/board_1_surface_proof.png`)*
 - **Visual Anatomy Lock:** *(Pending Gate 3B/4 — symbol style `geometric|organic`, complexity budget, geometry/cutouts, wordmark construction/glyph story)*

@@ -17,7 +17,7 @@ Weak AI identity work fails in three places:
 2. **Artboard-First Failure:** A mark looks acceptable on a clean white artboard, then vanishes on dark liquid cups, gets hidden by the customer's hand, plugs shut on a rubber stamp, or breaks stacked Vietnamese diacritics (`ắ, ệ, ữ`).
 3. **Gate Skipping & Vector Drift:** Without deterministic CLI pre-flight guards (`gate_check.py`), script-rendered `1-bit` & overlay visual diffs (`build_peer_sheet.py`, `verify_svg_suite.py gate4-diff`), and real outline extraction (`font_to_svg_path.py`, `trace_organic_svg.py`), agents silently skip user decisions or hand-code distorted SVGs.
 
-This kit solves all three with **One Unified Master Skill (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..05_*.md`), backed by **`9` dependency-free Python tools** (stdlib + `Pillow`) across a strict **5-Stage, 5-Gate Pipeline**:
+This kit solves all three with **One Unified Master Skill (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..05_*.md`), backed by **`11` dependency-free Python tools** (`2` workspace orchestration scripts + `9` skill production scripts using Python 3.10+ stdlib + `Pillow`; Stage 4–5 SVG rasterization uses an installed system backend such as `rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) across a strict **5-Stage, 5-Gate Pipeline**:
 
 ```mermaid
 flowchart LR
@@ -64,7 +64,7 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 | [`build_peer_sheet.py`](./.agents/skills/brand-design/scripts/build_peer_sheet.py) | Builds deterministic Stage 3A **Peer Taste Sheet**: `5★` Hero Anchors beside drafts + Otsu `1-bit` positive/reversed + `40px` circle ink-spread or `16px` pixel survival |
 | [`verify_google_fonts.py`](./.agents/skills/brand-design/scripts/verify_google_fonts.py) | Verifies required language subsets (`--brief` auto-inferred, e.g. `latin` or `vietnamese`) & static `glyf` TTF availability *before* Stage 3B proposals |
 | [`font_to_svg_path.py`](./.agents/skills/brand-design/scripts/font_to_svg_path.py) | Zero-dependency TrueType + OpenType `GPOS` kerning extractor → pure-`<path>` glyph outlines |
-| [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, and `wordmark_led`) |
+| [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, or omit `--symbol-svg` for `wordmark_led`) |
 | [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), and luminance-aware `render-proof` |
 | [`package_google_fonts.py`](./.agents/skills/brand-design/scripts/package_google_fonts.py) | Bundles offline `.ttf`, `OFL.txt`, `.woff2`, `fonts.css`, and client-ready `.zip` |
 
@@ -115,7 +115,7 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
     └── <slug>/
         ├── BRIEF.md                                       # Single source of truth across chat sessions
         ├── references/                                    # raw/, 00_north_star/, 05_surface_benchmarks/, moodboard.html
-        ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_diff.png
+        ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_concept_vs_master.png
         └── deliverables/                                  # Clean client/dev handoff (README.md, logo-svg/, fonts/)
 ```
 
