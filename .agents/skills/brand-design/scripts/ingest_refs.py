@@ -464,6 +464,75 @@ def ingest_local_raw(
     return records
 
 
+def load_approved_supplemental_refs(
+    ref_dir: Path,
+    existing_filenames: set[str],
+    start_idx: int,
+) -> tuple[list[dict[str, Any]], int]:
+    """Load consent-gated supplemental refs from references/supplemental_sources.json (approved=true only)."""
+    supp_path = ref_dir / "supplemental_sources.json"
+    if not supp_path.exists() or not supp_path.is_file():
+        return [], 0
+    try:
+        rows = json.loads(supp_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"[WARN] Ignoring malformed supplemental_sources.json: {exc}", file=sys.stderr)
+        return [], 0
+    if not isinstance(rows, list):
+        return [], 0
+
+    accepted: list[dict[str, Any]] = []
+    skipped_unapproved = 0
+    idx = start_idx
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        if row.get("approved") is not True:
+            skipped_unapproved += 1
+            continue
+        raw_name = str(row.get("filename") or "").strip()
+        if not raw_name or Path(raw_name).is_absolute() or ".." in Path(raw_name).parts:
+            print(f"[WARN] Skipping unsafe supplemental ref filename: {raw_name!r}", file=sys.stderr)
+            continue
+        if raw_name in existing_filenames:
+            continue
+        cand = ref_dir / raw_name
+        if not cand.exists():
+            cand = ref_dir / "raw" / raw_name
+        if not (cand.exists() and cand.is_file() and _is_within_dir(cand, ref_dir)):
+            print(f"[WARN] Skipping missing or out-of-bounds supplemental ref: {raw_name!r}", file=sys.stderr)
+            continue
+        if not _validate_raster_image(cand):
+            print(f"[WARN] Skipping corrupt supplemental image: {raw_name!r}", file=sys.stderr)
+            continue
+
+        idx += 1
+        rel_ref = cand.relative_to(ref_dir).as_posix()
+        u_stars = row.get("user_stars")
+        user_stars = max(1, min(5, int(u_stars))) if isinstance(u_stars, (int, float)) else None
+        accepted.append(
+            {
+                "index": idx,
+                "filename": rel_ref,
+                "source": "supplemental",
+                "source_url": str(row.get("source_url") or "").strip(),
+                "original_name": str(row.get("original_name") or cand.stem).strip(),
+                "user_stars": user_stars,
+                "user_pinned": bool(row.get("user_pinned", False) or (user_stars is not None and user_stars >= 5)),
+                "user_note": str(row.get("user_note") or "").strip(),
+                "user_tags": [str(t) for t in (row.get("user_tags") or [])],
+                "user_colors": [str(c) for c in (row.get("user_colors") or []) if isinstance(c, str)],
+                "source_folders": ["supplemental"],
+                "role_hint": str(row.get("role_hint") or "auto"),
+                "bytes": cand.stat().st_size,
+                "resized": False,
+            }
+        )
+        existing_filenames.add(raw_name)
+        existing_filenames.add(rel_ref)
+    return accepted, skipped_unapproved
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Pre-process local raw references (and optional Eagle .library) into source_manifest.json."
@@ -513,6 +582,16 @@ def main() -> int:
             max_dim=args.max_dim,
             max_bytes=args.max_bytes,
             read_only_raw=args.read_only_raw,
+        )
+
+    existing_names = {str(r.get("filename") or "") for r in records}
+    supp_records, supp_unapproved = load_approved_supplemental_refs(ref_dir, existing_names, start_idx=len(records))
+    if supp_records:
+        records.extend(supp_records)
+    if supp_unapproved:
+        print(
+            f"[INFO] Skipped {supp_unapproved} unapproved entry(ies) in supplemental_sources.json (requires approved=true).",
+            file=sys.stderr,
         )
 
     manifest_path.parent.mkdir(parents=True, exist_ok=True)

@@ -863,6 +863,35 @@ def transform_d(d: str, sx: float, sy: float, tx: float, ty: float) -> str:
     return " ".join(parts)
 
 
+def write_centered_submark_svg(submark_svg: Path, out_svg: Path, size: int = 400, pad_ratio: float = 0.14) -> Path:
+    """Emit a centered 1:1 square pure-<path> <g id='submark'> master for wordmark_led micro-surfaces."""
+    sub_paths = extract_paths_from_svg(submark_svg)
+    sbb = bbox_of_subpaths(sub_paths)
+    sw, sh = sbb[2] - sbb[0], sbb[3] - sbb[1]
+    pad = pad_ratio * size
+    avail = max(1.0, size - 2.0 * pad)
+    scale = min(avail / max(1e-6, sw), avail / max(1e-6, sh))
+    tx = (size - sw * scale) / 2.0 - sbb[0] * scale
+    ty = (size - sh * scale) / 2.0 - sbb[1] * scale
+    sub_xml = "\n".join(
+        f'    <path id="{p["id"] or f"submark_path_{i}"}" fill="{p["fill"]}" fill-rule="{p["fill_rule"]}" '
+        f'd="{transform_d(p["d"], scale, scale, tx, ty)}"/>'
+        for i, p in enumerate(sub_paths, 1)
+    )
+    doc = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">\n'
+        '  <g id="submark">\n'
+        f"{sub_xml}\n"
+        "  </g>\n"
+        "</svg>\n"
+    )
+    out_svg.parent.mkdir(parents=True, exist_ok=True)
+    out_svg.write_text(doc, encoding="utf-8")
+    print(f"[✓] Composed pure-<path> 1:1 submark master ({size}x{size}) -> {out_svg}")
+    return out_svg
+
+
 def compose_lockup_svg(
     symbol_svg: Path | None,
     wordmark_svg: Path,
@@ -873,6 +902,8 @@ def compose_lockup_svg(
     canvas_str: str,
     wordmark_width_ratio: float = 0.92,
     pad_ratio: float = 0.10,
+    submark_svg: Path | None = None,
+    submark_out: Path | None = None,
 ) -> None:
     cw_s, ch_s = canvas_str.lower().split("x", 1)
     cw, ch = int(float(cw_s)), int(float(ch_s))
@@ -905,6 +936,9 @@ def compose_lockup_svg(
         out_svg.parent.mkdir(parents=True, exist_ok=True)
         out_svg.write_text(doc, encoding="utf-8")
         print(f"[✓] Composed pure-<path> wordmark-only master ({cw}x{ch}) -> {out_svg}")
+        if submark_svg is not None:
+            dst_sub = submark_out if submark_out is not None else out_svg.with_name("_00_master_submark.svg")
+            write_centered_submark_svg(submark_svg, dst_sub)
         return
 
     sym_paths = extract_paths_from_svg(symbol_svg)
@@ -1072,6 +1106,16 @@ def main() -> int:
     parser.add_argument("--symbol-svg", default=None, help="Optional Symbol SVG input for --compose-lockup (omit for wordmark_led)")
     parser.add_argument("--wordmark-svg", default=None, help="Wordmark SVG input for --compose-lockup")
     parser.add_argument(
+        "--submark-svg",
+        default=None,
+        help="Optional 1:1 Submark/Monogram SVG for wordmark_led masters (writes paired _00_master_submark.svg)",
+    )
+    parser.add_argument(
+        "--submark-out",
+        default=None,
+        help="Optional output path for paired wordmark_led submark master SVG (default: sibling _00_master_submark.svg)",
+    )
+    parser.add_argument(
         "--layout",
         choices=["stacked", "horizontal", "wordmark_only", "wordmark_led"],
         default="stacked",
@@ -1116,6 +1160,8 @@ def main() -> int:
             canvas_str=args.canvas,
             wordmark_width_ratio=args.wordmark_width_ratio,
             pad_ratio=args.pad_ratio,
+            submark_svg=Path(args.submark_svg).resolve() if args.submark_svg else None,
+            submark_out=Path(args.submark_out).resolve() if args.submark_out else None,
         )
         return 0
 
