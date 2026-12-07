@@ -27,8 +27,11 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - name: Install Pillow (only allowed dependency)
+      - name: Install Pillow (only allowed Python dependency)
         run: python -m pip install --upgrade pip Pillow
+
+      - name: Install librsvg2-bin for Stage 4-5 SVG rasterization tests
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
 
       - name: Verify no client project files tracked under projects/
         run: |
@@ -39,12 +42,21 @@ jobs:
             exit 1
           fi
 
-      - name: CLI --help smoke check
+      - name: CLI --help smoke check & rasterizer doctor preflight
         run: |
           for script in scripts/*.py .agents/skills/brand-design/scripts/*.py; do
             echo "Checking $script --help"
             python "$script" --help >/dev/null
           done
+          python .agents/skills/brand-design/scripts/verify_svg_suite.py doctor
 
-      - name: Run full unit test suite
-        run: python -m unittest discover -s tests -v
+      - name: Verify tracked anonymized demo fixture (examples/kestrel-demo)
+        run: |
+          python scripts/gate_check.py examples/kestrel-demo --stage 5
+          python .agents/skills/brand-design/scripts/verify_svg_suite.py audit examples/kestrel-demo/deliverables/logo-svg --style geometric --strict-warn
+          python .agents/skills/brand-design/scripts/verify_svg_suite.py render-proof examples/kestrel-demo/deliverables/logo-svg --out /tmp/kestrel_proof.png
+
+      - name: Run full unit test suites (root + co-located skill tests)
+        run: |
+          python -m unittest discover -s tests -v
+          python -m unittest discover -s .agents/skills/brand-design/scripts/tests -v

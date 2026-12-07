@@ -6,7 +6,7 @@
 
 A hard-gated **AI Agent Brand Identity Workflow Kit** that transforms either a raw moodboard (Finder folders, Pinterest drops, `NOTES.md`, or local `.library` Eagle archives) **or** a zero-moodboard text brief into **taste-matched brand concepts and pure-`<path>` SVG + offline Google Fonts production masters**.
 
-Compatible out of the box with **Google Antigravity**, **Claude Code**, **Cursor**, and any agent supporting `.agents/skills/`.
+Compatible out of the box with **Google Antigravity**, **Claude Code** (`CLAUDE.md` + `.claude-plugin/`), **OpenAI Codex** (`.codex-plugin/`), **Cursor**, and any agent supporting self-contained `.agents/skills/` packages.
 
 ---
 
@@ -99,19 +99,27 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 .
 ├── README.md
 ├── AGENTS.md                                              # Hard-Gate routing, Taste Contract & Turn-Boundary rules
+├── CLAUDE.md                                              # Thin Claude Code entry point → AGENTS.md
+├── pyproject.toml                                         # Python 3.10+ & Pillow package metadata
+├── .claude-plugin/plugin.json                             # Claude Code plugin manifest
+├── .codex-plugin/plugin.json                              # OpenAI Codex plugin manifest
 ├── templates/
 │   └── BRIEF.template.md                                  # Project brief template with 5-Gate Ledger & Taste Contract
 ├── scripts/
-│   ├── new_project.py                                     # Scaffolds isolated projects/<slug>/ workspaces
-│   └── gate_check.py                                      # Deterministic pre-flight gate guard (Stages 2–5)
+│   ├── new_project.py                                     # Thin root wrapper → skill scripts/new_project.py
+│   └── gate_check.py                                      # Thin root wrapper → skill scripts/gate_check.py
 ├── .agents/
 │   └── skills/
-│       └── brand-design/                                  # Unified Master Skill
-│           ├── SKILL.md
+│       └── brand-design/                                  # Self-contained Unified Master Skill
+│           ├── SKILL.md                                   # Includes Runtime Capability Mapping table
+│           ├── templates/BRIEF.template.md                # Bundled brief template for standalone installs
 │           ├── references/01..05_*.md                     # Progressive-loaded Art Direction & Production guides
-│           └── scripts/                                   # 9 zero-extra-dependency Python (stdlib + PIL) tools
+│           └── scripts/                                   # 12 stdlib + Pillow tools + co-located tests/
+├── examples/
+│   ├── design-os-games/                                   # End-to-end 5-Stage, 5-Gate DESIGN:OS Games case study
+│   └── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
 ├── tests/
-│   └── test_kit_engine.py                                 # Automated kit test suite
+│   └── test_*.py                                          # Automated kit & packaging test suites
 └── projects/                                              # Git-ignored per-brand workspaces
     └── <slug>/
         ├── BRIEF.md                                       # Single source of truth across chat sessions

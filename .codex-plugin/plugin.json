@@ -1,0 +1,7 @@
+{
+  "name": "brand-design-workflow-kit",
+  "version": "1.0.0",
+  "description": "Hard-gated 5-stage Surface-First AI Brand Identity Workflow Kit with Taste Contracts, Peer Taste Parity sheets, dual-branch pure-path SVG vectorization, and offline Google Fonts packaging.",
+  "license": "MIT",
+  "skills": "./.agents/skills/"
+}

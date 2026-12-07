@@ -1,0 +1,18 @@
+[project]
+name = "brand-design-workflow-kit"
+version = "1.0.0"
+description = "Hard-gated 5-stage Surface-First AI Brand Identity Workflow Kit (stdlib + Pillow)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/QuangLaam/brand-design-workflow-kit"
+Repository = "https://github.com/QuangLaam/brand-design-workflow-kit"
+Issues = "https://github.com/QuangLaam/brand-design-workflow-kit/issues"
+
+[tool.uv]
+package = false
