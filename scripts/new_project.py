@@ -1,116 +1,24 @@
 #!/usr/bin/env python3
-"""Scaffold an isolated brand project workspace under ./projects/<slug>/.
+"""Backward-compatible root wrapper for the self-contained skill project scaffolder.
 
-Usage:
-    python3 scripts/new_project.py acme --name "Acme"
-    python3 scripts/new_project.py uminu --name "UMINU" --force
+Canonical implementation lives at `.agents/skills/brand-design/scripts/new_project.py`.
 """
 
 from __future__ import annotations
 
-import argparse
-import re
-import sys
+import importlib.util
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
-TEMPLATE_PATH = REPO_ROOT / "templates" / "BRIEF.template.md"
-PROJECTS_DIR = REPO_ROOT / "projects"
+_IMPL_PATH = Path(__file__).resolve().parents[1] / ".agents" / "skills" / "brand-design" / "scripts" / "new_project.py"
+_SPEC = importlib.util.spec_from_file_location("_brand_design_new_project", _IMPL_PATH)
+if _SPEC is None or _SPEC.loader is None:
+    raise ImportError(f"Unable to load canonical new_project module from {_IMPL_PATH}")
+_IMPL = importlib.util.module_from_spec(_SPEC)
+_SPEC.loader.exec_module(_IMPL)
 
-
-def normalize_slug(raw: str) -> str:
-    slug = re.sub(r"[^a-z0-9-]+", "-", raw.strip().lower()).strip("-")
-    if not slug:
-        raise ValueError(f"Invalid project slug: {raw!r}")
-    return slug
-
-
-def main() -> int:
-    parser = argparse.ArgumentParser(
-        description="Scaffold a new isolated brand project under ./projects/<slug>/."
-    )
-    parser.add_argument("slug", help="Project directory slug (normalized to kebab-case)")
-    parser.add_argument(
-        "--name",
-        default=None,
-        help="Optional exact brand name to prefill into BRIEF.md",
-    )
-    parser.add_argument(
-        "--force",
-        action="store_true",
-        help="Overwrite existing BRIEF.md if the project already exists",
-    )
-    args = parser.parse_args()
-
-    if not TEMPLATE_PATH.exists():
-        print(f"Error: Template not found at {TEMPLATE_PATH}", file=sys.stderr)
-        return 1
-
-    try:
-        slug = normalize_slug(args.slug)
-    except ValueError as exc:
-        print(f"Error: {exc}", file=sys.stderr)
-        return 1
-
-    project_dir = PROJECTS_DIR / slug
-    try:
-        project_dir.resolve().relative_to(PROJECTS_DIR.resolve())
-    except (OSError, ValueError):
-        print(f"Error: Project path escapes projects/ directory: {project_dir}", file=sys.stderr)
-        return 1
-    brief_path = project_dir / "BRIEF.md"
-
-    if brief_path.exists() and not args.force:
-        print(
-            f"Error: {brief_path.relative_to(REPO_ROOT)} already exists. Pass --force to overwrite BRIEF.md.",
-            file=sys.stderr,
-        )
-        return 1
-
-    dirs = [
-        project_dir / "references" / "raw",
-        project_dir / "concepts",
-        project_dir / "deliverables" / "logo-svg",
-        project_dir / "deliverables" / "fonts",
-    ]
-    for d in dirs:
-        d.mkdir(parents=True, exist_ok=True)
-        gitkeep = d / ".gitkeep"
-        if not gitkeep.exists():
-            gitkeep.write_text("", encoding="utf-8")
-
-    content = TEMPLATE_PATH.read_text(encoding="utf-8")
-    if args.name:
-        clean_name = " ".join(args.name.replace("\r", " ").replace("\n", " ").replace("|", "/").replace("`", "").split())
-        if clean_name:
-            content = content.replace("<e.g., Kestrel / Lumina / Verve>", clean_name)
-    brief_path.write_text(content, encoding="utf-8")
-
-    rel_project = project_dir.relative_to(REPO_ROOT).as_posix()
-    print(
-        f"""[✓] Created brand project workspace: {rel_project}/
-
-{rel_project}/
-├── BRIEF.md
-├── references/
-│   └── raw/
-├── concepts/
-└── deliverables/
-    ├── logo-svg/
-    └── fonts/
-
-Next steps (5-Gate Unified `brand-design` Workflow: Gate 1 -> Gate 2 -> Gate 3A -> Gate 3B -> Gate 4):
-1. [Moodboard Mode] Drop 15–50 inspiration images into {rel_project}/references/raw/
-   (Optional: organize into raw/star/, raw/wordmark/, raw/symbol/, raw/surfaces/ + raw/NOTES.md,
-    or import from Eagle via python3 .agents/skills/brand-design/scripts/ingest_refs.py {rel_project} --from-eagle <path.library>)
-   *(Zero-Moodboard Mode: leave references/raw/ empty and tell the agent to start at Stage 2 Discovery.)*
-2. Fill in Section 1 of {rel_project}/BRIEF.md
-3. Start in your AI agent (stops at Gate 1 for the Ref-Grounded Taste Interview before Stage 2):
-   Read {rel_project}/BRIEF.md and use brand-design to run Stage 1 (ingest_refs.py, build_moodboard.py, and Gate 1 Taste Interview), then stop at Gate 1 before moving to Stage 2.
-"""
-    )
-    return 0
-
+for _name in dir(_IMPL):
+    if not _name.startswith("__"):
+        globals()[_name] = getattr(_IMPL, _name)
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(_IMPL.main())

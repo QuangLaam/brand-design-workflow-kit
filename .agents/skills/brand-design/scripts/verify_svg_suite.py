@@ -1938,6 +1938,45 @@ def cmd_render_proof(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_doctor(args: argparse.Namespace) -> int:
+    """Preflight check for Python version, Pillow, and available SVG rasterization backends."""
+    backends = {
+        "rsvg-convert": shutil.which("rsvg-convert"),
+        "magick": shutil.which("magick") or shutil.which("convert"),
+        "chrome": _find_chrome(),
+        "qlmanage": shutil.which("qlmanage"),
+    }
+    available = [name for name, path in backends.items() if path]
+    py_ver = f"{sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}"
+    pil_ver = getattr(Image, "__version__", "installed")
+    ok = bool(available)
+    report = {
+        "ok": ok,
+        "python": py_ver,
+        "pillow": pil_ver,
+        "rasterizers": backends,
+        "selected_rasterizer": available[0] if available else None,
+        "install_hint": (
+            None
+            if ok
+            else "Install one SVG rasterizer for Stage 4-5 diffs: `brew install librsvg` (macOS), "
+            "`sudo apt-get install librsvg2-bin` (Linux), or ImageMagick/Chrome."
+        ),
+    }
+    if getattr(args, "json", False):
+        print(json.dumps(report, indent=2))
+    else:
+        print(f"Python: {py_ver} | Pillow: {pil_ver}")
+        for name, path in backends.items():
+            mark = "✓" if path else "·"
+            print(f"  [{mark}] {name:14s}: {path or 'not found'}")
+        if ok:
+            print(f"[✓] Preflight OK — Stage 4-5 rasterizer ready ({available[0]})")
+        else:
+            print(f"[✗] Preflight FAILED — {report['install_hint']}", file=sys.stderr)
+    return 0 if ok else 1
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verify pure-<path> SVG deliverables & Gate 4 visual diff.")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -1992,6 +2031,9 @@ def main() -> int:
         help="Append a Deuteranopia/Protanopia (Machado 2009) simulation strip at the bottom of the proof sheet",
     )
 
+    p_doc = sub.add_parser("doctor", help="Preflight check for Python, Pillow, and Stage 4-5 SVG rasterizer backends")
+    p_doc.add_argument("--json", action="store_true", help="Emit machine-readable JSON preflight summary")
+
     args = parser.parse_args()
     if args.cmd == "audit":
         return cmd_audit(args)
@@ -1999,6 +2041,8 @@ def main() -> int:
         return cmd_gate4_diff(args)
     if args.cmd == "render-proof":
         return cmd_render_proof(args)
+    if args.cmd == "doctor":
+        return cmd_doctor(args)
     return 1
 
 

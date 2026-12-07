@@ -1,0 +1,17 @@
+[
+  {
+    "index": 1,
+    "filename": "ref_01_grid.png",
+    "slug_title": "Geometric Signal Grid",
+    "category": "02_symbol_icon",
+    "mark_structure": "abstract_mark",
+    "aesthetic_lane": "geometric_minimal",
+    "ai_stars": 5,
+    "colors": [
+      "#0F172A",
+      "#EA580C",
+      "#F8FAFC"
+    ],
+    "ai_note": "High-contrast 16px pixel-grid geometry."
+  }
+]

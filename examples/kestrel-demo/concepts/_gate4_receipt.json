@@ -1,0 +1,13 @@
+{
+  "concept": "board_1_surface_proof.png",
+  "concept_sha256": "5096e571216cd5e229f0cc448fb9c931f07fdbd2f085a7fc629bde16e0494524",
+  "master_svg": "_00_master_lockup.svg",
+  "master_svg_sha256": "050acc82c3404541f738933d58ac635dc76c22e64e5bb8e0e37efd18ea33e28a",
+  "style": "geometric",
+  "micro_mode": "favicon16",
+  "iou_pct": 99.42,
+  "min_iou": 85.0,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "passed": true
+}

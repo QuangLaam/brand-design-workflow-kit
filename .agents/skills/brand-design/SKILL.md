@@ -18,6 +18,19 @@ Operate as a senior **Art Director & Brand Production Engineer** governed by the
 
 Resolve `<project_dir>` (`./projects/<slug>`) per `AGENTS.md` and read `<project_dir>/BRIEF.md` first in every session.
 
+## Runtime Capability Mapping (Cross-Runtime Portability)
+
+All workflow scripts live inside this skill directory (`scripts/` — also mirrored via root `scripts/gate_check.py` & `scripts/new_project.py` when run in-repo). Map abstract capabilities to your active runtime's native tools:
+
+| Workflow Capability | Antigravity | Claude Code | Codex | Cursor / Fallback |
+| :--- | :--- | :--- | :--- | :--- |
+| **Structured Gate Confirmation** | `ask_question` | `AskUserQuestion` | `request_user_input` | Numbered prompt + end turn |
+| **Visual Image Inspection** | `read_file` | `Read` (multimodal) | `view_image` / vision read | Native image view |
+| **Parallel Reference Classification** | `invoke_subagent` (`research`, `flash`) | `Agent` (`haiku`/`sonnet`) | Subagent / batch shell | Direct batched pass |
+| **2D Draft & Board Generation** | `image-generator` (`ImagePaths <= 3`) | MCP / external image tool, or direct geometric SVG drafting | External image tool / SVG drafting | Pause at Stage 3A/3B with exact prompts + `stage_clean_refs.py` crops for user drop-in |
+
+Run `python3 .agents/skills/brand-design/scripts/verify_svg_suite.py doctor` before Stage 4 to confirm an SVG rasterizer (`rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) is installed.
+
 ---
 
 ## Strict Progressive Reference Loading (Zero Context Bloat)
