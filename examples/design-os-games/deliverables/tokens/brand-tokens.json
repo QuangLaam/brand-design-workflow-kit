@@ -1,0 +1,245 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Two-tier W3C DTCG brand tokens for DESIGN:OS Games",
+  "primitive": {
+    "color": {
+      "primary": {
+        "$value": "#111111",
+        "$type": "color"
+      },
+      "accent": {
+        "$value": "#e36323",
+        "$type": "color"
+      },
+      "surface-light": {
+        "$value": "#edeeee",
+        "$type": "color"
+      },
+      "surface-dark": {
+        "$value": "#121215",
+        "$type": "color"
+      },
+      "ink-on-light": {
+        "$value": "#111111",
+        "$type": "color"
+      },
+      "ink-on-dark": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "#64748b",
+        "$type": "color"
+      }
+    },
+    "spacing": {
+      "0": {
+        "$value": "0px",
+        "$type": "dimension"
+      },
+      "1": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "2": {
+        "$value": "8px",
+        "$type": "dimension"
+      },
+      "3": {
+        "$value": "12px",
+        "$type": "dimension"
+      },
+      "4": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "6": {
+        "$value": "24px",
+        "$type": "dimension"
+      },
+      "8": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "12": {
+        "$value": "48px",
+        "$type": "dimension"
+      },
+      "16": {
+        "$value": "64px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "sm": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": "10px",
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "full": {
+        "$value": "9999px",
+        "$type": "dimension"
+      }
+    },
+    "fontFamily": {
+      "display": {
+        "$value": "\"Plus Jakarta Sans\", sans-serif",
+        "$type": "fontFamily"
+      },
+      "sans": {
+        "$value": "\"Inter\", sans-serif",
+        "$type": "fontFamily"
+      },
+      "mono": {
+        "$value": "\"JetBrains Mono\", monospace",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "brand-primary": {
+        "$value": "{primitive.color.primary}",
+        "$type": "color"
+      },
+      "brand-accent": {
+        "$value": "{primitive.color.accent}",
+        "$type": "color"
+      },
+      "surface-light": {
+        "$value": "{primitive.color.surface-light}",
+        "$type": "color"
+      },
+      "surface-dark": {
+        "$value": "{primitive.color.surface-dark}",
+        "$type": "color"
+      },
+      "ink-on-light": {
+        "$value": "{primitive.color.ink-on-light}",
+        "$type": "color"
+      },
+      "ink-on-dark": {
+        "$value": "{primitive.color.ink-on-dark}",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "{primitive.color.muted}",
+        "$type": "color"
+      }
+    },
+    "typography": {
+      "display": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.fontFamily.display}",
+          "fontSize": "48px",
+          "fontWeight": 800,
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "body": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.fontFamily.sans}",
+          "fontSize": "16px",
+          "fontWeight": 400,
+          "lineHeight": "1.55",
+          "letterSpacing": "0em"
+        }
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.md}",
+        "$type": "dimension"
+      },
+      "card": {
+        "$value": "{primitive.radius.lg}",
+        "$type": "dimension"
+      }
+    }
+  },
+  "$extensions": {
+    "brandkit": {
+      "wcag_contrast": {
+        "primary_on_light": 16.24,
+        "accent_on_light": 2.97,
+        "ink_on_light": 16.24,
+        "ink_on_dark": 18.7
+      },
+      "print_cmyk": {
+        "primary": {
+          "cmyk": [
+            0,
+            0,
+            0,
+            93
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "accent": {
+          "cmyk": [
+            0,
+            56,
+            85,
+            11
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "surface-light": {
+          "cmyk": [
+            0,
+            0,
+            0,
+            7
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "surface-dark": {
+          "cmyk": [
+            14,
+            14,
+            0,
+            92
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "ink-on-light": {
+          "cmyk": [
+            0,
+            0,
+            0,
+            93
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "ink-on-dark": {
+          "cmyk": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "out_of_cmyk_gamut": false
+        },
+        "muted": {
+          "cmyk": [
+            28,
+            17,
+            0,
+            45
+          ],
+          "out_of_cmyk_gamut": false
+        }
+      }
+    }
+  }
+}

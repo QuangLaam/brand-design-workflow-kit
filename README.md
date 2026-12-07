@@ -121,6 +121,14 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 
 ---
 
+## Public Case Study
+
+Explore a complete end-to-end 5-Stage, 5-Gate walkthrough on [**DESIGN:OS Games**](./examples/design-os-games/README.md) (`examples/design-os-games/`), covering reference curation, decoupled Stage 3A peer taste sheets, bilingual EN/VI Google Fonts verification, Gate 4 Overlay IoU diffing, and full Stage 5 production deliverables.
+
+- **Verified Output:** `combination` architecture · `#E36323` / `#111111` / `#EDEEEE` / `#121215` · `Plus Jakarta Sans` + `Inter` + `JetBrains Mono` · `94.0%` Gate 4 Overlay IoU (`22` symbol anchors) · `9/9` pure-`<path>` SVGs passing `--style geometric --strict-warn` with `0` warnings.
+
+---
+
 ## Testing, Contributing & License
 
 Run the full automated verification suite (zero external dependencies beyond Python 3 stdlib + `Pillow`):

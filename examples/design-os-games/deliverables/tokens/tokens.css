@@ -1,0 +1,35 @@
+:root {
+  --brand-primitive-primary: #111111;
+  --brand-primitive-accent: #e36323;
+  --brand-primitive-surface-light: #edeeee;
+  --brand-primitive-surface-dark: #121215;
+  --brand-primitive-ink-on-light: #111111;
+  --brand-primitive-ink-on-dark: #ffffff;
+  --brand-primitive-muted: #64748b;
+  --brand-font-display: "Plus Jakarta Sans", sans-serif;
+  --brand-font-sans: "Inter", sans-serif;
+  --brand-font-mono: "JetBrains Mono", monospace;
+  --brand-radius-sm: 4px;
+  --brand-radius-md: 10px;
+  --brand-radius-lg: 18px;
+  --brand-radius-full: 9999px;
+  --brand-space-0: 0px;
+  --brand-space-1: 4px;
+  --brand-space-2: 8px;
+  --brand-space-3: 12px;
+  --brand-space-4: 16px;
+  --brand-space-6: 24px;
+  --brand-space-8: 32px;
+  --brand-space-12: 48px;
+  --brand-space-16: 64px;
+  --brand-color-primary: var(--brand-primitive-primary);
+  --brand-color-accent: var(--brand-primitive-accent);
+  --brand-color-surface: var(--brand-primitive-surface-light);
+  --brand-color-ink: var(--brand-primitive-ink-on-light);
+  --brand-color-muted: var(--brand-primitive-muted);
+}
+
+[data-theme="dark"] {
+  --brand-color-surface: var(--brand-primitive-surface-dark);
+  --brand-color-ink: var(--brand-primitive-ink-on-dark);
+}
