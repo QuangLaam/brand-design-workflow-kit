@@ -64,8 +64,8 @@ Plain straight segments tangent to circular `A r r ...` arcs look pinched at the
 - **Branch 2 (`ttf_derived` wordmark):** Extract real glyph paths with OpenType `GPOS` kerning:
   ```bash
   python3 .agents/skills/brand-design/scripts/font_to_svg_path.py \
-    --font <static_ttf_path> --text "<ExactBrandName>" --fill "#HEX" \
-    --group-id wordmark --out /tmp/wm.svg
+    --ttf <static_ttf_path> --text "<ExactBrandName>" --fill "#HEX" \
+    --group-id wordmark --standalone-svg /tmp/wm.svg
   ```
 
 ### B. Stage 4 Gate 4 Visual Diff (`concepts/_gate4_concept_vs_master.png`)
@@ -75,6 +75,7 @@ python3 .agents/skills/brand-design/scripts/verify_svg_suite.py gate4-diff \
   --master-svg <project_dir>/deliverables/logo-svg/_00_master_lockup.svg \
   --style <geometric|organic> --micro-mode <avatar40|favicon16> \
   --light-bg "#F5EFE0" --dark-bg "#1E1712" \
+  --min-iou 85 --receipt <project_dir>/concepts/_gate4_receipt.json \
   --out <project_dir>/concepts/_gate4_concept_vs_master.png
 ```
 Target **Overlay IoU `>= 85%`** and clean survival on the `1-bit` & `avatar40`/`favicon16` cards before stopping at Gate 4.

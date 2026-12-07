@@ -1,14 +1,13 @@
 ---
 name: brand-design
 description: >-
-  Unified Art Director Brain + Surface-First Brand Production Engine for
-  brand identity, logo design, packaging concepts, and pure-<path> SVG +
-  offline Google Fonts packaging. Operates across a hard-gated 5-Stage,
-  5-Gate pipeline (Gate 1 -> Gate 2 -> Gate 3A -> Gate 3B -> Gate 4) with
-  User Taste Contract locking, dynamic Mark Architecture (wordmark_led |
-  combination | integrated), Micro-Form Aesthetic Grammar, Peer Taste
-  Parity checks, Dual-Branch SVG vectorization (ttf_derived + organic
-  Bezier), and multilingual font verification.
+  Unified Art Director Brain and Surface-First Brand Production Engine.
+  Use when designing brand identities, logos, packaging concepts, pure-path
+  SVGs, or offline Google Fonts packages across the hard-gated 5-stage, 5-gate
+  pipeline (Gate 1 through Gate 4) with Taste Contracts, dynamic Mark
+  Architectures, Peer Taste Parity checks, and dual-branch SVG vectorization.
+  Not for React/web UI component libraries or general frontend app code.
+compatibility: Python 3.10+ stdlib and Pillow; Stage 4-5 SVG rasterization uses rsvg-convert, ImageMagick, Chrome, or macOS qlmanage.
 ---
 
 # Brand Design Master Skill (Art Director Brain + Surface Production Engine)
@@ -109,13 +108,14 @@ Load **ONLY** the specific reference file(s) required for the active stage—nev
 2. **Deterministic Companion Font Check FIRST:**
    ```bash
    python3 .agents/skills/brand-design/scripts/verify_google_fonts.py \
-     --brief <project_dir>/BRIEF.md --fonts "<Display>" "<BodyUI>" "<Mono>"
+     --brief <project_dir>/BRIEF.md \
+     --font "<Display>:600,700" --font "<BodyUI>:400,500,600" --font "<Mono>:400,700"
    ```
    Only propose Companion Google Fonts that exit `0` for all required subsets and static `ttf_glyf` outlines.
 3. **Render `16:9` Surface Proof Boards (`concepts/board_*.png`):**
    - Pass `_locked_3a/` assets + `1–2` `00_north_star/surfaces/` anchors via `ImagePaths` (`<= 3` total).
    - For **`wordmark_led`**, prove the wordmark hero directly on primary touchpoints and the derived `1–2` letter monogram on `1:1` avatars/lids/favicons (zero unapproved icons).
-   - Left `45%`: **Deterministic 2D Specimen Panel** — right after `image-generator` produces each `16:9` board, run `stage_clean_refs.py --compose-3b-panel <board.png> --wordmark _locked_3a/locked_wordmark.png [--symbol _locked_3a/locked_symbol.png]` so the left `45%` renders the pixel-accurate locked 2D assets + swatches (preventing diffusion spelling/shape drift while keeping the right `55%` Bento mockups intact, and printing exact `--ref-crop` + Stage 4 flags). Right `55%`: Real-world touchpoint mockups matching `BRIEF.md` (preserving physical liquid colors/hand-grip clearance/substrate texture).
+   - Left `45%`: **Deterministic 2D Specimen Panel** — right after `image-generator` produces each `16:9` board, run `stage_clean_refs.py --compose-3b-panel <board.png> --wordmark _locked_3a/locked_wordmark.png [--symbol _locked_3a/locked_symbol.png] --out <board_out.png>` so the left `45%` renders the pixel-accurate locked 2D assets + swatches (preventing diffusion spelling/shape drift while keeping the right `55%` Bento mockups intact, and printing exact `--ref-crop` + Stage 4 flags). Right `55%`: Real-world touchpoint mockups matching `BRIEF.md` (preserving physical liquid colors/hand-grip clearance/substrate texture).
 4. **🛑 Gate 3B (Turn Stop):** Present rendered boards + verified Google Fonts table + recommendation, and **END TURN IMMEDIATELY**. *(If the user critiques ONLY the symbol's offering scope or cultural read, keep the wordmark & verified fonts locked, record the veto in `BRIEF.md`, and re-run ONLY Track S via `build_peer_sheet.py`.)* Strictly forbidden from writing anything inside `<project_dir>/deliverables/` before `Gate 3B = APPROVED`.
 
 ---
