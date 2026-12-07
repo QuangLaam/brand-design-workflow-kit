@@ -44,15 +44,22 @@ SUBSET_TEST_CHARS: dict[str, str] = {
 }
 
 
+def _strip_template_placeholders(text: str) -> str:
+    """Remove unfilled BRIEF.template.md example/pending markers before subset matching."""
+    cleaned = re.sub(r"\*\(Pending\b[^)]*\)\*", "", text, flags=re.IGNORECASE)
+    cleaned = re.sub(r"<e\.g\.,[^>]*>", "", cleaned, flags=re.IGNORECASE)
+    return cleaned
+
+
 def infer_subsets_from_brief(brief_path: Path) -> list[str]:
     """Infer required Google Fonts subsets from Target Languages / Typography lines in BRIEF.md."""
     text = brief_path.read_text(encoding="utf-8")
     relevant_lines = [
-        line
+        _strip_template_placeholders(line)
         for line in text.splitlines()
         if re.search(r"(Target Languages|Typography|Script Constraints|Wordmark Mode)", line, re.IGNORECASE)
     ]
-    hay = "\n".join(relevant_lines) if relevant_lines else text
+    hay = "\n".join(relevant_lines) if relevant_lines else _strip_template_placeholders(text)
     hay_l = hay.lower()
 
     subsets = ["latin"]

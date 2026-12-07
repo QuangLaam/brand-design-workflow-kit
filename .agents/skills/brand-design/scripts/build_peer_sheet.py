@@ -114,9 +114,28 @@ def _otsu_mask(rgb_img: Image.Image) -> Image.Image:
     return mask
 
 
+def _flatten_alpha_to_rgb(img: Image.Image) -> Image.Image:
+    """Composite transparent RGBA/LA/P artwork onto a contrasting studio ground before RGB conversion."""
+    has_alpha = img.mode in ("RGBA", "LA", "PA") or "transparency" in img.info
+    if not has_alpha:
+        return img.convert("RGB")
+    rgba = img.convert("RGBA")
+    alpha = rgba.getchannel("A")
+    if alpha.getextrema()[0] >= 250:
+        return rgba.convert("RGB")
+    # Pick dark studio ground if visible ink is light, else warm white ground
+    pix = list(getattr(rgba, "get_flattened_data", rgba.getdata)())
+    vis_lums = [0.299 * r + 0.587 * g + 0.114 * b for r, g, b, a in pix if a > 32]
+    avg_lum = (sum(vis_lums) / len(vis_lums)) if vis_lums else 0.0
+    bg = (24, 24, 24, 255) if avg_lum > 180.0 else (247, 245, 240, 255)
+    canvas = Image.new("RGBA", rgba.size, bg)
+    canvas.alpha_composite(rgba)
+    return canvas.convert("RGB")
+
+
 def _extract_hero_region(img: Image.Image, is_draft: bool) -> Image.Image:
     """Isolate the primary artwork from a Stage 3A 70/30 specimen sheet or full crop."""
-    rgb = img.convert("RGB")
+    rgb = _flatten_alpha_to_rgb(img)
     if is_draft and rgb.width / max(1, rgb.height) >= 1.25:
         # Stage 3A specimen sheets reserve top ~66% for hero artwork above bottom QA strip
         rgb = rgb.crop((0, 0, rgb.width, int(round(rgb.height * 0.67))))

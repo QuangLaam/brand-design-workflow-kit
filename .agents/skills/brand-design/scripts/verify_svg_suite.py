@@ -21,6 +21,8 @@ from __future__ import annotations
 import argparse
 import colorsys
 import copy
+import hashlib
+import json
 import math
 import os
 import re
@@ -367,7 +369,7 @@ def _arc_points(
     p0: tuple[float, float], p1: tuple[float, float], params: tuple[float, float, float, bool, bool], steps: int = 24
 ) -> list[tuple[float, float]]:
     rx, ry, phi_deg, fa, fs = params
-    if rx == 0.0 or ry == 0.0 or p0 == p1:
+    if rx == 0.0 or ry == 0.0 or (rx ** 2) == 0.0 or (ry ** 2) == 0.0 or p0 == p1:
         return [p0, p1]
     phi = math.radians(phi_deg)
     cp, sp = math.cos(phi), math.sin(phi)
@@ -533,6 +535,32 @@ def _is_muted_id(gid: str) -> bool:
     return any(tok in low for tok in ("inactive", "muted", "grid_bg"))
 
 
+def _is_hidden_elem(elem: ET.Element, parent_map: dict[ET.Element, ET.Element]) -> bool:
+    """Return True if element or any ancestor hides rendering via display/visibility/opacity."""
+    cur: ET.Element | None = elem
+    while cur is not None:
+        props = parse_style_props(cur)
+        disp = (props.get("display") or cur.attrib.get("display") or "").strip().lower()
+        vis = (props.get("visibility") or cur.attrib.get("visibility") or "").strip().lower()
+        if disp == "none" or vis in {"hidden", "collapse"}:
+            return True
+        for op_attr in ("opacity", "fill-opacity"):
+            raw_op = props.get(op_attr, cur.attrib.get(op_attr))
+            if raw_op is not None:
+                try:
+                    if float(raw_op.strip()) <= 0.0:
+                        return True
+                except ValueError:
+                    pass
+        cur = parent_map.get(cur)
+    return False
+
+
+def _is_symbol_like_id(gid: str) -> bool:
+    low = gid.lower()
+    return any(tok in low for tok in ("symbol", "submark", "monogram"))
+
+
 def audit_single_svg(
     svg_path: Path, style: str = "geometric", bg: str | None = None
 ) -> tuple[list[str], list[str]]:
@@ -541,11 +569,19 @@ def audit_single_svg(
     warnings: list[str] = []
 
     try:
-        tree = ET.parse(svg_path)
+        raw_xml = svg_path.read_text(encoding="utf-8")
+    except OSError as exc:
+        return [f"{svg_path.name}: Unable to read file: {exc}"], []
+
+    if re.search(r"<!(?:DOCTYPE|ENTITY)\b", raw_xml, re.IGNORECASE):
+        return [
+            f"{svg_path.name}: Forbidden XML DOCTYPE/ENTITY declaration; production SVGs must be standalone pure markup."
+        ], []
+
+    try:
+        root = ET.fromstring(raw_xml)
     except ET.ParseError as exc:
         return [f"{svg_path.name}: XML parse error: {exc}"], []
-
-    root = tree.getroot()
     if strip_ns(root.tag) != "svg":
         hard_errors.append(f"{svg_path.name}: Root element must be <svg>, got <{strip_ns(root.tag)}>")
 
@@ -567,6 +603,18 @@ def audit_single_svg(
             hard_errors.append(
                 f"{svg_path.name}: Forbidden SVG element <{tag}> (must be pure <path> inside <g id='...'>)"
             )
+        for attr_k, attr_v in elem.attrib.items():
+            attr_local = strip_ns(attr_k).lower()
+            if attr_local.startswith("on"):
+                hard_errors.append(
+                    f"{svg_path.name}: Forbidden SVG event-handler attribute '{attr_local}' on <{tag}>"
+                )
+            elif attr_local == "href":
+                v_low = str(attr_v).strip().lower()
+                if v_low.startswith(("javascript:", "data:", "http:", "https:")):
+                    hard_errors.append(
+                        f"{svg_path.name}: Forbidden external/script URI in '{attr_local}' attribute on <{tag}>"
+                    )
         if tag == "g":
             gid = elem.attrib.get("id", "").strip()
             if gid:
@@ -584,8 +632,11 @@ def audit_single_svg(
         if not in_hidden and tag in ("svg", "g", "path"):
             props = parse_style_props(elem)
             raw_stroke = props.get("stroke", elem.attrib.get("stroke"))
-            if normalize_color(raw_stroke) is not None or (
-                raw_stroke and raw_stroke.strip().lower().startswith("url(")
+            raw_stroke_low = raw_stroke.strip().lower() if raw_stroke else ""
+            if (
+                normalize_color(raw_stroke) is not None
+                or raw_stroke_low.startswith("url(")
+                or raw_stroke_low == "currentcolor"
             ):
                 unexpanded_strokes += 1
 
@@ -604,11 +655,14 @@ def audit_single_svg(
     symbol_bbox: tuple[float, float, float, float] | None = None
     painted_boxes: list[tuple[tuple[float, float, float, float], str | None, list[str]]] = []
 
+    visible_painted_paths = 0
     for rec in records:
         elem = rec["elem"]
         anc_ids: list[str] = rec["ancestor_ids"]
         bb = rec["bbox"]
         fill_col = resolve_paint(elem, parent_map, "fill")
+        if not _is_hidden_elem(elem, parent_map) and fill_col is not None:
+            visible_painted_paths += 1
         if fill_col and fill_col != "url":
             colors.add(fill_col)
             if not any(_is_muted_id(gid) for gid in anc_ids):
@@ -616,7 +670,7 @@ def audit_single_svg(
 
         if bb is not None:
             overall_bbox = union_bbox(overall_bbox, bb)
-            if any("symbol" in gid.lower() for gid in anc_ids):
+            if any(_is_symbol_like_id(gid) for gid in anc_ids):
                 symbol_bbox = union_bbox(symbol_bbox, bb)
             painted_boxes.append((bb, fill_col, anc_ids))
 
@@ -629,6 +683,12 @@ def audit_single_svg(
                     f"{svg_path.name}: Mono file contains a single-subpath full-canvas background rectangle; "
                     "knockouts must have zero background rectangles."
                 )
+
+    if path_count > 0 and visible_painted_paths == 0:
+        hard_errors.append(
+            f"{svg_path.name}: Contains zero visibly painted <path> elements "
+            "(check fill='none', opacity='0', fill-opacity='0', display='none', or visibility='hidden')."
+        )
 
     if is_mono and len(colors) > 1:
         hard_errors.append(
@@ -692,7 +752,7 @@ def audit_single_svg(
     for rec in records:
         anc_ids = rec["ancestor_ids"]
         in_wordmark = any("wordmark" in gid.lower() for gid in anc_ids)
-        in_symbol = any("symbol" in gid.lower() for gid in anc_ids)
+        in_symbol = any(_is_symbol_like_id(gid) for gid in anc_ids)
 
         if style == "geometric" and not in_wordmark and max_vb > 0:
             for ang, length, p0, _p1 in rec["lines"]:
@@ -841,6 +901,7 @@ def _rasterize_with_chrome(svg_path: Path, png_path: Path, width: int | None, he
             "--hide-scrollbars",
             "--no-first-run",
             "--no-default-browser-check",
+            "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost",
             "--default-background-color=00000000",
             f"--window-size={w},{h}",
             f"--screenshot={shot_path}",
@@ -918,6 +979,9 @@ def _rasterize_with_qlmanage(svg_path: Path, png_path: Path, width: int | None, 
 
 def rasterize_svg(svg_path: Path, png_path: Path, width: int | None = None, height: int | None = None) -> None:
     """Rasterize SVG to PNG via rsvg-convert -> magick -> Chrome -> qlmanage fallback chain."""
+    abs_svg = svg_path.resolve()
+    abs_png = png_path.resolve()
+
     rsvg = shutil.which("rsvg-convert")
     if rsvg:
         cmd = [rsvg]
@@ -925,27 +989,27 @@ def rasterize_svg(svg_path: Path, png_path: Path, width: int | None = None, heig
             cmd.extend(["-w", str(width)])
         if height is not None:
             cmd.extend(["-h", str(height)])
-        cmd.extend(["-o", str(png_path), str(svg_path)])
-        subprocess.run(cmd, check=True)
+        cmd.extend(["-o", str(abs_png), "--", str(abs_svg)])
+        subprocess.run(cmd, check=True, timeout=45)
         return
 
     magick = shutil.which("magick") or shutil.which("convert")
     if magick:
-        cmd = [magick, "-background", "none", str(svg_path)]
+        cmd = [magick, "-background", "none", str(abs_svg)]
         if width is not None or height is not None:
             w_s = str(width) if width else ""
             h_s = str(height) if height else ""
             cmd.extend(["-resize", f"{w_s}x{h_s}"])
-        cmd.append(str(png_path))
-        subprocess.run(cmd, check=True)
+        cmd.append(str(abs_png))
+        subprocess.run(cmd, check=True, timeout=45)
         return
 
     if _find_chrome():
-        _rasterize_with_chrome(svg_path, png_path, width, height)
+        _rasterize_with_chrome(abs_svg, abs_png, width, height)
         return
 
     if shutil.which("qlmanage"):
-        _rasterize_with_qlmanage(svg_path, png_path, width, height)
+        _rasterize_with_qlmanage(abs_svg, abs_png, width, height)
         return
 
     raise RuntimeError("No SVG rasterizer found (tried rsvg-convert, magick, Chrome, qlmanage).")
@@ -1463,7 +1527,18 @@ def cmd_gate4_diff(args: argparse.Namespace) -> int:
     paste_centered(canvas, full_thumb, left_x + 18, top_y + 42, col_w - 36, 250)
 
     if getattr(args, "ref_crop", None):
-        rx0, ry0, rx1, ry1 = (float(v.strip()) for v in args.ref_crop.split(","))
+        parts = [v.strip() for v in args.ref_crop.split(",")]
+        if len(parts) != 4:
+            print(f"[✗] Invalid --ref-crop (expected 4 comma-separated floats x0,y0,x1,y1): {args.ref_crop!r}", file=sys.stderr)
+            return 1
+        try:
+            rx0, ry0, rx1, ry1 = (float(v) for v in parts)
+        except ValueError:
+            print(f"[✗] Invalid --ref-crop numeric values: {args.ref_crop!r}", file=sys.stderr)
+            return 1
+        if not (0.0 <= rx0 < rx1 <= 1.0 and 0.0 <= ry0 < ry1 <= 1.0):
+            print(f"[✗] Invalid --ref-crop bounds (require 0<=x0<x1<=1 and 0<=y0<y1<=1): {args.ref_crop!r}", file=sys.stderr)
+            return 1
     elif concept_img.width / max(1, concept_img.height) >= 1.45:
         # 16:9 split board: isolate top-left 2D primary lockup above specimen row & palette swatches
         rx0, ry0, rx1, ry1 = 0.02, 0.03, 0.48, 0.54
@@ -1628,6 +1703,41 @@ def cmd_gate4_diff(args: argparse.Namespace) -> int:
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(out_png)
+
+    min_iou = getattr(args, "min_iou", None)
+    passed = True if min_iou is None else (iou_pct >= min_iou)
+    receipt_arg = getattr(args, "receipt", None)
+    if receipt_arg:
+        receipt_path = Path(receipt_arg)
+        receipt_path.parent.mkdir(parents=True, exist_ok=True)
+        receipt_payload = {
+            "concept": concept_path.name,
+            "concept_sha256": hashlib.sha256(concept_path.read_bytes()).hexdigest(),
+            "master_svg": master_svg.name,
+            "master_svg_sha256": hashlib.sha256(master_svg.read_bytes()).hexdigest(),
+            "style": args.style,
+            "micro_mode": micro_mode,
+            "iou_pct": round(iou_pct, 2),
+            "min_iou": min_iou,
+            "audit_errors": len(audit_errs),
+            "audit_warnings": len(audit_warns),
+            "passed": passed,
+        }
+        receipt_path.write_text(json.dumps(receipt_payload, indent=2) + "\n", encoding="utf-8")
+
+    if not passed:
+        print(
+            f"[✗] Gate 4 visual diff FAILED IoU threshold ({iou_pct:.1f}% < {min_iou:.1f}%) -> {out_png}",
+            file=sys.stderr,
+        )
+        return 1
+    if min_iou is None and iou_pct < 85.0:
+        print(
+            f"[!] Generated Gate 4 visual diff with low Overlay IoU ({iou_pct:.1f}% < 85.0% target) -> {out_png}",
+            file=sys.stderr,
+        )
+        return 0
+
     print(f"[✓] Generated Gate 4 visual diff (Overlay IoU: {iou_pct:.1f}%) -> {out_png}")
     return 0
 
@@ -1757,6 +1867,17 @@ def main() -> int:
         choices=["auto", "favicon16", "avatar40"],
         default="auto",
         help="Micro-surface test mode: favicon16 (SaaS) or avatar40 (F&B/Craft circle-crop + ink-spread)",
+    )
+    p_diff.add_argument(
+        "--min-iou",
+        type=float,
+        default=None,
+        help="Optional minimum Overlay IoU %% threshold (e.g. 85); returns exit code 1 if below threshold",
+    )
+    p_diff.add_argument(
+        "--receipt",
+        default=None,
+        help="Optional JSON path to record machine-verifiable Gate 4 IoU and master SVG SHA-256 receipt",
     )
 
     p_proof = sub.add_parser("render-proof", help="Render composite _preview_all_variants.png")

@@ -145,15 +145,25 @@ def extract_foreground_rgba(
 ) -> Image.Image:
     """Extract tightly cropped foreground RGBA with smooth anti-aliased alpha mask."""
     with Image.open(src_path) as raw:
-        has_alpha = raw.mode in ("RGBA", "LA")
+        has_alpha = raw.mode in ("RGBA", "LA", "PA") or "transparency" in raw.info
         im_rgba = raw.convert("RGBA") if has_alpha else None
         im_rgb = raw.convert("RGB")
 
+    if im_rgba is not None and im_rgba.getchannel("A").getextrema()[0] < 250:
+        alpha_band = im_rgba.getchannel("A")
+        bbox = alpha_band.point(lambda p: 255 if p > tolerance else 0).getbbox()
+        if not bbox:
+            bbox = (0, 0, im_rgba.width, im_rgba.height)
+        alpha = alpha_band.crop(bbox)
+        if recolor_hex:
+            fg = Image.new("RGBA", alpha.size, (*parse_hex(recolor_hex), 255))
+        else:
+            fg = im_rgba.crop(bbox)
+        fg.putalpha(alpha)
+        return fg
+
     bg_col = estimate_border_color(im_rgb)
     diff = ImageChops.difference(im_rgb, Image.new("RGB", im_rgb.size, bg_col)).convert("L")
-    if im_rgba is not None:
-        alpha_band = im_rgba.getchannel("A")
-        diff = ImageChops.lighter(diff, alpha_band)
 
     mask_bin = diff.point(lambda p: 255 if p > tolerance else 0)
     bbox = mask_bin.getbbox()

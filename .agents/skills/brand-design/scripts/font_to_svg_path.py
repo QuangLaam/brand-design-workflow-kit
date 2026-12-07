@@ -15,9 +15,12 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import re
 import struct
 import sys
+import tempfile
+import unicodedata
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
@@ -55,21 +58,26 @@ def default_cache_dir() -> Path:
         home_cache.mkdir(parents=True, exist_ok=True)
         return home_cache
     except OSError:
-        tmp_cache = Path("/tmp/brand_kit_ttf_cache")
+        tmp_cache = Path(tempfile.gettempdir()) / "brand_kit_ttf_cache"
         tmp_cache.mkdir(parents=True, exist_ok=True)
         return tmp_cache
 
 
 def fetch_static_google_ttf(family: str, weight: str, cache_dir: Path) -> Path:
     """Fetch and cache the exact static weight .ttf from Google Fonts CSS2."""
+    clean_weight = str(weight).strip()
+    if not re.fullmatch(r"\d{2,4}", clean_weight):
+        raise ValueError(f"Invalid numeric font weight: {weight!r}")
     safe_fam = re.sub(r"[^a-z0-9]+", "-", family.lower()).strip("-")
-    cache_key = hashlib.sha256(f"{family}:{weight}".encode("utf-8")).hexdigest()[:10]
-    cached = cache_dir / f"{safe_fam}-{weight}-{cache_key}.ttf"
+    cache_key = hashlib.sha256(f"{family}:{clean_weight}".encode("utf-8")).hexdigest()[:10]
+    cached = cache_dir / f"{safe_fam}-{clean_weight}-{cache_key}.ttf"
     if cached.exists() and cached.stat().st_size > 0:
-        return cached
+        head = cached.read_bytes()[:4]
+        if any(head.startswith(m) for m in TTF_MAGICS):
+            return cached
 
     fam_q = urllib.parse.quote_plus(family)
-    css_url = f"https://fonts.googleapis.com/css2?family={fam_q}:wght@{weight}&display=swap"
+    css_url = f"https://fonts.googleapis.com/css2?family={fam_q}:wght@{clean_weight}&display=swap"
     req = urllib.request.Request(css_url, headers={"User-Agent": BASIC_UA})
     with urllib.request.urlopen(req, timeout=20) as resp:
         css = resp.read().decode("utf-8")
@@ -77,11 +85,14 @@ def fetch_static_google_ttf(family: str, weight: str, cache_dir: Path) -> Path:
     match = re.search(r"url\((https://[^)]+\.ttf)\)", css)
     if not match:
         raise RuntimeError(
-            f"Google Fonts CSS2 did not return a static .ttf URL for {family!r} weight {weight}. "
+            f"Google Fonts CSS2 did not return a static .ttf URL for {family!r} weight {clean_weight}. "
             "Pass --ttf /path/to/static.ttf manually."
         )
 
     ttf_url = match.group(1)
+    parsed_host = (urllib.parse.urlparse(ttf_url).hostname or "").lower()
+    if not (parsed_host == "fonts.gstatic.com" or parsed_host.endswith(".gstatic.com")):
+        raise ValueError(f"Unexpected font download host: {parsed_host!r}")
     ttf_req = urllib.request.Request(ttf_url, headers={"User-Agent": BASIC_UA})
     with urllib.request.urlopen(ttf_req, timeout=20) as resp:
         raw = resp.read()
@@ -694,6 +705,9 @@ def main() -> int:
     cache_dir = Path(args.cache_dir) if args.cache_dir else default_cache_dir()
     ttf_path = Path(args.ttf) if args.ttf else fetch_static_google_ttf(args.family, args.weight, cache_dir)
     font = TrueTypeFont(ttf_path.read_bytes())
+    if font.units_per_em <= 0:
+        raise ValueError(f"Invalid font unitsPerEm: {font.units_per_em}")
+    text_nfc = unicodedata.normalize("NFC", args.text)
 
     scale = args.size / float(font.units_per_em)
     tracking_px = args.tracking * args.size
@@ -705,7 +719,7 @@ def main() -> int:
     glyph_paths: list[tuple[str, str]] = []
     all_points: list[tuple[float, float]] = []
 
-    for idx, ch in enumerate(args.text):
+    for idx, ch in enumerate(text_nfc):
         cp = ord(ch)
         gid = font.cmap.get(cp, 0)
         if gid == 0 and ch != " ":
@@ -730,13 +744,16 @@ def main() -> int:
         prev_gid = gid
         prev_ch = ch
 
+    safe_group_id = html.escape(args.group_id, quote=True)
+    safe_fill = html.escape(args.fill, quote=True)
+
     if args.combined_path:
         joined = " ".join(d for _, d in glyph_paths)
-        inner = f'  <path id="{args.group_id}_paths" d="{joined}"/>'
+        inner = f'  <path id="{safe_group_id}_paths" d="{joined}"/>'
     else:
         inner = "\n".join(f'  <path id="{gid}" d="{d}"/>' for gid, d in glyph_paths)
 
-    group_xml = f'<g id="{args.group_id}" fill="{args.fill}">\n{inner}\n</g>'
+    group_xml = f'<g id="{safe_group_id}" fill="{safe_fill}">\n{inner}\n</g>'
     print(group_xml)
 
     if args.standalone_svg:
@@ -756,7 +773,7 @@ def main() -> int:
         baseline_y = args.baseline - min_y
         prev_gid = None
         prev_ch = None
-        for idx, ch in enumerate(args.text):
+        for idx, ch in enumerate(text_nfc):
             gid = font.cmap.get(ord(ch), 0)
             if prev_gid is not None and prev_ch is not None:
                 cursor_x += font.get_kern(prev_gid, gid) * scale + tracking_px
@@ -774,14 +791,14 @@ def main() -> int:
             prev_ch = ch
 
         if args.combined_path:
-            s_inner = f'    <path id="{args.group_id}_paths" d="{" ".join(d for _, d in shifted_paths)}"/>'
+            s_inner = f'    <path id="{safe_group_id}_paths" d="{" ".join(d for _, d in shifted_paths)}"/>'
         else:
             s_inner = "\n".join(f'    <path id="{gid}" d="{d}"/>' for gid, d in shifted_paths)
 
         svg_doc = (
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{w:g}" height="{h:g}" viewBox="0 0 {w:g} {h:g}">\n'
-            f'  <g id="{args.group_id}" fill="{args.fill}">\n'
+            f'  <g id="{safe_group_id}" fill="{safe_fill}">\n'
             f"{s_inner}\n"
             "  </g>\n"
             "</svg>\n"

@@ -13,6 +13,8 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -35,19 +37,53 @@ def resolve_project_dir(target: str) -> Path:
     return (REPO_ROOT / "projects" / target).resolve()
 
 
+def _extract_gate_ledger_section(brief_text: str) -> str:
+    """Scope Gate ledger parsing to Section 0 so later prose/example tables cannot override statuses."""
+    m = re.search(
+        r"^##\s+0\..*?(?=^##\s+[^0]|\Z)",
+        brief_text,
+        re.MULTILINE | re.DOTALL,
+    )
+    return m.group(0) if m else brief_text
+
+
 def parse_gate_ledger(brief_text: str) -> dict[str, str]:
     """Extract { 'Gate 1': 'APPROVED', 'Gate 3A': 'PENDING', ... } from Section 0."""
     statuses: dict[str, str] = {}
+    section = _extract_gate_ledger_section(brief_text)
     row_re = re.compile(
         r"^\|\s*\*{0,2}(Gate\s+\d+[A-Za-z]?)\*{0,2}\s*\|[^|]*\|\s*`?([A-Z_]+)`?\s*\|",
         re.MULTILINE,
     )
-    for match in row_re.finditer(brief_text):
+    for match in row_re.finditer(section):
         gate_name = re.sub(r"\s+", " ", match.group(1).strip())
         # Normalize 'Gate 3a' -> 'Gate 3A'
         gate_name = re.sub(r"(\d+)([a-z]+)$", lambda m: m.group(1) + m.group(2).upper(), gate_name)
         statuses[gate_name] = match.group(2).strip().upper()
     return statuses
+
+
+def parse_gate_notes(brief_text: str) -> dict[str, str]:
+    """Extract { 'Gate 1': '<User Decision / Notes>', ... } from Section 0."""
+    notes: dict[str, str] = {}
+    section = _extract_gate_ledger_section(brief_text)
+    row_re = re.compile(
+        r"^\|\s*\*{0,2}(Gate\s+\d+[A-Za-z]?)\*{0,2}\s*\|[^|]*\|\s*`?[A-Z_]+`?\s*\|\s*([^|\n]*)",
+        re.MULTILINE,
+    )
+    for match in row_re.finditer(section):
+        gate_name = re.sub(r"\s+", " ", match.group(1).strip())
+        gate_name = re.sub(r"(\d+)([a-z]+)$", lambda m: m.group(1) + m.group(2).upper(), gate_name)
+        notes[gate_name] = match.group(2).strip()
+    return notes
+
+
+def _check_gate_note_not_placeholder(gate_name: str, gate_notes: dict[str, str], errors: list[str]) -> None:
+    note = gate_notes.get(gate_name, "")
+    if re.search(r"\*\(Awaiting\b", note, re.IGNORECASE):
+        errors.append(
+            f"{gate_name} is APPROVED but 'User Decision / Notes' still contains an untouched template placeholder ({note!r})."
+        )
 
 
 def extract_field_block(brief_text: str, field_label: str) -> str:
@@ -94,7 +130,10 @@ def extract_concept_image_refs(ref_field_text: str, project_dir: Path) -> tuple[
         if matched:
             try:
                 matched.relative_to(concepts_dir)
-                found_paths.append(matched)
+                if matched.stat().st_size == 0:
+                    missing_refs.append(f"{ref} (file is empty / 0 bytes)")
+                else:
+                    found_paths.append(matched)
             except ValueError:
                 missing_refs.append(f"{ref} (must reside inside concepts/)")
         else:
@@ -125,6 +164,7 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
 
     brief_text = brief_path.read_text(encoding="utf-8")
     gates = parse_gate_ledger(brief_text)
+    gate_notes = parse_gate_notes(brief_text)
 
     if not gates:
         errors.append(
@@ -156,12 +196,24 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
             )
             errors.append(f"Gate 1 is {g1} (expected APPROVED or SKIPPED). {hint}")
         elif g1 == "APPROVED":
+            _check_gate_note_not_placeholder("Gate 1", gate_notes, errors)
             ref_index = project_dir / "references" / "index.json"
             north_star_dir = project_dir / "references" / "00_north_star"
             if not ref_index.exists() or not ref_index.is_file():
                 errors.append(
                     f"Gate 1 is APPROVED but missing Stage 1 index: {ref_index.relative_to(project_dir)}"
                 )
+            else:
+                try:
+                    parsed_idx = json.loads(ref_index.read_text(encoding="utf-8"))
+                    if not isinstance(parsed_idx, list):
+                        errors.append(
+                            f"Stage 1 index {ref_index.relative_to(project_dir)} must be a JSON list."
+                        )
+                except (OSError, json.JSONDecodeError) as exc:
+                    errors.append(
+                        f"Stage 1 index {ref_index.relative_to(project_dir)} is not valid JSON: {exc}"
+                    )
             if not north_star_dir.exists() or not north_star_dir.is_dir():
                 errors.append(
                     f"Gate 1 is APPROVED but missing Stage 1 folder: {north_star_dir.relative_to(project_dir)}"
@@ -174,8 +226,10 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
             errors.append(
                 f"Gate 2 is {g2} (expected APPROVED). Present Stage 2 framing + roster via .agents/skills/brand-design/ and wait for explicit user approval."
             )
+        else:
+            _check_gate_note_not_placeholder("Gate 2", gate_notes, errors)
         arch_val = extract_field_block(brief_text, "Mark Architecture")
-        if arch_val or re.search(r"^\s*-\s+\*\*Mark Architecture:\*\*", brief_text, re.MULTILINE):
+        if is_five_gate or arch_val or re.search(r"^\s*-\s+\*\*Mark Architecture:\*\*", brief_text, re.MULTILINE):
             if is_pending_value(arch_val):
                 errors.append("BRIEF.md field 'Mark Architecture' is still pending or missing (choose wordmark_led | combination | integrated).")
             elif not re.search(r"\b(wordmark_led|combination|integrated)\b", arch_val, re.IGNORECASE):
@@ -204,6 +258,8 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
             errors.append(
                 f"Gate 3A is {g3a} (expected APPROVED). Draft isolated Symbol & Wordmark sheets first and wait for user lock."
             )
+        else:
+            _check_gate_note_not_placeholder("Gate 3A", gate_notes, errors)
         drafts_val = extract_field_block(brief_text, "Locked Stage 3A Drafts")
         if is_pending_value(drafts_val):
             errors.append("BRIEF.md field 'Locked Stage 3A Drafts' is still pending or missing.")
@@ -226,12 +282,16 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
                 errors.append(
                     f"Gate 3B is {g3b} (expected APPROVED). Present Stage 3B Surface Board(s) and wait for explicit user selection."
                 )
+            else:
+                _check_gate_note_not_placeholder("Gate 3B", gate_notes, errors)
         else:
             g3 = gates.get("Gate 3", "MISSING")
             if g3 != "APPROVED":
                 errors.append(
                     f"Gate 3 is {g3} (expected APPROVED). Present Concept Boards A/B/C and wait for explicit user selection."
                 )
+            else:
+                _check_gate_note_not_placeholder("Gate 3", gate_notes, errors)
 
         dir_lbl, _ = first_non_pending(
             brief_text, ("Approved Concept / Lockup Direction", "Approved Concept / Hybrid Direction")
@@ -270,17 +330,24 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
             errors.append(
                 f"Gate 4 is {g4} (expected APPROVED). Build _00_master_lockup.svg, generate _gate4_concept_vs_master.png, and wait for user visual sign-off."
             )
+        else:
+            _check_gate_note_not_placeholder("Gate 4", gate_notes, errors)
         diff_img = project_dir / "concepts" / "_gate4_concept_vs_master.png"
-        if not diff_img.exists():
+        if not diff_img.exists() or diff_img.stat().st_size == 0:
             errors.append(
-                f"Missing Stage 4 visual diff artifact: {diff_img.relative_to(project_dir)}"
+                f"Missing or empty Stage 4 visual diff artifact: {diff_img.relative_to(project_dir)}"
             )
         master_svg = project_dir / "deliverables" / "logo-svg" / "_00_master_lockup.svg"
         archived_master_svg = project_dir / "concepts" / "_00_master_lockup.svg"
-        if not master_svg.exists() and not archived_master_svg.exists():
+        active_master = (
+            master_svg
+            if (master_svg.exists() and master_svg.stat().st_size > 0)
+            else (archived_master_svg if (archived_master_svg.exists() and archived_master_svg.stat().st_size > 0) else None)
+        )
+        if active_master is None:
             existing_svgs = (
-                sorted(p for p in (project_dir / "deliverables" / "logo-svg").glob("*.svg"))
-                if (project_dir / "deliverables" / "logo-svg").exists()
+                sorted(p for p in (project_dir / "deliverables" / "logo-svg").glob("*.svg") if p.stat().st_size > 0)
+                if (not is_five_gate and (project_dir / "deliverables" / "logo-svg").exists())
                 else []
             )
             if not existing_svgs:
@@ -288,6 +355,25 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
                     f"Missing Stage 4 master SVG: {master_svg.relative_to(project_dir)} "
                     f"(or archived {archived_master_svg.relative_to(project_dir)})"
                 )
+
+        receipt_path = project_dir / "concepts" / "_gate4_receipt.json"
+        if receipt_path.exists():
+            try:
+                receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+                if not isinstance(receipt, dict) or not receipt.get("passed"):
+                    errors.append(
+                        f"Gate 4 receipt {receipt_path.relative_to(project_dir)} did not pass "
+                        f"(iou_pct={receipt.get('iou_pct') if isinstance(receipt, dict) else 'invalid'})."
+                    )
+                elif active_master is not None and receipt.get("master_svg_sha256"):
+                    cur_sha = hashlib.sha256(active_master.read_bytes()).hexdigest()
+                    if cur_sha != receipt.get("master_svg_sha256"):
+                        errors.append(
+                            f"Gate 4 receipt {receipt_path.relative_to(project_dir)} is stale: "
+                            f"{active_master.name} changed after gate4-diff ran."
+                        )
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"Invalid Gate 4 receipt {receipt_path.relative_to(project_dir)}: {exc}")
 
     return errors
 
