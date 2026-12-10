@@ -21,7 +21,15 @@ After running `ingest_refs.py` and `build_moodboard.py`, read `<project_dir>/ref
    - Report any thin/missing bucket or touchpoint vs. `BRIEF.md` alongside **3 explicit choices**:
      - *(a) Keep initial refs only* (e.g. skip `symbol/` when `wordmark_led` is chosen),
      - *(b) User supplies extra refs* into `references/raw/` using `3–4` search queries derived strictly from the initial refs' `aesthetic_lane` & materiality, or
-     - *(c) User authorizes Agent Supplemental Search* (`5–8` vetted candidates from reputable design archives anchored strictly to the initial refs' taste DNA, recorded in `supplemental_sources.json` and promoted to `00_north_star/` only after user review).
+     - *(c) User authorizes Agent Supplemental Search* (`3–8` vetted candidates anchored strictly to the initial refs' taste DNA, gathered under the **Supplemental Research Discipline** below, recorded in `references/supplemental_sources.json` with `"approved": false`, and promoted to `00_north_star/` only after explicit user review and `"approved": true`).
+
+#### Supplemental Research Discipline *(Only When User Authorizes Option 5(c))*
+1. **Primary Brand & Studio Sources First:** Prefer original brand pages, studio case studies, and verified editorial/identity archives. Avoid unattributed aggregator or stock-farm scrapers (`pinterest.*`, `pinimg.*`, `shutterstock.*`, `istockphoto.*`, `freepik.*`, `vecteezy.*`, `dreamstime.*`, `123rf.*`, `depositphotos.*`, `alamy.*`, `gettyimages.*`).
+2. **Open & Inspect Actual Images Before Staging:** Never stage blind text-search results. Open each source page, inspect the actual image, and set `"image_inspected": true` only after visual inspection.
+3. **Bounded Search Budget:** Cap research to **at most `2` search passes and `4` source pages per coverage gap**, then work strictly with the verified examples found.
+4. **Verbatim Provenance & Evergreen Date Rule:** Copy exact `source_url` verbatim (`http://` or `https://`). Strong evergreen design is welcome — populate `source_date` **only** when explicitly stated on the source page (never estimate or fabricate dates).
+5. **One Actionable `design_principle` Per Candidate:** Record `english_title`, `brand_or_creator`, exact `source_url`, and **one concrete design principle** worth exploring (e.g., `composition`, `lighting`, `crop`, `material treatment`, or `negative-space rhythm`) while keeping Form Grammar separated from literal subject matter.
+6. **History Deduplication:** Check existing `source_manifest.json` and prior `supplemental_sources.json` entries (normalized `source_url` + file hash) so follow-up search passes never repeat already-reviewed references. Validate strict compliance via `ingest_refs.py <project_dir> --strict-supplemental`.
 
 ### Mode B — Zero-Moodboard Fast Discovery (When `Gate 1 = SKIPPED`)
 Ask at most **5 concise questions** at Stage 2 start (or confirm stated assumptions against Section 1 of `BRIEF.md`) so the **User Taste Contract** is locked alongside Stage 2 framing before `gate_check.py --stage 3a`:

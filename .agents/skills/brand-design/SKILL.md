@@ -44,6 +44,7 @@ Load **ONLY** the specific reference file(s) required for the active stage—nev
 | **Stage 3A** *(Word-Map + 2D Drafting + Peer Check)* | `gate_check.py <proj> --stage 3a` | [02_exemplary_patterns_and_wit.md](./references/02_exemplary_patterns_and_wit.md) + [03_form_typography_and_color_craft.md](./references/03_form_typography_and_color_craft.md) + [04_surface_physics_and_peer_critique.md](./references/04_surface_physics_and_peer_critique.md) Part B |
 | **Stage 3B** *(Surface Proof Boards + Font Verification)* | `gate_check.py <proj> --stage 3b` | [03_form_typography_and_color_craft.md](./references/03_form_typography_and_color_craft.md) (§3–4) |
 | **Stage 4 & Stage 5** *(Master SVG, IoU Diff, Suite & Fonts)* | `gate_check.py <proj> --stage 4` / `5` | [05_optical_and_svg_production.md](./references/05_optical_and_svg_production.md) |
+| **Post-Stage 5** *(Read-Only Applied Visual Study / Daily Moodboard)* | `gate_check.py <proj> --stage study` | [06_post_delivery_visual_studies.md](./references/06_post_delivery_visual_studies.md) |
 
 ---
 
@@ -74,7 +75,7 @@ Load **ONLY** the specific reference file(s) required for the active stage—nev
    - Scan **only 100% pure user-supplied initial references** first—never auto-scrape or inject web images before Gate 1 (prevents Taste Contamination and preserves intentional empty buckets such as empty `symbol/` for `wordmark_led`).
    - Read `<project_dir>/references/north_star_digest.md` (`<150` lines) — specifically the 4 `00_north_star/` buckets, **`Gate 1 Taste & Architecture Signals`**, and coverage gaps vs. `BRIEF.md`.
    - Present a concise summary of the North Star DNA + detected conflicting `mark_structure` & `aesthetic_lane` clusters + any surface/bucket coverage gaps.
-   - Run the **Gate 1 Taste Interview** per [01_discovery_taste_and_mark_types.md](./references/01_discovery_taste_and_mark_types.md) (citing real `#ID` items) to lock the **User Taste Contract** (`Mark Architecture`, `Hero Taste Anchors`, `Selected Aesthetic Lane(s)`, `Abstraction & Form Tension`, `Signature Hook & Personal Anti-Taste`) **and confirm whether to supplement any missing refs** (keep as-is / user drops via tailored queries / user authorizes Taste-Anchored agent search into `supplemental_sources.json`). Leave `Gate 1 = PENDING` until the user replies.
+   - Run the **Gate 1 Taste Interview** per [01_discovery_taste_and_mark_types.md](./references/01_discovery_taste_and_mark_types.md) (citing real `#ID` items) to lock the **User Taste Contract** (`Mark Architecture`, `Hero Taste Anchors`, `Selected Aesthetic Lane(s)`, `Abstraction & Form Tension`, `Signature Hook & Personal Anti-Taste`) **and confirm whether to supplement any missing refs** (keep as-is / user drops via tailored queries / user authorizes Taste-Anchored agent search under the **Supplemental Research Discipline** — primary brand/studio pages, `<= 2` search passes / `<= 4` source pages, visually inspected images, verbatim `source_url`, and `1` actionable `design_principle` — saved into `supplemental_sources.json` and validated via `ingest_refs.py --strict-supplemental` only after user review). Leave `Gate 1 = PENDING` until the user replies.
 
 ---
 
@@ -145,3 +146,12 @@ Follow exact CLI recipes and optical checks in [05_optical_and_svg_production.md
 2. **Stage 5 (`gate_check.py <project_dir> --stage 5`):**
    - Derive all surface-mapped `.svg` variants strictly from master geometry (using `<g id="submark">` or `<g id="monogram">` for `wordmark_led` square tiles; archiving `_00_master_lockup.svg` into `<project_dir>/concepts/`).
    - Run `verify_svg_suite.py audit --style <geometric|organic> --check-cmyk --strict-warn` and `verify_svg_suite.py render-proof --cvd-strip`, inspect `_preview_all_variants.png` via `read_file`, package verified offline fonts via `package_google_fonts.py --brief <project_dir>/BRIEF.md --zip`, optionally export W3C DTCG `tokens/brand-tokens.json` + `tokens/tokens.css` + `DESIGN.md` via `export_brand_tokens.py`, and write `<project_dir>/deliverables/README.md`.
+
+---
+
+## Optional Post-Stage 5 Extension — Read-Only Applied Visual Studies (Daily / Campaign Moodboard)
+
+Once Stage 5 deliverables are complete, follow [06_post_delivery_visual_studies.md](./references/06_post_delivery_visual_studies.md) to run bounded visual research for campaign, packaging, photography, or editorial art direction **without modifying `BRIEF.md` or `deliverables/`**:
+1. Run `gate_check.py <project_dir> --stage study` and `visual_study.py context <project_dir> --category "<CATEGORY>"` (snapshots read-only brand context + SHA-256 integrity seal + `studies/history.json`).
+2. Discover up to `3` primary brand/studio references (`<= 2` search passes, `<= 4` source pages, actual images inspected, verbatim `source_url`, `1` actionable `design_principle` each) and validate via `visual_study.py validate-refs`.
+3. Generate **ONE** labelled `A–C` board of original visual studies translating those formal levers through the approved Brand Kit (`visual_study.py compose-board`), inspect via `read_file`, and close with `visual_study.py finalize` (verifies read-only SHA-256 integrity, logs actual pixel dimensions + `REPORT.md`, updates `studies/history.json`, and leaves publishing/Memory/schedule changes strictly to the user).

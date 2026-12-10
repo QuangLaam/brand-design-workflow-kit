@@ -566,22 +566,89 @@ def fit_cubic_span(
     return left + right
 
 
+def _max_collinear_deviation(span: list[tuple[float, float]]) -> float:
+    """Return max perpendicular distance (px) from interior span points to chord p0->p1."""
+    if len(span) <= 2:
+        return 0.0
+    p0, p1 = span[0], span[-1]
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+    chord = math.hypot(dx, dy)
+    if chord < 1e-6:
+        return max(dist(p, p0) for p in span[1:-1])
+    inv_chord = 1.0 / chord
+    cross_const = p1[0] * p0[1] - p1[1] * p0[0]
+    max_d = 0.0
+    for pt in span[1:-1]:
+        # Perpendicular distance to infinite line + projection check within segment bounds
+        perp = abs(dy * pt[0] - dx * pt[1] + cross_const) * inv_chord
+        t_proj = ((pt[0] - p0[0]) * dx + (pt[1] - p0[1]) * dy) * (inv_chord * inv_chord)
+        if t_proj < 0.0:
+            d = dist(pt, p0)
+        elif t_proj > 1.0:
+            d = dist(pt, p1)
+        else:
+            d = perp
+        if d > max_d:
+            max_d = d
+    return max_d
+
+
 def detect_corner_indices(pts: list[tuple[float, float]], corner_angle_deg: float) -> list[int]:
     n = len(pts)
-    corners: list[int] = []
-    # Measure turning angle across a +/- 2 step window to avoid pixel jitter false corners
-    step = 2 if n >= 12 else 1
-    for i in range(n):
-        p_prev = pts[(i - step) % n]
+    if n < 3:
+        return []
+
+    def _walk_chord(start: int, direction: int, target_len: float) -> tuple[float, float]:
+        acc = 0.0
+        cur = start
+        for _ in range(n):
+            nxt = (cur + direction) % n
+            acc += dist(pts[cur], pts[nxt])
+            cur = nxt
+            if acc >= target_len or cur == start:
+                break
+        return pts[cur]
+
+    def _turn_angle(i: int, min_chord: float) -> float:
+        p_prev = _walk_chord(i, -1, min_chord) if min_chord > 0 else pts[(i - 1) % n]
         p_cur = pts[i]
-        p_next = pts[(i + step) % n]
+        p_next = _walk_chord(i, 1, min_chord) if min_chord > 0 else pts[(i + 1) % n]
         v1 = normalize(sub(p_cur, p_prev))
         v2 = normalize(sub(p_next, p_cur))
         cos_a = max(-1.0, min(1.0, dot(v1, v2)))
-        ang = math.degrees(math.acos(cos_a))
-        if ang >= corner_angle_deg:
-            if not corners or (i - corners[-1]) > step:
-                corners.append(i)
+        return math.degrees(math.acos(cos_a))
+
+    # Compare ~6px and ~12px chord-walk angles so pixel staircases on diagonals never trigger false corners
+    angles = [max(_turn_angle(i, 6.0), _turn_angle(i, 12.0)) for i in range(n)]
+    window = 2 if n >= 12 else 1
+
+    cand_indices: list[int] = []
+    for i in range(n):
+        ang = angles[i]
+        if ang < corner_angle_deg:
+            continue
+        is_peak = True
+        for off in range(-window, window + 1):
+            if off == 0:
+                continue
+            j = (i + off) % n
+            # Skip non-local suppression across long straight spans (>12px away)
+            if dist(pts[i], pts[j]) > 14.0:
+                continue
+            other = angles[j]
+            if other > ang + 1e-6 or (abs(other - ang) <= 1e-6 and off < 0):
+                is_peak = False
+                break
+        if is_peak:
+            cand_indices.append(i)
+
+    corners: list[int] = []
+    for i in cand_indices:
+        if not corners:
+            corners.append(i)
+            continue
+        if dist(pts[i], pts[corners[-1]]) >= 4.0 and dist(pts[i], pts[corners[0]]) >= 4.0:
+            corners.append(i)
     return corners
 
 
@@ -589,12 +656,14 @@ def loop_to_svg_subpath(
     raw_pts: list[tuple[float, float]],
     smoothness: float,
     corner_angle: float,
+    line_tol: float | None = None,
 ) -> str:
     pts = simplify_closed_loop(raw_pts, eps=0.45)
     n = len(pts)
     if n < 3:
         return ""
 
+    eff_line_tol = max(1.15, smoothness * 0.85) if line_tol is None else float(line_tol)
     corners = detect_corner_indices(pts, corner_angle)
     if not corners:
         # Split smooth loop at two opposing extrema so closed curve fits accurately
@@ -603,7 +672,7 @@ def loop_to_svg_subpath(
     else:
         anchors = corners
 
-    segs: list[tuple[tuple[float, float], tuple[float, float], tuple[float, float], tuple[float, float]]] = []
+    segs: list[tuple] = []
     m = len(anchors)
     for idx_a in range(m):
         i0 = anchors[idx_a]
@@ -615,26 +684,53 @@ def loop_to_svg_subpath(
         if len(span) < 2:
             continue
 
+        span_chord = dist(span[0], span[-1])
+        span_tol = max(eff_line_tol, min(4.5, 0.018 * span_chord)) if eff_line_tol > 0.0 else 0.0
+        if eff_line_tol > 0.0 and _max_collinear_deviation(span) <= span_tol:
+            segs.append(("L", span[0], span[-1]))
+            continue
+
         is_c0 = i0 in corners
         is_c1 = i1 in corners
+        # Pick tangent point >= 6px away along span so 1-2px corner blur never hijacks tangent direction
+        k_fwd = len(span) - 1
+        acc = 0.0
+        for si in range(1, len(span)):
+            acc += dist(span[si - 1], span[si])
+            if acc >= 6.0:
+                k_fwd = si
+                break
+        k_bwd = 0
+        acc = 0.0
+        for si in range(len(span) - 2, -1, -1):
+            acc += dist(span[si + 1], span[si])
+            if acc >= 6.0:
+                k_bwd = si
+                break
         if is_c0:
-            t1 = normalize(sub(span[1], span[0]))
+            t1 = normalize(sub(span[k_fwd], span[0]))
         else:
-            t1 = normalize(sub(pts[(i0 + 1) % n], pts[(i0 - 1) % n]))
+            t1 = normalize(sub(pts[(i0 + 2) % n], pts[(i0 - 2) % n]))
         if is_c1:
-            t2 = normalize(sub(span[-2], span[-1]))
+            t2 = normalize(sub(span[k_bwd], span[-1]))
         else:
-            t2 = normalize(sub(pts[(i1 - 1) % n], pts[(i1 + 1) % n]))
+            t2 = normalize(sub(pts[(i1 - 2) % n], pts[(i1 + 2) % n]))
 
-        segs.extend(fit_cubic_span(span, t1, t2, smoothness))
+        for bp0, bc1, bc2, bp3 in fit_cubic_span(span, t1, t2, smoothness):
+            segs.append(("C", bp0, bc1, bc2, bp3))
 
     if not segs:
         return ""
-    parts = [f"M {fmt_num(segs[0][0][0])} {fmt_num(segs[0][0][1])}"]
-    for _p0, c1, c2, p3 in segs:
-        parts.append(
-            f"C {fmt_num(c1[0])} {fmt_num(c1[1])}, {fmt_num(c2[0])} {fmt_num(c2[1])}, {fmt_num(p3[0])} {fmt_num(p3[1])}"
-        )
+    parts = [f"M {fmt_num(segs[0][1][0])} {fmt_num(segs[0][1][1])}"]
+    for seg in segs:
+        if seg[0] == "L":
+            p3 = seg[2]
+            parts.append(f"L {fmt_num(p3[0])} {fmt_num(p3[1])}")
+        else:
+            _, _p0, c1, c2, p3 = seg
+            parts.append(
+                f"C {fmt_num(c1[0])} {fmt_num(c1[1])}, {fmt_num(c2[0])} {fmt_num(c2[1])}, {fmt_num(p3[0])} {fmt_num(p3[1])}"
+            )
     parts.append("Z")
     return " ".join(parts)
 
@@ -1041,13 +1137,19 @@ def trace_single_component(args: argparse.Namespace) -> int:
         print("[✗] No foreground ink detected to trace.", file=sys.stderr)
         return 1
 
+    line_tol = getattr(args, "line_tol", None)
     path_elems: list[str] = []
     all_pts: list[tuple[float, float]] = []
     for l_idx, (hx, grid, w, h) in enumerate(layers, 1):
         loops = marching_squares_loops(grid, w, h, min_area=args.min_area)
         subpaths: list[str] = []
         for loop in loops:
-            sp_d = loop_to_svg_subpath(loop, smoothness=args.smoothness, corner_angle=args.corner_angle)
+            sp_d = loop_to_svg_subpath(
+                loop,
+                smoothness=args.smoothness,
+                corner_angle=args.corner_angle,
+                line_tol=line_tol,
+            )
             if sp_d:
                 subpaths.append(sp_d)
                 all_pts.extend(loop)
@@ -1137,6 +1239,12 @@ def main() -> int:
     parser.add_argument("--group-id", default="symbol", help="Semantic <g id='...'> name (default: symbol)")
     parser.add_argument("--smoothness", type=float, default=1.4, help="Max Bezier fit error in px (lower = tighter, higher = smoother)")
     parser.add_argument("--corner-angle", type=float, default=65.0, help="Corner turning angle threshold in degrees (default 65)")
+    parser.add_argument(
+        "--line-tol",
+        type=float,
+        default=None,
+        help="Max perpendicular deviation in px to emit straight L segment instead of Cubic C (default: max(1.15, 0.85*smoothness); 0 disables)",
+    )
     parser.add_argument("--min-area", type=float, default=25.0, help="Minimum contour area in px^2 to keep (default 25)")
     parser.add_argument("--padding", type=float, default=24.0, help="SVG viewBox padding (default 24)")
     args = parser.parse_args()

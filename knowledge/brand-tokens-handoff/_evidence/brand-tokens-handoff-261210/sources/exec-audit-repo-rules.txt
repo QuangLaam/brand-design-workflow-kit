@@ -1,0 +1,27 @@
+Command: python3 -c '
+import inspect, sys
+sys.path.insert(0, "/Users/quanglaam/brand-design-workflow-kit/.agents/skills/brand-design/scripts")
+import export_brand_tokens as ebt, verify_svg_suite as vss
+print("EBT_REL_LUM_LINE:", [l.strip() for l in inspect.getsource(ebt.relative_luminance).splitlines() if "0.03928" in l or "0.04045" in l])
+print("VSS_REL_LUM_LINE:", [l.strip() for l in inspect.getsource(vss.relative_luminance).splitlines() if "0.03928" in l or "0.04045" in l])
+print("VSS_CVD_LIN_LINE:", [l.strip() for l in inspect.getsource(vss.simulate_cvd_image).splitlines() if "0.04045" in l])
+print("VSS_CVD_KEYS:", sorted(vss._CVD_MATRICES.keys()))
+dtcg = ebt.build_dtcg_tokens("Wing", ebt.parse_color_args(["primary=#23272E","accent=#2DD4BF","surface-light=#E5E9EF","surface-dark=#23272E"], []), ebt.parse_font_args(["display=Space Grotesk:600,700","sans=Plus Jakarta Sans:400,600"]), "sharp")
+print("DTCG_SCHEMA_FIELD:", dtcg["$schema"])
+print("DTCG_COLOR_PRIM_TYPE_OF_VALUE:", type(dtcg["primitive"]["color"]["primary"]["$value"]).__name__, repr(dtcg["primitive"]["color"]["primary"]["$value"]))
+print("DTCG_DIM_TYPE_OF_VALUE:", type(dtcg["primitive"]["spacing"]["4"]["$value"]).__name__, repr(dtcg["primitive"]["spacing"]["4"]["$value"]))
+print("DTCG_TYPO_LINEHEIGHT_TYPE:", type(dtcg["semantic"]["typography"]["display"]["$value"]["lineHeight"]).__name__, repr(dtcg["semantic"]["typography"]["display"]["$value"]["lineHeight"]))
+print("WING_CONTRAST_EXT:", dtcg["$extensions"]["brandkit"]["wcag_contrast"])
+'
+Exit: 0
+Ran: 2026-12-10T15:23:30+00:00
+
+EBT_REL_LUM_LINE: ['return s / 12.92 if s <= 0.03928 else ((s + 0.055) / 1.055) ** 2.4']
+VSS_REL_LUM_LINE: ['return cf / 12.92 if cf <= 0.03928 else ((cf + 0.055) / 1.055) ** 2.4']
+VSS_CVD_LIN_LINE: ['(i / 255.0) / 12.92 if (i / 255.0) <= 0.04045 else ((i / 255.0 + 0.055) / 1.055) ** 2.4']
+VSS_CVD_KEYS: ['deuteranopia', 'protanopia']
+DTCG_SCHEMA_FIELD: https://tr.designtokens.org/format/
+DTCG_COLOR_PRIM_TYPE_OF_VALUE: str '#23272e'
+DTCG_DIM_TYPE_OF_VALUE: str '16px'
+DTCG_TYPO_LINEHEIGHT_TYPE: str '1.1'
+WING_CONTRAST_EXT: {'primary_on_light': 12.3, 'accent_on_light': 1.53, 'ink_on_light': 15.12, 'ink_on_dark': 13.88}

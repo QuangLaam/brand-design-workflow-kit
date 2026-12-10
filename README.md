@@ -17,7 +17,7 @@ Weak AI identity work fails in three places:
 2. **Artboard-First Failure:** A mark looks acceptable on a clean white artboard, then vanishes on dark liquid cups, gets hidden by the customer's hand, plugs shut on a rubber stamp, or breaks stacked Vietnamese diacritics (`ắ, ệ, ữ`).
 3. **Gate Skipping & Vector Drift:** Without deterministic CLI pre-flight guards (`gate_check.py`), script-rendered `1-bit` & overlay visual diffs (`build_peer_sheet.py`, `verify_svg_suite.py gate4-diff`), and real outline extraction (`font_to_svg_path.py`, `trace_organic_svg.py`), agents silently skip user decisions or hand-code distorted SVGs.
 
-This kit solves all three with **One Unified Master Skill (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..05_*.md`), backed by **`11` dependency-free Python tools** (`2` workspace orchestration scripts + `9` skill production scripts using Python 3.10+ stdlib + `Pillow`; Stage 4–5 SVG rasterization uses an installed system backend such as `rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) across a strict **5-Stage, 5-Gate Pipeline**:
+This kit solves all three with **One Unified Master Skill (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..06_*.md`), backed by **`13` self-contained Python tools** (plus `2` thin root wrappers using Python 3.10+ stdlib + `Pillow`; Stage 4–5 SVG rasterization uses an installed system backend such as `rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) across a strict **5-Stage, 5-Gate Pipeline** plus an optional **Post-Stage 5 Read-Only Applied Visual Study** extension:
 
 ```mermaid
 flowchart LR
@@ -47,27 +47,29 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 ### Craft Knowledge (`references/` — Progressive Stage Loading)
 | File | Loaded At | Purpose |
 | :--- | :--- | :--- |
-| [`01_discovery_taste_and_mark_types.md`](./.agents/skills/brand-design/references/01_discovery_taste_and_mark_types.md) | Gate 1 / Stage 2 | Ref-Grounded Taste Interview (with Consent-Gated Supplemental Refs), Form Grammar vs. Subject Separation, Multi-Offering Neutrality, **5-Axis Taste Contract** & **8 Mark Types** matrix |
+| [`01_discovery_taste_and_mark_types.md`](./.agents/skills/brand-design/references/01_discovery_taste_and_mark_types.md) | Gate 1 / Stage 2 | Ref-Grounded Taste Interview (with Consent-Gated Supplemental Research Discipline: primary sources, `<= 2` search passes / `<= 4` pages, `1` design principle), Form Grammar vs. Subject Separation, Multi-Offering Neutrality, **5-Axis Taste Contract** & **8 Mark Types** matrix |
 | [`02_exemplary_patterns_and_wit.md`](./.agents/skills/brand-design/references/02_exemplary_patterns_and_wit.md) | Stage 3A | Word-Mapping (`8–12` one-liners → Top `3`), Multi-Offering Neutrality & Local Cultural `1-Bit` Silhouette Read, and sector-balanced **Visual Wit** archetypes |
 | [`03_form_typography_and_color_craft.md`](./.agents/skills/brand-design/references/03_form_typography_and_color_craft.md) | Stage 3A / 3B | **6-Point Micro-Form Grammar** (defeats stock clip-art & sausage script) + `1-bit` order of ops + **4 Type Ownership Levels** |
 | [`04_surface_physics_and_peer_critique.md`](./.agents/skills/brand-design/references/04_surface_physics_and_peer_critique.md) | Stage 2 / Stage 3A | Physical (`40–48px` circle + `>=1.2mm` print gap) vs Digital (`16px` pixel-grid) framing, **10-Dimension Peer Critique Scorecard**, and Single-Track Client Revision Loop |
 | [`05_optical_and_svg_production.md`](./.agents/skills/brand-design/references/05_optical_and_svg_production.md) | Stage 4 / Stage 5 | Anti-bone-effect squircle (`1.3r` / `0.6r`), 6 optical corrections, empirical anchor ceilings, exact Stage 4–5 CLI recipes |
+| [`06_post_delivery_visual_studies.md`](./.agents/skills/brand-design/references/06_post_delivery_visual_studies.md) | Post-Stage 5 | Read-only Applied Visual Study / Daily Moodboard workflow: translates `1–3` verified primary-source refs into ONE `A–C` creative-review board through the delivered Brand Kit |
 
 ### Deterministic Scripts (`.agents/skills/brand-design/scripts/` + `scripts/`)
 | Script | Responsibility |
 | :--- | :--- |
 | [`scripts/new_project.py`](./scripts/new_project.py) | Scaffolds isolated `./projects/<slug>/` workspaces from [`templates/BRIEF.template.md`](./templates/BRIEF.template.md) |
-| [`scripts/gate_check.py`](./scripts/gate_check.py) | Enforces Hard-Gate preconditions (`--stage 2\|3a\|3b\|4\|5`) and Taste/Roster/Concept locks (backward-compatible with 4-gate ledgers) |
-| [`ingest_refs.py`](./.agents/skills/brand-design/scripts/ingest_refs.py) | Source-agnostic importer: raw drops, Finder subfolders/prefixes, `NOTES.md`, legacy `eagle_source_map.json`, optional `--from-eagle <.library>` |
+| [`scripts/gate_check.py`](./scripts/gate_check.py) | Enforces Hard-Gate preconditions (`--stage 2\|3a\|3b\|4\|5\|study`) and Taste/Roster/Concept/Delivery locks (backward-compatible with 4-gate ledgers) |
+| [`ingest_refs.py`](./.agents/skills/brand-design/scripts/ingest_refs.py) | Source-agnostic importer: raw drops, Finder subfolders/prefixes, `NOTES.md`, legacy `eagle_source_map.json`, optional `--from-eagle <.library>`, URL/SHA-256 dedup, and `--strict-supplemental` primary-source provenance guard |
 | [`build_moodboard.py`](./.agents/skills/brand-design/scripts/build_moodboard.py) | Lossless metadata merge, role-scoped `00_north_star/` buckets (with non-empty `palette_craft/` fallback), `aesthetic_lane` signals, `<150`-line digest, and interactive `moodboard.html` |
 | [`stage_clean_refs.py`](./.agents/skills/brand-design/scripts/stage_clean_refs.py) | Crops clean mark-only / wordmark-only anchors, enforces `ImagePaths <= 3` batch hygiene, and composites deterministic Stage 3B 2D specimen panels (`--compose-3b-panel`) |
 | [`build_peer_sheet.py`](./.agents/skills/brand-design/scripts/build_peer_sheet.py) | Builds deterministic Stage 3A **Peer Taste Sheet**: `5★` Hero Anchors beside drafts + Otsu `1-bit` positive/reversed + `40px` circle ink-spread or `16px` pixel survival |
 | [`verify_google_fonts.py`](./.agents/skills/brand-design/scripts/verify_google_fonts.py) | Verifies required language subsets (`--brief` auto-inferred, e.g. `latin` or `vietnamese`) & static `glyf` TTF availability *before* Stage 3B proposals |
 | [`font_to_svg_path.py`](./.agents/skills/brand-design/scripts/font_to_svg_path.py) | Zero-dependency TrueType + OpenType `GPOS` kerning extractor → pure-`<path>` glyph outlines |
 | [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, or omit `--symbol-svg` for `wordmark_led`) |
-| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`, `--check-cmyk`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), and luminance-aware `render-proof` (`--cvd-strip`) |
+| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`, `--check-cmyk`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), luminance-aware `render-proof` (`--cvd-strip`), and `doctor` preflight |
 | [`package_google_fonts.py`](./.agents/skills/brand-design/scripts/package_google_fonts.py) | Bundles offline `.ttf`, `OFL.txt`, `.woff2`, `fonts.css`, and client-ready `.zip` |
 | [`export_brand_tokens.py`](./.agents/skills/brand-design/scripts/export_brand_tokens.py) | Emits Stage 5 W3C DTCG `tokens/brand-tokens.json`, `tokens/tokens.css`, and Google Labs `DESIGN.md` for downstream UI/Figma handoff |
+| [`visual_study.py`](./.agents/skills/brand-design/scripts/visual_study.py) | Post-Stage 5 Read-Only Applied Visual Study engine: SHA-256 brand-kit integrity seal, search-budget & primary-source validator, `A–C` board composer, `REPORT.md` & `studies/history.json` dedup |
 
 ---
 
@@ -113,8 +115,8 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 │       └── brand-design/                                  # Self-contained Unified Master Skill
 │           ├── SKILL.md                                   # Includes Runtime Capability Mapping table
 │           ├── templates/BRIEF.template.md                # Bundled brief template for standalone installs
-│           ├── references/01..05_*.md                     # Progressive-loaded Art Direction & Production guides
-│           └── scripts/                                   # 12 stdlib + Pillow tools + co-located tests/
+│           ├── references/01..06_*.md                     # Progressive-loaded Art Direction, Production & Visual Study guides
+│           └── scripts/                                   # 13 stdlib + Pillow tools + co-located tests/
 ├── examples/
 │   ├── design-os-games/                                   # End-to-end 5-Stage, 5-Gate DESIGN:OS Games case study
 │   └── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
@@ -125,7 +127,8 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
         ├── BRIEF.md                                       # Single source of truth across chat sessions
         ├── references/                                    # raw/, 00_north_star/, 05_surface_benchmarks/, moodboard.html
         ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_concept_vs_master.png
-        └── deliverables/                                  # Clean client/dev handoff (README.md, logo-svg/, fonts/)
+        ├── deliverables/                                  # Clean client/dev handoff (README.md, logo-svg/, fonts/)
+        └── studies/                                       # Optional Post-Stage 5 read-only Applied Visual Studies (history.json + A-C boards)
 ```
 
 ---

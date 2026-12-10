@@ -1,0 +1,157 @@
+Source-URL: https://en.wikipedia.org/wiki/Three-point_lighting
+Fetched: 2026-12-10T15:53:58+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Setup
+Toggle Setup subsection
+1.1
+Key Light
+1.2
+Fill Light
+1.3
+Backlight
+2
+Four point lighting
+3
+Gallery
+4
+References
+Toggle the table of contents
+Three-point lighting
+6 languages
+Español
+Français
+Galego
+한국어
+Nederlands
+தமிழ்
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Lighting technique
+A typical three-point lighting setup
+Three-point lighting is a standard method used in visual media such as theatre, video, film, still photography, computer-generated imagery and 3D computer graphics.[1][2] By using three separate positions, the photographer can illuminate the shot's subject (such as a person) however desired, while also controlling (or eliminating) the shadows produced by direct lighting.
+Setup
+[edit]
+Key Light
+[edit]
+The key light, as the name suggests, shines directly upon the subject and serves as its principal illuminator; more than anything else, the strength, color and angle of the key determines the shot's overall lighting design. It is usually placed between 30 and 45 degrees to one side of the camera–subject axis and elevated 30 to 45 degrees above it, imitating a natural source such as the sun or an interior lamp.[2]
+In indoor shots, the key is commonly a specialized lamp, or a camera's flash. In outdoor daytime shots, the Sun often serves as the key light. In this case, of course, the photographer cannot set the light in the exact position they want, so instead arranges the shot to best capture the sunlight, perhaps after waiting for the sun to position itself just right.
+Fill Light
+[edit]
+An animated demonstration of three-point lighting
+The fill light also shines on the subject, but from a side angle relative to the key, usually from the opposite side of the camera at 30 to 45 degrees to the camera–subject axis, and is often placed at a lower position than the key, at about the height of the camera.[2] It balances the key by illuminating shaded surfaces, and lessening or eliminating chiaroscuro effects, such as the shadow cast by a person's nose upon the rest of the face. It is usually a softer, more diffuse and less bright light than the key;[2] its brightness is often up to half that of the key. A fill light that is too intense gives a flat, low-contrast image.[2] Not using a fill at all can result in stark contrasts (due to shadows) across the subject's surface, depending upon the key light's harshness. Sometimes, as in low-key lighting, this is a deliberate effect, but shots intended to look more natural and less stylistic require a fill.
+In some situations a photographer can use a reflector (such as a piece of white cardstock mounted off-camera, or even a white-painted wall) as a fill light instead of an actual lamp. Reflecting and redirecting the key light's rays back upon the subject from a different angle can cause a softer, subtler effect than using another lamp.
+Backlight
+[edit]
+The back, hair, or shoulder light shines on the subject from behind and usually from above, typically, though not necessarily, to one side.[2] Backlight is different from a kick or kicker in that it contributes to a portion of the shading on the visible surface of the subject.
+Backlighting provides the subject a rim of light, which separates the subject from the background and highlights contours, especially along the upper part of the subject.[2] This creates a thin outline around the subject without necessarily hitting its front visible surface.
+Four point lighting
+[edit]
+A typical four-point lighting setup
+The addition of a fourth light, the background light, makes for a four-point lighting setup.
+The background light is placed behind the subject(s), on a high grid, or low to the ground. Unlike the other three lights, which illuminate foreground elements like actors and props, it illuminates background elements, such as walls or outdoor scenery. This technique can be used to eliminate shadows cast by foreground elements onto the background, or to draw more attention to the background. It also helps to offset the single eye nature of the camera by giving depth to the composition.
+Gallery
+[edit]
+Three-point lighting from front
+Three-point lighting from back
+Example of completed three-point lighting setup
+References
+[edit]
+↑ Diyphotography.net
+1 2 3 4 5 6 7 Owen, G. Scott (2 November 1998). "Lighting for film and video". HyperGraph. ACM SIGGRAPH. Retrieved 28 October 2026.
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Three-point_lighting&oldid=1382475737"
+Categories:
+Cinematography
+Photographic techniques
+Photographic lighting
+Stage lighting
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Articles containing video clips
+This page was last edited on 28 October 2026, at 22:11 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Three-point lighting
+6 languages
+Add topic

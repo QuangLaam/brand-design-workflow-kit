@@ -228,6 +228,7 @@ def build_north_star_digest(
             swatches = ", ".join((it.get("colors") or it.get("user_colors") or [])[:4]) or "n/a"
             u_note = flatten_one_line(str(it.get("user_note") or ""), 200)
             a_note = flatten_one_line(str(it.get("ai_note") or it.get("note") or ""), 170)
+            principle = flatten_one_line(str(it.get("design_principle") or ""), 130)
             rel_ns = (
                 it.get("palette_craft_path")
                 if bucket == "palette_craft" and it.get("palette_craft_path")
@@ -237,6 +238,7 @@ def build_north_star_digest(
             lines.append(
                 f"- **`#{it['index']:02d}` `{rel_ns}`** {meta_tag} (`{swatches}`)"
                 + (f" — **User Note:** {u_note}" if u_note else "")
+                + (f" | **Principle:** {principle}" if principle else "")
                 + (f" | **Craft:** {a_note}" if a_note else "")
             )
         lines.append("")
@@ -458,6 +460,12 @@ def main() -> int:
             record.setdefault("source_id", man.get("source_id") or man.get("eagle_id"))
         if man.get("original_name"):
             record.setdefault("original_name", man.get("original_name"))
+        for prov_key in ("source_url", "source_type", "brand_or_creator", "design_principle", "source_date"):
+            val = item.get(prov_key) or man.get(prov_key)
+            if val:
+                record[prov_key] = str(val).strip()
+        if "image_inspected" in item or "image_inspected" in man:
+            record["image_inspected"] = bool(item.get("image_inspected", man.get("image_inspected")))
 
         enriched.append(record)
 

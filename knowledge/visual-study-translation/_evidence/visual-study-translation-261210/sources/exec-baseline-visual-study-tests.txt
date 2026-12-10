@@ -1,0 +1,15 @@
+Command: python3 -m unittest discover -s /Users/quanglaam/brand-design-workflow-kit/tests -p test_research_discipline_and_visual_study.py -v
+Exit: 0
+Ran: 2026-12-10T15:54:07+00:00
+
+test_trace_organic_emits_straight_L_segments_on_polygonal_shapes (test_research_discipline_and_visual_study.TestGeometricTracingAndBowedGuard.test_trace_organic_emits_straight_L_segments_on_polygonal_shapes) ... ok
+test_verify_svg_suite_geometric_warns_on_bowed_all_cubic_polygon (test_research_discipline_and_visual_study.TestGeometricTracingAndBowedGuard.test_verify_svg_suite_geometric_warns_on_bowed_all_cubic_polygon) ... ok
+test_end_to_end_visual_study_and_readonly_integrity_guard (test_research_discipline_and_visual_study.TestPostStage5VisualStudy.test_end_to_end_visual_study_and_readonly_integrity_guard) ... ok
+test_gate_check_study_requires_delivered_production_svgs (test_research_discipline_and_visual_study.TestPostStage5VisualStudy.test_gate_check_study_requires_delivered_production_svgs) ... ok
+test_validate_refs_enforces_budget_aggregators_dates_and_history_dedup (test_research_discipline_and_visual_study.TestPostStage5VisualStudy.test_validate_refs_enforces_budget_aggregators_dates_and_history_dedup) ... ok
+test_strict_supplemental_enforces_primary_sources_provenance_and_dedup (test_research_discipline_and_visual_study.TestSupplementalResearchDiscipline.test_strict_supplemental_enforces_primary_sources_provenance_and_dedup) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.043s
+
+OK

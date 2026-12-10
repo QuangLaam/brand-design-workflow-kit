@@ -1,0 +1,374 @@
+Source-URL: https://en.wikipedia.org/wiki/Trade_dress
+Fetched: 2026-12-10T15:53:56+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Overview
+2
+By country
+Toggle By country subsection
+2.1
+United Kingdom
+2.2
+United States
+2.2.1
+Statutory source
+2.2.2
+Formal registration
+2.2.3
+Legal requirements
+2.2.3.1
+Functionality
+2.2.3.2
+Distinctiveness
+2.2.4
+Protection for electronic interfaces and websites
+3
+Similar concepts in other countries
+Toggle Similar concepts in other countries subsection
+3.1
+China
+4
+See also
+5
+References
+Toggle the table of contents
+Trade dress
+5 languages
+العربية
+Azərbaycanca
+日本語
+한국어
+Українська
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Characteristics of visual appearance of a product
+Intellectual property
+Authors' rights
+Copyleft
+Copyright
+Database right
+Farmers' rights
+Geographical indication
+Indigenous intellectual property
+Industrial design right
+Integrated circuit layout design protection
+Intellectual property infringement
+Literary property
+Moral rights
+Patent
+Peasants' rights
+Plant breeders' rights
+Plant genetic resources
+Proprietary software
+Related rights
+Sound recording copyright
+Supplementary protection certificate
+Trade dress
+Trade secret
+Trademark
+Utility model
+Patent infringement
+Related topics
+Abandonware
+Artificial intelligence and copyright
+Brand protection
+Copyright abolition
+Copyright troll
+Criticism of copyright
+Bioprospecting
+Biopiracy
+Idea–expression distinction
+Limitations and exceptions to copyright
+Fair dealing
+Fair use
+Paraphrasing
+Right to quote
+Orphan work
+Patent troll
+Pirate Party
+Public domain
+Outline of intellectual property
+Outline of patents
+Higher categories:
+Property and Property law
+v
+t
+e
+Trade dress is the characteristics of the visual appearance of a product or its packaging (or even the design of a building) that signify the source of the product to consumers.[1] Trade dress is an aspect of trademark law, which is a form of intellectual property protection law.
+Overview
+[edit]
+Trade dress is an extension of trademark protection to "[t]he design and shape of the materials in which a product is packaged, [primarily]. 'Product configuration,' the design and shape of the product itself, may also be considered a form of trade dress."[2]
+Product configuration applies particularly to situations where the product can be seen within the packaging (e.g. a toy car sold in packaging that operates as a shadow box for commercial display within—the collective look it creates is trade dress), or where the packaging is part of the product (e.g. the bottle of a soft drink, along with its visible contents, are trade dress, though the bottle is actually part of the product that retains its value to the consumer for as long as its contents last).
+Like all intellectual property law other than patent law, trade dress and other trademark elements are subject to the bar on functional features (e.g. a handle cannot be protected, though it may contain trade dress features that can prevent exact replicas of a particular trade dress handle). It is a question of which elements of the packaging are intrinsic to the basic function of the packaging.
+In the United States, the Lanham Act protects trade dress if it serves the same source-identifying function as a trademark. It is possible to register trade dress as a trademark, but for practical reasons most trade dress and product configurations are protected without registration under 15 U.S.C. § 1125(a).[2]
+By country
+[edit]
+United Kingdom
+[edit]
+Main article: Passing off
+Trade dress can be protected as getup under the law of passing off in the UK. Passing off is a common law remedy for protecting an unregistered trademark.[3] Getup, packaging, business strategy, marketing techniques, advertisement themes etc. can also be protected under passing off.
+United States
+[edit]
+Trade dress protection is intended to protect consumers from packaging or appearance of products that are designed to imitate other products, in order to prevent a consumer from buying one product under the belief that it is another.[1] For example, the shape, color, and arrangement of the materials of a children's line of clothing can be protectable trade dress (though, the design of the garments themselves is not protected),[4] as can the design of a magazine cover,[5] the appearance and décor of a chain of Mexican-style restaurants,[6] and a method of displaying wine bottles in a wine shop.[7]
+Statutory source
+[edit]
+Trademark law is not explicitly mentioned in the Constitution of the United States (as opposed to patent and copyright protection law); as such, trademark law—and thus, trade dress—is enforced on the state level in addition to the federal level.
+In the U.S., like trademarks, a product's trade dress is legally protected by the Lanham Act, the federal statute which regulates trademarks and trade dress.[8] Under section 43(a) of the Lanham Act, a product's trade dress can be protected without formal registration with the United States Patent and Trademark Office (USPTO).[9] In part, section 43(a) states the following:
+Any person who, on or in connection with any goods or services, or any container for goods, uses in commerce any word, term, name, symbol, or device, or any combination thereof, or any false designation of origin, false or misleading description of fact, or false or misleading representation of fact, which
+(A) is likely to cause confusion, or to cause mistake, or to deceive ... as to the origin, sponsorship, or approval of his or her goods, services, or commercial activities by another person, or
+(B) in commercial advertising or promotion, misrepresents the nature, characteristics, qualities, or geographic origin of his or her or another person's goods, services, or commercial activities,
+shall be liable in a civil action by any person who believes that he or she is likely to be damaged by such an act.[10]
+This statute allows the owner of a particular trade dress ("container for goods") to sue an infringer (a person or entity who illegally copies that trade dress) for violating section 43(a) without registering that trade dress with any formal agency or system (unlike the registration and application requirements for enforcing other forms of intellectual property, such as patents). It is commonly seen as providing "federal common law" protection for trade dress (and trademarks).[11]
+Formal registration
+[edit]
+Trade dress may be registered with the PTO in either the Principal Register or the Supplemental Register.[12] Although registration is not required for legal protection, registration offers several advantages. In the Principal Register, a registrant gains nationwide constructive use and constructive notice, which prevent others from using or registering that registrant's trade dress (without contesting the registration).[13] Further, a registrant in the Principal Register gains incontestable status after five years, which eliminates many of the ways for another party to challenge the registration.[14] Registration under the Supplemental Register allows the registrant to protect its trade dress in foreign countries, although the protections are much more limited than protections under the Principal Register in the U.S.[15]
+Legal requirements
+[edit]
+It can be difficult to obtain protection for trade dress, as applicants must prove that the design has secondary meaning to consumers and is then further limited by the functionality doctrine.[16]
+Functionality
+[edit]
+To gain registration in the Principal Register or common law protection under the Lanham Act, a trade dress must not be "functional". That is, the configuration of shapes, designs, colors, or materials that make up the trade dress in question must not serve a utility or function outside of creating recognition in the consumer's mind.[17] For example, even though consumers associated a distinct spring design for wind resistant road signs with a particular company, the spring design was not protectable for trade dress purposes because the springs served the function of withstanding heavy wind conditions.[18]
+What is considered "functional" depends upon the specific product or thing sought to be protected.[19] For example, the color red in a line of clothing may not be functional (and thus part of protectable trade dress) whereas the same color on a stop sign would be functional because the color red serves the function of putting drivers on alert (and thus would not be part of a protectable trade dress).
+Distinctiveness
+[edit]
+To gain registration in the Principal Register or common law protection under the Lanham Act, a trade dress must be "distinctive." This means that consumers perceive a particular trade dress as identifying a source of a product.[6]
+Claimed trade dress in the product design—as opposed to product packaging—context can no longer be "inherently distinctive"; it must acquire distinctiveness through "secondary meaning".[20] Distinctiveness through secondary meaning means that although a trade dress is not distinctive on its face, the use of the trade dress in the market (the "goodwill" of the trade dress) has created an association between that trade dress and a source in the mind of the consumer.
+Although the law is evolving, as it stands now, product packaging (including packaging in very general terms, such as a building's décor) may be inherently distinctive.[6] However, product design, that is the design or shape of the product itself, may not be inherently distinctive, and must acquire secondary meaning.
+Protection for electronic interfaces and websites
+[edit]
+Although the exact boundaries of protection are still uncertain, courts are beginning to allow trade dress protection for the overall "look and feel" of a website. In Blue Nile, Inc. v. Ice.com, Inc., the plaintiff sued the defendant in the United States District Court for the Western District of Washington for copying the overall "look and feel" of plaintiff's retail jewelry websites, including the design of plaintiff's search pages.[21] Although the court ordered more factual development before it could rule definitively on the issue, the court did hold that it was possible for the look and feel of the websites to have trade dress protection if the plaintiff's copyright claims did not already cover those parts. In SG Services, Inc. v. God's Girls, Inc., the United States District Court for the District of Oregon denied trade dress protection for the plaintiff's website because the plaintiff did not demonstrate that the website was non-functional or distinctive.[22] This case shows the court's willingness to consider trade dress protection for a website, even though the court did not find protection in this case. However, the SG Services court did not look at the overall "look and feel" of the website, but rather, at specific characteristics (such as color) of the website that the plaintiff claimed were infringed.
+Although the future of trade dress protection for websites is still very unclear, much thought has been given to this area and it will likely continue to be actively developing area for courts and litigants.[23][24]
+Similar concepts in other countries
+[edit]
+China
+[edit]
+Although Chinese law does not recognize a concept of trade dress, the Anti-Unfair Competition Law (反不正当竞争法) does protect the packaging, decoration, or appearance of a "well-known commodity"; this provision accomplishes something similar to trade dress protections.[25]
+See also
+[edit]
+Fashion design copyright
+Geschmacksmuster
+Trademark infringement
+References
+[edit]
+1 2 Merges, Robert P.; Menell, Peter S.; Lemley, Mark A. (2007). Intellectual Property in the New Technological Age (4th rev. ed.). New York: Wolters Kluwer. p. 29. ISBN 978-0-7355-6989-8.
+1 2 "Trade Dress". LII / Legal Information Institute. Retrieved 2021-07-08.
+↑ Clark, Birgit; Hitchens, Ben. "United Kingdom: The perils and powers of passing off". World Trademark Review. Globe Business Media Group. Retrieved 12 September 2017.
+↑ Wal-Mart Stores, Inc. v. Samara Bros., Inc., 529 U.S. 205 (2000)
+↑ Reader's Digest Ass'n v. Conservative Digest, 821 F.2d 800 (D.C. Cir. 1987), http://bulk.resource.org/courts.gov/c/F2/821/821.F2d.800.86-7004.86-5495.html
+1 2 3 "Two Pesos, Inc. v. Taco Cabana, Inc., 505 US 763, 112 S. Ct. 2753, 120 L. Ed. 2d 615 (1992)". Google Scholar. Retrieved 12 September 2017.
+↑ "Best Cellars Inc. v. Grape Finds at Dupont, Inc., 90 F. Supp. 2d 431 (S.D.N.Y. 2000)". Google Scholar. Retrieved 12 September 2017.
+↑ Lanham Act, 15 U.S.C. § 22
+↑ Merges at 650; Lanham Act, 15 U.S.C. § 1125(a)
+↑ 15 U.S.C. § 1125(a)
+↑ Merges at 650
+↑ PTO website, http://www.uspto.gov/
+↑ Lanham Act § 7(c), 15 U.S.C. § 1057(c)
+↑ Lanham Act § 15, 15 U.S.C. § 1057(c)
+↑ Menell at 696
+↑ Michael Best & Friedrich, LLP (10 June 2012). "Entrepreneur's Guide to Intellectual Property – Blog Series: Protecting Your Products and Packaging with Trade Dress". The National Law Review. ISSN 2161-3362. Retrieved 17 November 2014.
+↑ "Qualitex Co. v. Jacobson Products Co., 514 US 159, 115 S. Ct. 1300, 131 L. Ed. 2d 248 (1995)". Google Scholar. Retrieved 12 September 2017.
+↑ "TrafFix Devices, Inc. v. Marketing Displays, Inc., 532 US 23, 121 S. Ct. 1255, 149 L. Ed. 2d 164 (2001)". Google Scholar. Retrieved 12 September 2017.
+↑ Feisthamel, Karen; Kelly, Amy; Sistek, Johanna (November 2005). "Trade Dress: Best Practices for the Registration of Product Configuration Trade Dress with the USPTO". The Trademark Reporter. 95 (9). Retrieved 12 September 2017.
+↑ "Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205, 120 S. Ct. 1339, 146 L. Ed. 182, 54 USPQ2d 1065 (2000)". Google Scholar. Retrieved 12 September 2017.
+↑ "Blue Nile, Inc. v. Ice.com, Inc., 478 F. Supp. 2d 1240 (W.D. Wash., 2007)". Google Scholar. Retrieved 12 September 2017.
+↑ "SG Serv., Inc. v. God's Girls, Inc., non-reported case, 2007 WL 2315437 (C.D. Cal. 2007)" (PDF). WebsUpp. Archived from the original on 5 July 2010. Retrieved 12 September 2017.
+↑ Nguyen, Xuan-Thao N. (2001). "Should it be a Free for All? The Challenge of Extending Trade Dress Protection to the Look and Feel of Web Sites in the Evolving Internet" (PDF). American University Law Review. 49 (6): 1233–1277. Archived from the original (PDF) on 2009-03-25.
+↑ Scott D. Locke, "Trade Dress in the Age of E-Commerce: The Challenge of Protecting the 'Look and Feel" of Websites and Mobile Apps", 27 Alb. L.J. Sci. & Tech. 213 (2017).
+↑ "Reconstruction on the 'Well-known' Element of Trade Dress Protection in China". Intellectual Property (in Chinese). 2013 (7): 54–58. Retrieved 30 March 2023.
+v
+t
+e
+Trademark law
+Concepts
+Distinctiveness
+Dilution
+Generic trademark
+Passing off
+Concurrent use
+Priority right
+Coexistence agreement
+Confusing similarity
+Functionality doctrine
+Initial interest confusion
+Good-faith doctrine
+Fair use
+Secondary liability
+Nominative use
+Disparagement
+Reputation parasitism
+Cybersquatting
+Parallel import
+Well-known trademark
+Treaties
+Paris Convention
+Madrid Agreement
+Madrid Protocol
+TRIPS
+Singapore Treaty
+Community Trade Mark
+Uniform Domain-Name Dispute-Resolution Policy
+Country
+Australia
+Canada
+China
+European Union
+Hong Kong
+India
+Ireland
+Japan
+Oman
+Philippines
+United Kingdom
+United States
+Types
+Standard
+Registered trademark
+Service mark
+Trade dress
+Unregistered trademark
+Wordmark
+Non-standard
+Certification marks
+Chartered marks
+Collective trademarks
+Defensive trademarks
+Electronic registration marks
+Font trademark
+Ghost marks
+Geographical indication
+Protected designation of origin
+Non-conventional
+Colour trademarks
+Hologram trademarks
+Motion trademarks
+Scent trademarks
+Shape trademarks
+Sound trademarks
+Related
+Brand
+Emblem
+Logo
+Bodies
+WIPO
+International Trademark Association
+EUIPO
+USPTO
+ICANN
+German Patent and Trade Mark Office
+CIPO
+Symbols
+Registered trademark symbol
+Service mark symbol
+Unregistered trademark symbol
+Disputes
+Budweiser
+Debian–Mozilla
+Stolichnaya
+Twitter
+Ugg boots
+Washington Redskins
+Related
+Trademark attorney
+Trademark examiner
+Trademark infringement
+Trademark share
+Trademark troll
+World Trademark Review
+Category:Trademark law
+Case laws
+WP:MOS/Trademarks
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Trade_dress&oldid=1390655059"
+Categories:
+Intellectual property law
+Trademark law
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+CS1: unfit URL
+CS1 Chinese-language sources (zh)
+This page was last edited on 10 December 2026, at 09:53 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Trade dress
+5 languages
+Add topic

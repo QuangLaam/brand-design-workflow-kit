@@ -1,0 +1,439 @@
+Source-URL: https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast
+Fetched: 2026-12-10T15:23:09+00:00
+
+Skip to main content
+Skip to search
+HTML
+HTML: Markup language
+HTML reference
+Elements
+Global attributes
+Attributes
+See all…
+HTML guides
+Responsive images
+HTML cheatsheet
+Date & time formats
+See all…
+Markup languages
+SVG
+MathML
+XML
+CSS
+CSS: Styling language
+CSS reference
+Properties
+Selectors
+At-rules
+Values
+See all…
+CSS guides
+Box model
+Animations
+Flexbox
+Colors
+See all…
+Layout cookbook
+Column layouts
+Centering an element
+Card component
+See all…
+JavaScriptJS
+JavaScript: Scripting language
+JS reference
+Standard built-in objects
+Expressions & operators
+Statements & declarations
+Functions
+See all…
+JS guides
+Control flow & error handling
+Loops and iteration
+Working with objects
+Using classes
+See all…
+Web APIs
+Web APIs: Programming interfaces
+Web API reference
+File system API
+Fetch API
+Geolocation API
+HTML DOM API
+Push API
+Service worker API
+See all…
+Web API guides
+Using the Web animation API
+Using the Fetch API
+Working with the History API
+Using the Web speech API
+Using web workers
+All
+All web technology
+Technologies
+Accessibility
+HTTP
+URI
+Web extensions
+WebAssembly
+WebDriver
+See all…
+Topics
+Media
+Performance
+Privacy
+Security
+Progressive web apps
+Learn
+Learn web development
+Frontend developer course
+Getting started modules
+Core modules
+MDN Curriculum
+Check out the video course from Scrimba, our partner
+Learn HTML
+Structuring content with HTML module
+Learn CSS
+CSS styling basics module
+CSS layout module
+Learn JavaScript
+Dynamic scripting with JavaScript module
+Tools
+Discover our tools
+MCP server
+Playground
+HTTP Observatory
+Border-image generator
+Border-radius generator
+Box-shadow generator
+Color format converter
+Color mixer
+Shape generator
+About
+Get to know MDN better
+About MDN
+Advertise with us
+Community
+MDN on GitHub
+Blog
+Toggle sidebar
+Web
+Accessibility
+Guides
+Understanding WCAG
+Perceivable
+Color contrast
+Theme
+OS default
+Light
+Dark
+English (US)
+Remember language
+Learn more
+Deutsch
+English (US)
+Español
+Français
+日本語
+Русский
+Color contrast
+The color contrast between background and foreground content (that is, usually text) should be great enough to ensure legibility.
+When designing readable interfaces for different vision capabilities, the WCAG guidelines recommend the following contrast ratios:
+Type of content
+Minimum ratio (AA rating)
+Enhanced ratio (AAA rating)
+Body text
+4.5 : 1
+7 : 1
+Large-scale text (120-150% larger than body text)
+3 : 1
+4.5 : 1
+Active user interface components and graphical objects such as icons and graphs
+3 : 1
+Not defined
+These ratios do not apply to "incidental" text, such as inactive controls, logotypes, or purely decorative text.
+See the Solution section below for further information.
+Having good color contrast on your site benefits all your users, but it is particularly beneficial to users with certain types of color blindness and other similar conditions, who experience low contrast, and have trouble differentiating between similar colors. This is because they don't see bright and dark areas as readily as those without such conditions, and therefore have trouble seeing edges, borders, and other details.
+It is good to have a cool design on your website, but the design is worthless if your users can't read your content.
+In this article
+Examples
+Solution
+Related WCAG success criteria
+See also
+Examples
+Let's have a look at some HTML and CSS code:
+html
+<div class="good">Good contrast</div>
+<div class="bad">Bad contrast</div>
+css
+div {
+/* General div styles here */
+}
+.good {
+background-color: #5a80a9;
+}
+.bad {
+background-color: #400064;
+}
+Both pieces of text have their default black color.
+Good Contrast
+The "good" <div> has a neon blue background, which makes the text easy to read:
+html
+<div class="good">Good contrast</div>
+css
+div {
+font-family: sans-serif;
+text-align: center;
+font-size: 2rem;
+font-weight: bold;
+width: 250px;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 4px 4px 4px black;
+}
+.good {
+background-color: #5a80a9;
+}
+Bad Contrast
+The "bad" <div> on the other hand has a very dark purple background, which makes the text much harder to read:
+html
+<div class="bad">Bad contrast</div>
+css
+div {
+font-family: sans-serif;
+text-align: center;
+font-size: 2rem;
+font-weight: bold;
+width: 250px;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 4px 4px 4px black;
+}
+.bad {
+background-color: #400064;
+}
+Solution
+When choosing a color scheme for your website, choose foreground and background colors that have good contrast. Make the color contrast as good as it can be within your design constraints — ideally go for the AAA rating (see 1.4.6 below), but at least meet the AA rating (see 1.4.3 below).
+If you are including non-text content such as video or animation, you should follow 1.4.11 (again, see below).
+To check your contrast as you make your color choices, use a tool such as WebAIM's Color Contrast Checker.
+You can also check color contrast on the fly using Firefox's Developer Tools — see the Accessibility inspector guide, and in particular the section Check for accessibility issues. Try using it on the live examples in the description section.
+Related WCAG success criteria
+1.4.3 Minimum contrast (AA)
+The color contrast between background and foreground content should be at a minimum level to ensure legibility:
+Text and its background should have a contrast ratio of at least 4.5:1.
+Heading (or just larger) text should have a ratio of at least 3:1. Larger text is defined as at least 18pt, or 14pt bold.
+1.4.6 Enhanced contrast (AAA)
+This follows, and builds on, criterion 1.4.3.
+Text and its background should have a contrast ratio of at least 7:1.
+Heading (or just larger) text should have a ratio of at least 4.5:1.
+1.4.11 Non-Text Contrast (AA)
+There should be a minimum color contrast ratio of 3 to 1 for user interface components and graphical objects.
+See also
+Color and color contrast
+Multiple labels
+Understanding Non-Text Contrast
+Help improve MDN
+Was this page helpful to you?
+Yes
+No
+Learn how to contribute
+This page was last modified on Jun 23, 2025 by MDN contributors.
+View this page on GitHub • Report a problem with this content
+Filter sidebar
+Clear filter input
+Accessibility
+Guides
+Information for web authors
+Personalization to help browse safely
+Accessible web applications and widgets
+Keyboard-navigable JavaScript widgets
+Mobile accessibility checklist
+Cognitive accessibility
+Spatial patterns
+Colors and Luminance
+Preventing seizures and physical reactions
+Understanding WCAG
+Keyboard accessible
+Operable
+Perceivable
+Robust
+Text labels and names
+Understandable
+ARIA
+ARIA guides
+ARIA live regions
+Screen reader implementors guide
+Using ARIA: Roles, states, and properties
+Using ARIA for labels with embedded fields
+ARIA reference
+Attributes
+aria-activedescendant
+aria-atomic
+aria-autocomplete
+aria-braillelabel
+aria-brailleroledescription
+aria-busy
+aria-checked
+aria-colcount
+aria-colindex
+aria-colindextext
+aria-colspan
+aria-controls
+aria-current
+aria-describedby
+aria-description
+aria-details
+aria-disabled
+aria-dropeffect
+aria-errormessage
+aria-expanded
+aria-flowto
+aria-grabbed
+aria-haspopup
+aria-hidden
+aria-invalid
+aria-keyshortcuts
+aria-label
+aria-labelledby
+aria-level
+aria-live
+aria-modal
+aria-multiline
+aria-multiselectable
+aria-orientation
+aria-owns
+aria-placeholder
+aria-posinset
+aria-pressed
+aria-readonly
+aria-relevant
+aria-required
+aria-roledescription
+aria-rowcount
+aria-rowindex
+aria-rowindextext
+aria-rowspan
+aria-selected
+aria-setsize
+aria-sort
+aria-valuemax
+aria-valuemin
+aria-valuenow
+aria-valuetext
+Roles
+alert
+alertdialog
+application
+article
+banner
+button
+cell
+checkbox
+columnheader
+combobox
+command
+comment
+complementary
+composite
+contentinfo
+definition
+dialog
+directory
+document
+feed
+figure
+form
+generic
+graphics-document
+graphics-object
+graphics-symbol
+grid
+gridcell
+group
+heading
+img
+input
+landmark
+link
+list
+listbox
+listitem
+log
+main
+mark
+marquee
+math
+menu
+menubar
+menuitem
+menuitemcheckbox
+menuitemradio
+meter
+navigation
+none
+note
+option
+presentation
+progressbar
+radio
+radiogroup
+range
+region
+roletype
+row
+rowgroup
+rowheader
+scrollbar
+search
+searchbox
+section
+sectionhead
+select
+separator
+slider
+spinbutton
+status
+Structural
+structure
+suggestion
+switch
+tab
+table
+tablist
+tabpanel
+term
+textbox
+timer
+toolbar
+tooltip
+tree
+treegrid
+treeitem
+widget
+window
+Your blueprint for a better internet.
+MDN
+About
+Blog
+Mozilla careers
+Advertise with us
+MDN Plus
+Product help
+Contribute
+MDN Community
+Community resources
+Writing guidelines
+MDN Discord
+MDN on GitHub
+Developers
+Web technologies
+Learn web development
+Guides
+Tutorials
+Glossary
+Hacks blog
+Website Privacy Notice
+Telemetry Settings
+Legal
+Community Participation Guidelines
+Portions of this content are ©1998–2026 by individual mozilla.org contributors. Content available under a Creative Commons license.

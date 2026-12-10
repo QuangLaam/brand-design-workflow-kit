@@ -13,3 +13,8 @@ __pycache__/
 # Keep local brand workspaces untracked (preserve clean template repo)
 projects/*
 !projects/.gitkeep
+
+# Knowledge pack transient locks
+knowledge/**/_actions/.lock
+knowledge/**/.lock
+*.lock

@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "cvd-linear-srgb-pitfall",
+    "path": "claims/cvd-linear-srgb-pitfall.md",
+    "sha256": "6a344cc7925b7ddea007836a757cfe5319309eb20b6af9f8ba6d62694d17e12a",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "daltonlens-org-understanding-cvd-simulation"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "colorspace-r-forge-r-project-org-articles-color-vision"
+      },
+      {
+        "link_type": "about",
+        "target_id": "machado-2009-cvd"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cvd-simulation-requirements"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cvd-machado-three-types",
+    "path": "claims/cvd-machado-three-types.md",
+    "sha256": "bc9cdf5219677e9d6dba1f8f92e49140c590cad0417948cee5e025e21c69dd8a",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "colorspace-r-forge-r-project-org-articles-color-vision"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-nei-nih-gov-learn-about-eye-health-eye-conditions-and"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "daltonlens-org-understanding-cvd-simulation"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-chrome-com-docs-devtools-accessibility-reference"
+      },
+      {
+        "link_type": "about",
+        "target_id": "machado-2009-cvd"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cvd-simulation-requirements"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "dtcg-alias-reference-syntax",
+    "path": "claims/dtcg-alias-reference-syntax.md",
+    "sha256": "b7a6c40fdb79abcc4527a9276e8a0f0a6174dde9adb40a8d7ad846232b11a407",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-designtokens-org-tr-2025-10-format"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "dtcg-color-object-format",
+    "path": "claims/dtcg-color-object-format.md",
+    "sha256": "dad3985d747c947a94f795f175d936618c5e0c82e32d34105096081fa207e0a4",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-designtokens-org-tr-2025-10-color"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "dtcg-dimension-and-typography-types",
+    "path": "claims/dtcg-dimension-and-typography-types.md",
+    "sha256": "a74a527a489a56b389b9d7b514854eb2e7027c5f0781f0ca2ed2b89e5a9a1199",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-designtokens-org-tr-2025-10-format"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "dtcg-extensions-and-repo-drift",
+    "path": "claims/dtcg-extensions-and-repo-drift.md",
+    "sha256": "c6fcbe270964583c91b8a54abdae08e43c292d565cf7a85ddb9ff585e3786bbb",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-designtokens-org-tr-2025-10-format"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-brand-tokens-handoff-261210-sources-exec"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "styledictionary-com-info-dtcg"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cvd-simulation-requirements"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "dtcg-value-and-type-properties",
+    "path": "claims/dtcg-value-and-type-properties.md",
+    "sha256": "01d68d6c964159d3e2cf247e44f491e466c2f06905837471290729dd0ca218bd",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-designtokens-org-tr-2025-10-format"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "styledictionary-com-info-dtcg"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "repo-current-test-coverage-baseline",
+    "path": "claims/repo-current-test-coverage-baseline.md",
+    "sha256": "99046f0d79937e360543992285d41c4eff690dc979d38b77ad8d1669821aa497",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-brand-tokens-handoff-261210-sources-exec-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cvd-simulation-requirements"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "dtcg-token-structure"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "wcag-logo-exemption-boundary",
+    "path": "claims/wcag-logo-exemption-boundary.md",
+    "sha256": "9f88bc0e9b27815434003fabad31ac0037fe93b9dec565b71d0bfccd12b27dfc",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-non-text-contrast-html"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "wcag-luminance-legacy-threshold-contradiction",
+    "path": "claims/wcag-luminance-legacy-threshold-contradiction.md",
+    "sha256": "14e1279bb508fcddbc71d2ba91e71b84747c8ae592f6a5b90a1eb14b9415a5f9",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-brand-tokens-handoff-261210-sources-exec"
+      },
+      {
+        "link_type": "contradicts",
+        "target_id": "wcag-luminance-linearization-threshold"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "wcag-luminance-linearization-threshold",
+    "path": "claims/wcag-luminance-linearization-threshold.md",
+    "sha256": "821dca77c5886159ddbf57c0d900058efdaca7f94ab26ed756481b0830a1a477",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-tr-wcag22"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      },
+      {
+        "link_type": "contradicts",
+        "source_id": "wcag-luminance-legacy-threshold-contradiction"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "wcag-no-rounding-failure-mode",
+    "path": "claims/wcag-no-rounding-failure-mode.md",
+    "sha256": "8b8e154525839480f03687097185c9ed5b541e6f4099dedd55ec795609418a36",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-non-text-contrast-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "wcag-non-text-contrast-threshold",
+    "path": "claims/wcag-non-text-contrast-threshold.md",
+    "sha256": "0b87f800f7eb93db86bdaf0c835b82ceca44b0d69c5714ff3f6de8bfef05119c",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-non-text-contrast-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-accessibility-guides"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "wcag-text-contrast-thresholds",
+    "path": "claims/wcag-text-contrast-thresholds.md",
+    "sha256": "59fe12949b46de4db45dd7dbbc5fe02235423fec006c5e94a0d6b9e39782effa",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-w3-org-wai-wcag22-understanding-contrast-minimum-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "webaim-org-articles-contrast"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-accessibility-guides"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cvd-simulation-requirements",
+    "path": "cvd-simulation-requirements.md",
+    "sha256": "c69780584b208238dd2a746d40efe8a98a7ac4b04d6e26c44f6456a3d4f790b8",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "brand-tokens-handoff",
+    "trust_tier": "draft",
+    "when": [
+      "Auditing or extending simulate_cvd_image in verify_svg_suite.py and CVD tests in test_tokens_and_cvd.py."
+    ],
+    "description": "Required CVD deficiency axes (protan, deutan, tritan), anomalous trichromacy scope, linear-sRGB matrix pipeline requirements, and coverage gaps in verify_svg_suite.py.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "cvd-machado-three-types"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "repo-current-test-coverage-baseline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cvd-linear-srgb-pitfall"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "about",
+        "target_id": "machado-2009-cvd"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "links_in": [],
+    "source_count": 6,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "dtcg-token-structure",
+    "path": "dtcg-token-structure.md",
+    "sha256": "3764317cdd50def5dff610b0515cb1d527c3cfd7a82f35cae14c658ca95567a0",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "brand-tokens-handoff",
+    "trust_tier": "draft",
+    "when": [
+      "Updating export_brand_tokens.py or validating brand-tokens.json handoff to Style Dictionary v4+ and UI design systems."
+    ],
+    "description": "Mandatory W3C DTCG 2025.10 token schema, value types, aliasing, extensions, and drift audit for export_brand_tokens.py and test_tokens_and_cvd.py.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-value-and-type-properties"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-alias-reference-syntax"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-color-object-format"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-dimension-and-typography-types"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "repo-current-test-coverage-baseline"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-dtcg-2025-10"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "wcag-contrast-thresholds"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "machado-2009-cvd",
+    "path": "entities/machado-2009-cvd.md",
+    "sha256": "6a8b164129c2a95dfad9a5b506e05fbf03ebb9a4faa47199725212bf31163504",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "cvd-linear-srgb-pitfall"
+      },
+      {
+        "link_type": "about",
+        "source_id": "cvd-machado-three-types"
+      },
+      {
+        "link_type": "about",
+        "source_id": "cvd-simulation-requirements"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "w3c-dtcg-2025-10",
+    "path": "entities/w3c-dtcg-2025-10.md",
+    "sha256": "61e75c37e5076a25d6e9f1f619d9b2537411f5bb7d064e06808a9fee3f0ddf80",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "dtcg-alias-reference-syntax"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dtcg-color-object-format"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dtcg-dimension-and-typography-types"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dtcg-token-structure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "dtcg-value-and-type-properties"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "wcag-2-2",
+    "path": "entities/wcag-2-2.md",
+    "sha256": "7fbd193ceb9fbaa72b04ea0de14b2f5cb39eb72099c10fd85e0fd60541b1c0c1",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "wcag-contrast-thresholds"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-logo-exemption-boundary"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-luminance-legacy-threshold-contradiction"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-luminance-linearization-threshold"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-no-rounding-failure-mode"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-non-text-contrast-threshold"
+      },
+      {
+        "link_type": "about",
+        "source_id": "wcag-text-contrast-thresholds"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 7
+  },
+  {
+    "id": "colorspace-r-forge-r-project-org-articles-color-vision",
+    "path": "sources/colorspace-r-forge-r-project-org-articles-color-vision.md",
+    "sha256": "06144a5943f0a07d87bd86cbdb6e29a9dd63eeee56c662a7aa39fa1275579019",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-linear-srgb-pitfall"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-machado-three-types"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "daltonlens-org-understanding-cvd-simulation",
+    "path": "sources/daltonlens-org-understanding-cvd-simulation.md",
+    "sha256": "47f09c5fda1f3613ac1d0dcaa04b394a360364c1db05a8c49c9ecc34f1712505",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-linear-srgb-pitfall"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-machado-three-types"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "developer-chrome-com-docs-devtools-accessibility-reference",
+    "path": "sources/developer-chrome-com-docs-devtools-accessibility-reference.md",
+    "sha256": "f7881bae3ee4e77c4b1de720b6fbec0098bc585317d3e931665077ff93250675",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-machado-three-types"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-accessibility-guides",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-accessibility-guides.md",
+    "sha256": "b01094f014bba4b2c169b9f6eed7a83aef2157e4caecd9e44c1dbe15248f38e7",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-non-text-contrast-threshold"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-text-contrast-thresholds"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "local-evidence-brand-tokens-handoff-261210-sources-exec-2",
+    "path": "sources/local-evidence-brand-tokens-handoff-261210-sources-exec-2.md",
+    "sha256": "5d23902999e07785694c61a0ee5a17cabfdbcb7fff43b8b35add5ae61375d2c1",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "repo-current-test-coverage-baseline"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-brand-tokens-handoff-261210-sources-exec",
+    "path": "sources/local-evidence-brand-tokens-handoff-261210-sources-exec.md",
+    "sha256": "dc091b17587c190914787e2a55f181f455ab62740a3c9e30475d31756184cbfa",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-luminance-legacy-threshold-contradiction"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "styledictionary-com-info-dtcg",
+    "path": "sources/styledictionary-com-info-dtcg.md",
+    "sha256": "de8107839e18083f9fc4d99064ec915a6b454a49fb4f5fb1c92679219272e9bc",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-value-and-type-properties"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "webaim-org-articles-contrast",
+    "path": "sources/webaim-org-articles-contrast.md",
+    "sha256": "12bbdea8c4011400c5155797610c0581b146af2d3234b42aac5d32d98fe332f7",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-logo-exemption-boundary"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-no-rounding-failure-mode"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-non-text-contrast-threshold"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-text-contrast-thresholds"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-designtokens-org-tr-2025-10-color",
+    "path": "sources/www-designtokens-org-tr-2025-10-color.md",
+    "sha256": "8c6204f184b227baaf64ec2fe90df93e1442ed178529c9a9fc7ad55468759908",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-color-object-format"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-designtokens-org-tr-2025-10-format",
+    "path": "sources/www-designtokens-org-tr-2025-10-format.md",
+    "sha256": "ddd723a7eef7ac4e8c4b2694764d3ef2529c87d6c4e4e14ef998e56b60ec96c9",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-alias-reference-syntax"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-dimension-and-typography-types"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-extensions-and-repo-drift"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "dtcg-value-and-type-properties"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 4
+  },
+  {
+    "id": "www-nei-nih-gov-learn-about-eye-health-eye-conditions-and",
+    "path": "sources/www-nei-nih-gov-learn-about-eye-health-eye-conditions-and.md",
+    "sha256": "edf465e74ee64044a4c6bab14b0c7764af7f17291f8e9d3852e4197db9ccab69",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cvd-machado-three-types"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-tr-wcag22",
+    "path": "sources/www-w3-org-tr-wcag22.md",
+    "sha256": "8ff43e9bdbde473dad986f52349602830d9005f0968206676e3f1fc837cd8ebe",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-luminance-linearization-threshold"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-contrast-minimum-html",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-contrast-minimum-html.md",
+    "sha256": "342c9ac1936fbbb79b5daebf65402eefb9579866811af6486cf1c0ab0eb3c3e6",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-text-contrast-thresholds"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-w3-org-wai-wcag22-understanding-non-text-contrast-html",
+    "path": "sources/www-w3-org-wai-wcag22-understanding-non-text-contrast-html.md",
+    "sha256": "f0b698c00a69eeb28eade2b65a2156838273100f0f467969ba0b095f6c179968",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-logo-exemption-boundary"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-no-rounding-failure-mode"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "wcag-non-text-contrast-threshold"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 3
+  },
+  {
+    "id": "wcag-contrast-thresholds",
+    "path": "wcag-contrast-thresholds.md",
+    "sha256": "6126a5c5d03133ce25e78cbd21fd42cbc0d046badbb77672b8044c793613c913",
+    "ontology_sha256": "2197b4f10783f03714437ab5c61c0c6b39425f07359520bc945c63b9a9b3ecc9",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "brand-tokens-handoff",
+    "trust_tier": "draft",
+    "when": [
+      "Enforcing WCAG 2.2 pass/fail gates in export_brand_tokens.py, verify_svg_suite.py, and test_tokens_and_cvd.py."
+    ],
+    "description": "Mandatory WCAG 2.2 AA contrast floors for normal text, large text, active UI components, no-rounding rule, logotype exemptions, and sRGB luminance threshold reconciliation.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "wcag-text-contrast-thresholds"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "wcag-non-text-contrast-threshold"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "wcag-logo-exemption-boundary"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "wcag-luminance-linearization-threshold"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "wcag-no-rounding-failure-mode"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "wcag-luminance-legacy-threshold-contradiction"
+      },
+      {
+        "link_type": "about",
+        "target_id": "wcag-2-2"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "dtcg-token-structure"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "cvd-simulation-requirements"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]

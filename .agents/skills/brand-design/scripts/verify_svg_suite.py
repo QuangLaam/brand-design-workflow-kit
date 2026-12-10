@@ -483,6 +483,7 @@ def collect_visible_paths(
             subpaths = parse_path(d_str) if d_str else []
             sub_boxes: list[tuple[float, float, float, float]] = []
             lines: list[tuple[float, float, tuple[float, float], tuple[float, float]]] = []
+            cubics: list[tuple[tuple[float, float], tuple[float, float], tuple[float, float], tuple[float, float]]] = []
             all_pts: list[tuple[float, float]] = []
             for sp in subpaths:
                 sp_pts: list[tuple[float, float]] = []
@@ -496,6 +497,13 @@ def collect_visible_paths(
                         if length > 0.0:
                             ang = math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])) % 180.0
                             lines.append((ang, length, a, b))
+                    elif seg[0] == "C":
+                        cubics.append((
+                            apply_pt(mm, seg[1]),
+                            apply_pt(mm, seg[2]),
+                            apply_pt(mm, seg[3]),
+                            apply_pt(mm, seg[4]),
+                        ))
                 sbb = bbox_of(sp_pts)
                 if sbb is not None:
                     sub_boxes.append(sbb)
@@ -509,6 +517,7 @@ def collect_visible_paths(
                     "sub_boxes": sub_boxes,
                     "bbox": bbox_of(all_pts),
                     "lines": lines,
+                    "cubics": cubics,
                 }
             )
 
@@ -804,21 +813,48 @@ def audit_single_svg(
 
     near_miss_hits: list[str] = []
     tiny_hits: list[str] = []
+    bowed_cubic_hits: list[str] = []
+    shallow_cubic_hits: list[str] = []
+    long_l_count = 0
     precision_hits = 0
 
     for rec in records:
         anc_ids = rec["ancestor_ids"]
         in_wordmark = any("wordmark" in gid.lower() for gid in anc_ids)
         in_symbol = any(_is_symbol_like_id(gid) for gid in anc_ids)
+        in_carrier = _is_carrier_context(anc_ids)
 
-        if style == "geometric" and not in_wordmark and max_vb > 0:
+        if style == "geometric" and not in_wordmark and not in_carrier and max_vb > 0:
             for ang, length, p0, _p1 in rec["lines"]:
+                if sym_ref > 0 and length >= 0.05 * sym_ref:
+                    long_l_count += 1
                 if length < 0.04 * max_vb:
                     continue
                 closest = min(CLEAN_ANGLES, key=lambda c: abs(c - ang))
                 dev = abs(closest - ang)
                 if 0.3 < dev <= 3.0:
                     near_miss_hits.append(f"{ang:.1f}° (→{closest % 180}°) at ({p0[0]:.0f},{p0[1]:.0f})")
+
+            if sym_ref > 0:
+                for p0, c1, c2, p1 in rec.get("cubics", []):
+                    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+                    chord = math.hypot(dx, dy)
+                    if chord < 0.09 * sym_ref:
+                        continue
+                    max_perp = 0.0
+                    for t in (0.2, 0.35, 0.5, 0.65, 0.8):
+                        mt = 1.0 - t
+                        px = mt ** 3 * p0[0] + 3 * mt * mt * t * c1[0] + 3 * mt * t * t * c2[0] + t ** 3 * p1[0]
+                        py = mt ** 3 * p0[1] + 3 * mt * mt * t * c1[1] + 3 * mt * t * t * c2[1] + t ** 3 * p1[1]
+                        perp = abs(dy * px - dx * py + p1[0] * p0[1] - p1[1] * p0[0]) / chord
+                        if perp > max_perp:
+                            max_perp = perp
+                    bow_ratio = max_perp / chord
+                    if bow_ratio <= 0.060:
+                        msg = f"chord={chord:.0f}px bow={bow_ratio * 100:.1f}% at ({p0[0]:.0f},{p0[1]:.0f})"
+                        bowed_cubic_hits.append(msg)
+                        if bow_ratio <= 0.030:
+                            shallow_cubic_hits.append(msg)
 
         if (in_symbol or not has_wordmark_group) and sym_ref > 0:
             threshold = sym_ref / 48.0
@@ -835,6 +871,13 @@ def audit_single_svg(
         sample = "; ".join(near_miss_hits[:5]) + (" …" if len(near_miss_hits) > 5 else "")
         warnings.append(
             f"{svg_path.name} [near-miss-angle]: {len(near_miss_hits)} edge(s) 0.3–3° off clean angle: {sample}"
+        )
+    if (long_l_count == 0 and len(bowed_cubic_hits) >= 2) or len(shallow_cubic_hits) >= 3:
+        flagged = bowed_cubic_hits if long_l_count == 0 else shallow_cubic_hits
+        sample = "; ".join(flagged[:4]) + (" …" if len(flagged) > 4 else "")
+        warnings.append(
+            f"{svg_path.name} [bowed-bezier]: {len(flagged)} near-straight geometric edge(s) "
+            f"encoded as bowed Cubic 'C' curves instead of straight 'L' segments: {sample}"
         )
     if tiny_hits:
         sample = "; ".join(tiny_hits[:4]) + (" …" if len(tiny_hits) > 4 else "")

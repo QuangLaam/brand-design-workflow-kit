@@ -1,0 +1,273 @@
+Source-URL: https://en.wikipedia.org/wiki/Substantial_similarity
+Fetched: 2026-12-10T15:53:57+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Substantial similarity in copyright infringement
+Toggle Substantial similarity in copyright infringement subsection
+1.1
+Striking similarity
+1.2
+Misappropriation
+2
+Tests
+Toggle Tests subsection
+2.1
+Total concept and feel test
+2.2
+Pattern test
+2.3
+Abstraction–filtration–comparison test
+3
+Inverse ratio rule
+4
+See also
+5
+Footnotes
+6
+References
+Toggle the table of contents
+Substantial similarity
+1 language
+Русский
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Standard in US copyright law
+Intellectual property
+Authors' rights
+Copyleft
+Copyright
+Database right
+Farmers' rights
+Geographical indication
+Indigenous intellectual property
+Industrial design right
+Integrated circuit layout design protection
+Intellectual property infringement
+Literary property
+Moral rights
+Patent
+Peasants' rights
+Plant breeders' rights
+Plant genetic resources
+Proprietary software
+Related rights
+Sound recording copyright
+Supplementary protection certificate
+Trade dress
+Trade secret
+Trademark
+Utility model
+Patent infringement
+Related topics
+Abandonware
+Artificial intelligence and copyright
+Brand protection
+Copyright abolition
+Copyright troll
+Criticism of copyright
+Bioprospecting
+Biopiracy
+Idea–expression distinction
+Limitations and exceptions to copyright
+Fair dealing
+Fair use
+Paraphrasing
+Right to quote
+Orphan work
+Patent troll
+Pirate Party
+Public domain
+Outline of intellectual property
+Outline of patents
+Higher categories:
+Property and Property law
+v
+t
+e
+Substantial similarity, in US copyright law, is the standard used to determine whether a defendant has infringed the reproduction right of a copyright. The standard arises out of the recognition that the exclusive right to make copies of a work would be meaningless if copyright infringement were limited to making only exact and complete reproductions of a work.[1][page needed] Many courts also use "substantial similarity" in place of "probative" or "striking similarity" to describe the level of similarity necessary to prove that copying has occurred.[2] A number of tests have been devised by courts to determine substantial similarity. They may rely on expert or lay observation or both and may subjectively judge the feel of a work or critically analyze its elements.
+Substantial similarity in copyright infringement
+[edit]
+See also: Copyright infringement
+To win a claim of copyright infringement in civil or criminal court, a plaintiff must show he or she owns a valid copyright, the defendant copied the work, and the level of copying amounts to misappropriation.[1][3] Under the doctrine of substantial similarity, a work can be found to infringe copyright even if the wording of text has been changed or visual or audible elements are altered.[4]
+Confusion arises because some courts use "substantial similarity" in two different contexts during a copyright infringement case.[5] In the first context, it refers to that level of similarity sufficient to prove that copying has occurred, once access has been demonstrated. In the second context, it is used after it has been shown that a defendant had copied to determine if what had been copied is legally actionable or amounts to misappropriation. Some courts use "striking" or "probative" instead of "substantial" to describe the level of similarity needed in the first context to avoid confusion.[1][page needed] The second meaning, which Judge Jon O. Newman referred to in 1997 as the more proper use, defines "the threshold for determining that the degree of similarity suffices to demonstrate actionable infringement" exists, "after the fact of copying has been established."[6]
+Striking similarity
+[edit]
+Direct evidence of actual copying by a defendant rarely exists, so plaintiffs must often resort to indirectly proving copying.[1][page needed] Typically, this is done by first showing that the defendant had access to the plaintiff's work and that the degree of similarity between the two works is so striking or substantial that the similarity could only have been caused by copying, and not, for example, through "coincidence, independent creation, or a prior common source".[7] Some courts also use "probative similarity" to describe this standard. This inquiry is a question of fact determined by a jury.
+Courts have relied on several factors to aid in a striking similarity analysis. Among these are:
+Uniqueness, intricacy, or complexity of the similar sections.
+If the plaintiff's work contains an unexpected or idiosyncratic element that is repeated in the alleged infringing work.
+The appearance of the same errors or mistakes in both works.
+Fictitious entries placed by the plaintiff that appear in the defendant's work. For example, fake names or places are often inserted in factual works like maps or directories to serve as proof of copying in a later infringement case since their appearance in a defendant's work cannot be explained away by innocent causes.
+Obvious or crude attempts to give the appearance of dissimilarity.[1][page needed]
+Generally, copying cannot be proven without some evidence of access; however, in the seminal case on striking similarity, Arnstein v. Porter, the Second Circuit stated that even absent a finding of access, copying can be established when the similarities between two works are "so striking as to preclude the possibility that the plaintiff and defendant independently arrived at the same result."[8]
+Misappropriation
+[edit]
+Substantial similarity is the term used by all courts to describe, once copying has been established, the threshold where that copying wrongfully appropriates the plaintiff's protected expression. It is found when similarity between the copyrightable elements of two works rises above the de minimis exception, reaching a threshold that is "substantial" both qualitatively and quantitatively.[3][9] While actionable infringement is more likely to be found where greater levels of similarity exist, substantial similarity has also been found where the portion copied was small but constituted the "heart" of the work.[10][11] In determining whether use is substantial, courts look not only at the proportion of duplication in comparison to the relative size of the works, but also to such considerations as the creativity of the copied material, its use in both works and its centrality to either.[12][13] Only when a work rises to a level of "substantial similarity" does it infringe to the point of being legally actionable.[14] As there is no clear line on how much duplication is necessary to reach "substantial similarity", the question is determined on a case-by-case evaluation.[15] A showing that features of the two works are not similar does not bar a finding of substantial similarity, if such similarity as does exist clears the de minimis threshold.[3]
+The substantial similarity standard is used for all kinds of copyrighted subject matter: books, photographs, plays, music, software, etc. It may also cross media, as in Rogers v. Koons, where a sculptor was found to have infringed on a photograph.[1][page needed]
+Substantial similarity is a question of fact that is decided by a jury.[1][page needed] In situations where "reasonable minds could not differ" in the opinion that substantial similarity of expression does not exist, a court may make summary judgment for the defendant, closing a case without finding infringement.[16] Since "substantial similarity" can require careful evaluation, however, infringement cases usually lead to full inquiry with appropriate tests developed by the courts.[16]
+Tests
+[edit]
+A number of tests have been devised to determine substantial similarity. These may rely one or both of expert or lay observation and may subjectively judge the feel of a work or critically analyze its elements.
+Noted copyright authority Melville Nimmer[17] describes two different tests for substantial similarity, "fragmented literal similarity" and "comprehensive non-literal similarity", which have been widely adopted and utilized by U.S. courts.[3] Either test may result in a finding of infringement.[18] Fragmented literal similarity occurs when fragmented copyrightable elements are copied from a protected work in a manner not allowed by fair use. It is more limited than comprehensive copying, involving briefer elements such as a stanza of a song or an image.[19] Comprehensive non-literal similarity may occur even in the absence of verbatim duplication of copyrighted elements when, in the words of J. Thomas McCarthy's McCarthy's Desk Encyclopedia of Intellectual Property, one work appropriates "the fundamental structure or pattern" of another.[3] Judge John M. Walker, Jr. of the U.S. Court of Appeals for the Second Circuit noted in Arica v. Palmer that a court may find copyright infringement under the doctrine of "comprehensive non-literal similarity" if "the pattern or sequence of the two works is similar".[20]
+The various other tests devised to determine substantial similarity can essentially be broken down into two categories: those that rely on the impressions of ordinary observers and those that rely on "dissection" by experts.[21] Some tests combine elements of both.[22] Ordinary observer tests rely on the subjective response that an ordinary person forms on comparing two works as to whether substantial similarity exists. These have been criticized as unreliable in that ordinary observers may not have enough familiarity with copyright concepts to recognize those elements not copyrightable, such as idea, and might also not recognize where superficial alterations fail to efface infringement.[23] By contrast, dissection tests seek infringement only in those specific copyrightable elements within a work.[21] The tester in these cases considers factors like the idea-expression divide and the scènes à faire doctrine.[21]
+Total concept and feel test
+[edit]
+The total concept and feel test relies on the subjective evaluation of observers who consider the question of whether the total concept and feel of one work is substantially similar to another. The idea of "total concept and feel" was introduced in Roth Greeting Cards v. United Card Co (1970).[24]
+The test is subdivided into the "extrinsic test", wherein a complex analysis is conducted of the concepts underlying the work, and the "intrinsic test", wherein within the judgment of an ordinary person the expression of the works are compared. The differences between the two were defined in 1977 by United States federal judge James Marshall Carter in Sid & Marty Krofft Television Productions, Inc. v. McDonald's Corp.:[25]
+[The extrinsic test] is extrinsic because it depends not on the responses of the trier of fact, but on specific criteria that can be listed and analyzed. Such criteria include the type of artwork involved, the materials used, the subject matter, and the setting for the subject. Since it is an extrinsic test, analytic dissection and expert testimony are appropriate. Moreover, this question may often be decided as a matter of law. The determination of when there is substantial similarity between the forms of expression is necessarily more subtle and complex. As Judge Hand candidly observed, "Obviously, no principle can be stated as to when an imitator has gone beyond copying the 'idea,' and has borrowed its 'expression.' Decisions must therefore inevitably be ad hoc." Peter Pan Fabrics, Inc. v. Martin Weiner Corp., 274 F.2d 487, 489 (2 Cir. 1960). If there is substantial similarity in ideas, then the trier of fact must decide whether there is substantial similarity in the expressions of the ideas so as to constitute infringement. The test to be applied in determining whether there is substantial similarity in expressions shall be labeled an intrinsic one depending on the response of the ordinary reasonable person. See International Luggage Registry v. Avery Products Corp., supra, 541 F.2d at 831; Harold Lloyd Corp. v. Witwer, 65 F.2d 1, 18–19 (9 Cir. 1933). See generally Nimmer § 143.5. It is intrinsic because it does not depend on the type of external criteria and analysis that marks the extrinsic test.... Because this is an intrinsic test, analytic dissection and expert testimony are not appropriate.
+This test was utilized in BSS Studio, Inc. v. Kmart Corporation in 1999 in determining that a line of Halloween masks produced by Kmart infringed in "total concept and feel" on a line of masks produced by BSS.[26] Particularly the intrinsic test has met criticism as extending copyright beyond the protection of expression into the protection of ideas.[27]
+In Brown Bag Software v. Symantec Corp, the Ninth Circuit expanded the extrinsic test to include the analysis expression as well as ideas.[28] The Court found that analytical dissection of expression was necessary to identify expressions for comparison in the intrinsic test.
+Pattern test
+[edit]
+The pattern test created by Columbia University professor Zechariah Chafee is primarily utilized to test fiction, comparing elements of plot and character between two works to see if substantial similarity exists.[27] The more similarities exist between the two, the more likely the court will determine infringement.
+Abstraction–filtration–comparison test
+[edit]
+Main article: Abstraction–filtration–comparison test
+The primary test utilized in comparing computer programs, the "abstraction–filtration–comparison test" is also called more simply the "filtration test".[19][29] The test, which was devised by the U.S. Court of Appeals for the Second Circuit for Computer Associates International, Inc. v. Altai, Inc., compares the elements of software at increasing levels of abstraction, from machine instructions to program function, excluding those elements not copyrightable, such as those approaches dictated by efficiency or the fundamental operation of computers, to evaluate similarity.[19][29]
+Inverse ratio rule
+[edit]
+The inverse ratio rule is a controversial heuristic proposed in Nimmer on Copyright that has at times been accepted by a few of the Circuit Courts, notably within the Ninth Circuit which deals with many of the cases of the entertainment industry since it covers California. The inverse ratio rule holds that the more an alleged infringer had access to a work, the lower the threshold for establishing substantial similarity. In Skidmore v. Led Zeppelin, a 2020 lawsuit involving the Led Zeppelin song "Stairway to Heaven", the Ninth Circuit abrogated its prior endorsement of the inverse ratio rule.[30][31]
+The rule was enshrined by Ninth in Sid & Marty Krofft Television Productions Inc. v. McDonald's Corp. (1977), in which McDonald's was found infringing on the characters created by the Kroffts as the Kroffts had shown that the firm that created the McDonald's characters had been in earlier discussions with the Kroffts, thus proving access and lowering the bar on similarity. Other Circuits have formally rejected the rule, and no case on the rule has been heard at the Supreme Court.[32]
+The inverse ratio rule has been frequently used in several entertainment-based lawsuits when it is difficult to prove substantial similarity, which had made it a point of concern since the burden of access is much easier to satisfy and can make nearly any similarity easy to show. Two recent cases signaled changes in the Ninth's attitude towards the inverse ratio rule: the suit of Marvin Gaye's estate over "Blurred Lines" by Robin Thicke, and the suit brought by a trust for the band Spirit over Led Zeppelin's "Stairway to Heaven". In the first case, a jury found for Gaye's estate on the similarity of "Got to Give It Up", both with substantial similarity and on the inverse ratio rule. While the three-judge Ninth Circuit panel agreed, on an en banc hearing, the full Ninth Circuit concurred with all but the inverse ratio rule.[33] In the "Stairway to Heaven" case, the trust accused Led Zeppelin of copying Spirit's "Taurus". A jury found there was no substantial similarity, and the case was appealed to the Ninth Circuit, with specific instructions asking on ruling on the inverse ratio rule. On the en banc appeal in 2020, the Ninth Circuit specifically took the time to overturn its stance on the inverse ratio rule "Because the inverse ratio rule, which is not part of the copyright statute, defies logic, and creates uncertainty for the courts and the parties, we take this opportunity to abrogate the rule in the Ninth Circuit and overrule our prior cases to the contrary."[30][31] The Supreme Court denied to hear the challenge to the case, leaving the Ninth Circuit's new stance to ignore the inverse ratio rule as case law in future copyright cases within the jurisdiction.[34]
+See also
+[edit]
+Derivative work
+Idea-expression divide
+Footnotes
+[edit]
+1 2 3 4 5 6 7 Patry, William. "§9". Patry on Copyright. Vol. 3 (September 2009 ed.). Thomson West.
+↑ Abrams, Howard B. 2 Law of Copyright §14:5
+1 2 3 4 5 McCarthy, J. Thomas; Roger E. Schecter; David J. Franklyn (2004). McCarthy's Desk Encyclopedia of Intellectual Property (3 ed.). BNA Books. pp. 576–577. ISBN 1-57018-401-1.
+↑ Osterberg, Eric C. (2003). Substantial similarity in copyright law. Practising Law Institute. p. §1:1, 1–2. ISBN 1-4024-0341-0. With respect to the copying of individual elements, a defendant need not copy the entirety of the plaintiff's copyrighted work to infringe, and he need not copy verbatim.
+↑ Latman, Alan (June 1990). ""Probative Similarity" as proof of copying: toward dispelling some myths in copyright infringement". Columbia Law Review. 90 (5). Columbia Law Review Association, Inc.: 1187–1214. doi:10.2307/1122876. JSTOR 1122876.
+↑ Ringgold v. Black Entertainment Television, Inc. (126 F.3d 70 (2nd Cir., 1997).
+↑ Midway Mfg. Co. v. Dirkschneider, 543 F. Supp. 466, 482 n.10, 214 U.S.P.Q. (BNA) 417 (D. Neb. 1981).
+↑ Arnstein v. Porter, 154 F.2d 464 (2nd Circuit 1946)
+↑ Biederman, Donald E.; Edward P. Pierson; Martin E. Silfen; Janna Glasser (2007). Law and business of the entertainment industries (5 ed.). Greenwood Publishing Group. p. 688. ISBN 978-0-275-99205-7.
+↑ Harper & Row Publishers, Inc. v. Nation Enterprises, 471 U.S. 539, 105 S. Ct. 2218, 85 L. Ed. 2d 588 (1985)
+↑ Stim 2007, p. 220
+↑ Blessing, David S. (2004-04-01). "Who speaks Latin anymore? Translating de minimis use for application to music copyright infringement and sampling". William and Mary Law Review. Archived from the original on 2016-01-27. Retrieved 2009-04-06 – via HighBeam Research.
+↑ Levy, Neil A. (Fall–Winter 1998). "Tweedledum and Tweedledee: Plagiarism and copyright" (PDF). CINAHL Information Systems. 17 (3/4). Archived from the original (PDF) on 2009-03-19.
+↑ Osterberg 2003, §1:1, 1-1.
+↑ Merryman, Elsen & Urice 2002, p. 457
+1 2 Litchfield v. Spielberg, 736 F.2d 1352 (9th Cir., 1984).
+↑ "Georgetown Law Library: Copyright Law Research Guide". Georgetown University Law Library. May 2007. Retrieved 2009-04-07. Nimmer on Copyright is a 10-volume treatise that is considered the leading secondary source on American copyright law.
+↑ Bateman v. Mnemonics, 79 F.3d 1532 (11th Cir., 1995.) " Archived December 4, 2004, at the Wayback Machine
+1 2 3 Albert et al. 1999, p. 233
+↑ Arica v. Palmer, 970 F.2d 106 (2d Cir., 1992).
+1 2 3 Keller & Cunard 2001, §11–31
+↑ Keller & Cunard 2001, §11–34
+↑ American Society of Composers, Authors, and Publishers (1990). ASCAP Copyright Law Symposium. Columbia University Press. p. 215. ISBN 0-231-11060-X.
+↑ Lehman, Bruce A. (1995-10-01). Intellectual Property and the National Information Infrastructure: The Report of the Working Group on Intellectual Property Rights. DIANE Publishing. p. 104. ISBN 978-0-7881-2415-0. Retrieved 2012-06-23.
+↑ Sid & Marty Krofft Television Productions, Inc. v. McDonald's Corp., 970 F.2d 106 (9th Cir., 1977).
+↑ Keller & Cunard 2001, §11–33, 34. Cf. BSS Studio, Inc. v. Kmart Corporation, 53 U.S.P.Q.2d 1509 (N.D. Ill. 1999)
+1 2 Albert et al. 1999, p. 232
+↑ University of Puget Sound Law Review, Vol. 16, Issue 1 (Fall 1992), pp. 319-372 Bierman, Ellen M. 16 U. Puget Sound L. Rev. 319 (1992-1993)
+1 2 Stim 2007, p. 211
+1 2 "Skidmore v. Led Zeppelin" (PDF). United States Court of Appeals for the Ninth Circuit. Archived (PDF) from the original on Jun 2, 2023.
+1 2 Maddaus, Gene (March 9, 2020). "Led Zeppelin Scores Big Win in 'Stairway to Heaven' Copyright Case". Variety. Retrieved March 9, 2020.
+↑ Sobel, Lionel (1994). "The Law of Ideas, Revisited". UCLA Entertainment Law Review. 1 (1): 9–96. doi:10.5070/LR811026302.
+↑ Gardner, Eriq (July 11, 2018). "Appeals Court Won't Rehear "Blurred Lines" Case". The Hollywood Reporter. Retrieved March 9, 2020.
+↑ Aswad, Jem (October 5, 2020). "Led Zeppelin Win 'Stairway to Heaven' Copyright Battle as Supreme Court Refuses to Hear Case". Variety. Retrieved October 5, 2020.
+References
+[edit]
+Albert, G. Peter; Laff; Whitesel; Saret (1999). Intellectual property law in cyberspace. Bureau of National Affairs. ISBN 1-57018-165-9.
+Keller, Bruce P.; Cunard, Jeffrey P. (2001). Copyright Law: A Practitioner's Guide. Practising Law Institute. ISBN 1-4024-0050-0.
+Merryman, John Henry; Elsen, Albert Edward; Urice, Stephen K. (2002). Law, ethics, and the visual arts (4 ed.). Kluwer Law International. ISBN 90-411-9882-2.
+Stim, Richard (2007). Patent, Copyright & Trademark: An Intellectual Property Desk Reference (9 ed.). Nolo. ISBN 978-1-4133-0646-0.
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Substantial_similarity&oldid=1379637667"
+Categories:
+United States copyright law
+Copyright law
+Hidden categories:
+Articles with short description
+Short description matches Wikidata
+Wikipedia articles needing page number citations from June 2011
+CS1: unfit URL
+Webarchive template wayback links
+This page was last edited on 11 October 2026, at 02:32 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Substantial similarity
+1 language
+Add topic

@@ -16,6 +16,7 @@ Produces <project_dir>/references/source_manifest.json with canonical fields:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -24,11 +25,26 @@ import sys
 import tempfile
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from PIL import Image, ImageOps, UnidentifiedImageError
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}
 RASTER_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
+AGGREGATOR_HOST_SUFFIXES = (
+    "pinterest.com",
+    "pinimg.com",
+    "shutterstock.com",
+    "istockphoto.com",
+    "freepik.com",
+    "vecteezy.com",
+    "dreamstime.com",
+    "123rf.com",
+    "depositphotos.com",
+    "alamy.com",
+    "gettyimages.com",
+)
+SUSPICIOUS_DATE_RE = re.compile(r"\b(?:approx|circa|c\.|est(?:imated)?|unknown|tbd|n/a|guess)\b", re.IGNORECASE)
 
 STAR_RE = re.compile(r"(?:⭐|north[_-]?star|kim[_-]?ch[ỉi][_-]?nam|5s(?:tar)?|star)", re.IGNORECASE)
 BENCHMARK_RE = re.compile(
@@ -65,6 +81,52 @@ def _validate_raster_image(path: Path) -> bool:
         return True
     except (UnidentifiedImageError, OSError, ValueError):
         return False
+
+
+def _sha256_file(path: Path) -> str:
+    """Return lowercase SHA-256 hex digest for a local file."""
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _validate_http_url(url: str) -> tuple[bool, str]:
+    """Validate that url uses http/https with a non-empty host."""
+    raw = url.strip()
+    if not raw:
+        return False, "empty URL"
+    try:
+        parsed = urlparse(raw)
+    except ValueError as exc:
+        return False, str(exc)
+    if parsed.scheme.lower() not in {"http", "https"}:
+        return False, f"unsupported URL scheme {parsed.scheme!r}"
+    host = (parsed.hostname or "").lower()
+    if not host or ("." not in host and host != "localhost"):
+        return False, f"invalid host {host!r}"
+    return True, host
+
+
+def _normalize_url(url: str) -> str:
+    """Normalize an HTTP(S) URL for deduplication while keeping query semantics."""
+    parsed = urlparse(url.strip())
+    scheme = parsed.scheme.lower()
+    host = (parsed.hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    port = f":{parsed.port}" if parsed.port and parsed.port not in (80, 443) else ""
+    path = parsed.path.rstrip("/") or "/"
+    query = f"?{parsed.query}" if parsed.query else ""
+    return f"{scheme}://{host}{port}{path}{query}"
+
+
+def _is_aggregator_url(url: str) -> bool:
+    ok, host = _validate_http_url(url)
+    if not ok:
+        return False
+    return any(host == dom or host.endswith("." + dom) for dom in AGGREGATOR_HOST_SUFFIXES)
 
 
 def _find_projects_root() -> Path:
@@ -468,8 +530,16 @@ def load_approved_supplemental_refs(
     ref_dir: Path,
     existing_filenames: set[str],
     start_idx: int,
+    existing_hashes: set[str] | None = None,
+    existing_urls: set[str] | None = None,
+    strict: bool = False,
 ) -> tuple[list[dict[str, Any]], int]:
-    """Load consent-gated supplemental refs from references/supplemental_sources.json (approved=true only)."""
+    """Load consent-gated supplemental refs from references/supplemental_sources.json (approved=true only).
+
+    Enforces safe path bounds, HTTP(S) URL validation, URL + SHA-256 history deduplication,
+    and optional strict Research Discipline validation (primary brand/studio source,
+    image_inspected=true, brand_or_creator, and actionable design_principle).
+    """
     supp_path = ref_dir / "supplemental_sources.json"
     if not supp_path.exists() or not supp_path.is_file():
         return [], 0
@@ -480,6 +550,9 @@ def load_approved_supplemental_refs(
         return [], 0
     if not isinstance(rows, list):
         return [], 0
+
+    seen_hashes = set(existing_hashes or set())
+    seen_urls = set(existing_urls or set())
 
     accepted: list[dict[str, Any]] = []
     skipped_unapproved = 0
@@ -506,30 +579,122 @@ def load_approved_supplemental_refs(
             print(f"[WARN] Skipping corrupt supplemental image: {raw_name!r}", file=sys.stderr)
             continue
 
+        source_url = str(row.get("source_url") or "").strip()
+        source_type = "unknown"
+        norm_url = ""
+        if source_url:
+            url_ok, url_info = _validate_http_url(source_url)
+            if not url_ok:
+                print(
+                    f"[WARN] Skipping supplemental ref {raw_name!r} with unsafe/invalid source_url ({url_info}): {source_url!r}",
+                    file=sys.stderr,
+                )
+                continue
+            norm_url = _normalize_url(source_url)
+            if norm_url in seen_urls:
+                print(
+                    f"[WARN] Skipping duplicate supplemental ref {raw_name!r} (source_url already ingested): {source_url}",
+                    file=sys.stderr,
+                )
+                continue
+            if _is_aggregator_url(source_url):
+                source_type = "aggregator"
+                if strict:
+                    print(
+                        f"[WARN] Skipping aggregator/stock-farm supplemental ref in strict mode: {raw_name!r} ({source_url})",
+                        file=sys.stderr,
+                    )
+                    continue
+                print(
+                    f"[WARN] Supplemental ref {raw_name!r} points to aggregator host ({url_info}); prefer primary brand/studio pages.",
+                    file=sys.stderr,
+                )
+            else:
+                source_type = "primary_brand_or_studio"
+        elif strict:
+            print(
+                f"[WARN] Skipping supplemental ref {raw_name!r} in strict mode: missing exact http(s) source_url.",
+                file=sys.stderr,
+            )
+            continue
+
+        file_hash = _sha256_file(cand)
+        if file_hash in seen_hashes:
+            print(
+                f"[WARN] Skipping duplicate supplemental image {raw_name!r} (identical SHA-256 already ingested).",
+                file=sys.stderr,
+            )
+            continue
+
+        english_title = str(row.get("english_title") or row.get("title") or row.get("original_name") or cand.stem).strip()
+        brand_or_creator = str(row.get("brand_or_creator") or row.get("creator") or "").strip()
+        design_principle = str(row.get("design_principle") or "").strip()
+        source_date = str(row.get("source_date") or "").strip()
+        image_inspected = row.get("image_inspected") is True
+
+        if source_date and SUSPICIOUS_DATE_RE.search(source_date):
+            if strict:
+                print(
+                    f"[WARN] Skipping supplemental ref {raw_name!r} in strict mode: estimated/fabricated source_date ({source_date!r}).",
+                    file=sys.stderr,
+                )
+                continue
+            print(
+                f"[WARN] Supplemental ref {raw_name!r} has non-verbatim source_date ({source_date!r}); cite dates only when stated on source.",
+                file=sys.stderr,
+            )
+
+        if strict:
+            missing_strict = []
+            if not brand_or_creator:
+                missing_strict.append("brand_or_creator")
+            if not design_principle:
+                missing_strict.append("design_principle")
+            if not image_inspected:
+                missing_strict.append("image_inspected=true")
+            if missing_strict:
+                print(
+                    f"[WARN] Skipping supplemental ref {raw_name!r} in strict mode (missing {', '.join(missing_strict)}).",
+                    file=sys.stderr,
+                )
+                continue
+
         idx += 1
         rel_ref = cand.relative_to(ref_dir).as_posix()
         u_stars = row.get("user_stars")
         user_stars = max(1, min(5, int(u_stars))) if isinstance(u_stars, (int, float)) else None
-        accepted.append(
-            {
-                "index": idx,
-                "filename": rel_ref,
-                "source": "supplemental",
-                "source_url": str(row.get("source_url") or "").strip(),
-                "original_name": str(row.get("original_name") or cand.stem).strip(),
-                "user_stars": user_stars,
-                "user_pinned": bool(row.get("user_pinned", False) or (user_stars is not None and user_stars >= 5)),
-                "user_note": str(row.get("user_note") or "").strip(),
-                "user_tags": [str(t) for t in (row.get("user_tags") or [])],
-                "user_colors": [str(c) for c in (row.get("user_colors") or []) if isinstance(c, str)],
-                "source_folders": ["supplemental"],
-                "role_hint": str(row.get("role_hint") or "auto"),
-                "bytes": cand.stat().st_size,
-                "resized": False,
-            }
-        )
+        entry: dict[str, Any] = {
+            "index": idx,
+            "filename": rel_ref,
+            "source": "supplemental",
+            "source_url": source_url,
+            "source_type": source_type,
+            "original_name": english_title,
+            "user_stars": user_stars,
+            "user_pinned": bool(row.get("user_pinned", False) or (user_stars is not None and user_stars >= 5)),
+            "user_note": str(row.get("user_note") or "").strip(),
+            "user_tags": [str(t) for t in (row.get("user_tags") or [])],
+            "user_colors": [str(c) for c in (row.get("user_colors") or []) if isinstance(c, str)],
+            "source_folders": ["supplemental"],
+            "role_hint": str(row.get("role_hint") or "auto"),
+            "bytes": cand.stat().st_size,
+            "resized": False,
+        }
+        if brand_or_creator:
+            entry["brand_or_creator"] = brand_or_creator
+        if design_principle:
+            entry["design_principle"] = design_principle
+        if source_date:
+            entry["source_date"] = source_date
+        if "image_inspected" in row:
+            entry["image_inspected"] = image_inspected
+
+        accepted.append(entry)
         existing_filenames.add(raw_name)
         existing_filenames.add(rel_ref)
+        seen_hashes.add(file_hash)
+        if norm_url:
+            seen_urls.add(norm_url)
     return accepted, skipped_unapproved
 
 
@@ -546,6 +711,11 @@ def main() -> int:
         "--read-only-raw",
         action="store_true",
         help="Do not resize or overwrite files inside references/raw/",
+    )
+    parser.add_argument(
+        "--strict-supplemental",
+        action="store_true",
+        help="Enforce strict Supplemental Research Discipline (primary brand/studio HTTP(S) URL, brand_or_creator, design_principle, image_inspected=true)",
     )
     parser.add_argument(
         "--manifest",
@@ -585,7 +755,27 @@ def main() -> int:
         )
 
     existing_names = {str(r.get("filename") or "") for r in records}
-    supp_records, supp_unapproved = load_approved_supplemental_refs(ref_dir, existing_names, start_idx=len(records))
+    existing_hashes: set[str] = set()
+    existing_urls: set[str] = set()
+    for r in records:
+        fn = str(r.get("filename") or "")
+        for base in (raw_dir, ref_dir):
+            cand_f = base / fn
+            if cand_f.exists() and cand_f.is_file() and _is_within_dir(cand_f, ref_dir):
+                existing_hashes.add(_sha256_file(cand_f))
+                break
+        u = str(r.get("source_url") or "").strip()
+        if u and _validate_http_url(u)[0]:
+            existing_urls.add(_normalize_url(u))
+
+    supp_records, supp_unapproved = load_approved_supplemental_refs(
+        ref_dir,
+        existing_names,
+        start_idx=len(records),
+        existing_hashes=existing_hashes,
+        existing_urls=existing_urls,
+        strict=args.strict_supplemental,
+    )
     if supp_records:
         records.extend(supp_records)
     if supp_unapproved:

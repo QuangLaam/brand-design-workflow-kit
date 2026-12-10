@@ -153,7 +153,9 @@ def normalize_stage(raw_stage: str | int) -> str:
     s = str(raw_stage).strip().lower()
     if s == "3":
         return "3a"
-    if s in {"2", "3a", "3b", "4", "5"}:
+    if s == "6":
+        return "study"
+    if s in {"2", "3a", "3b", "4", "5", "study"}:
         return s
     raise ValueError(f"Unsupported stage: {raw_stage!r}")
 
@@ -161,7 +163,7 @@ def normalize_stage(raw_stage: str | int) -> str:
 def check_stage(project_dir: Path, stage_str: str) -> list[str]:
     """Return a list of blocking error diagnostics for the requested stage."""
     stage = normalize_stage(stage_str)
-    stage_order = {"2": 2, "3a": 30, "3b": 35, "4": 40, "5": 50}[stage]
+    stage_order = {"2": 2, "3a": 30, "3b": 35, "4": 40, "5": 50, "study": 60}[stage]
     errors: list[str] = []
     brief_path = project_dir / "BRIEF.md"
 
@@ -182,6 +184,38 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
         return errors
 
     is_five_gate = ("Gate 3A" in gates) or ("Gate 3B" in gates)
+
+    # Post-Stage 5 Visual Study checks: requires an approved Brand Kit (all gates APPROVED + delivered SVGs)
+    # without requiring scratch Stage 1/3/4 intermediates that may be pruned after Stage 5 handoff.
+    if stage == "study":
+        g1 = gates.get("Gate 1", "MISSING")
+        if g1 not in {"APPROVED", "SKIPPED"}:
+            errors.append(f"Gate 1 is {g1} (expected APPROVED or SKIPPED) before running Post-Stage 5 Visual Studies.")
+        elif g1 == "APPROVED":
+            _check_gate_note_not_placeholder("Gate 1", gate_notes, errors)
+        req_gates = ["Gate 2", "Gate 3A", "Gate 3B", "Gate 4"] if is_five_gate else ["Gate 2", "Gate 3", "Gate 4"]
+        for gname in req_gates:
+            gval = gates.get(gname, "MISSING")
+            if gval != "APPROVED":
+                errors.append(f"{gname} is {gval} (expected APPROVED) before running Post-Stage 5 Visual Studies.")
+            else:
+                _check_gate_note_not_placeholder(gname, gate_notes, errors)
+        svg_dir = project_dir / "deliverables" / "logo-svg"
+        prod_svgs = (
+            sorted(
+                p
+                for p in svg_dir.glob("*.svg")
+                if p.is_file() and not p.name.startswith("_00_") and p.stat().st_size > 0
+            )
+            if svg_dir.exists() and svg_dir.is_dir()
+            else []
+        )
+        if not prod_svgs:
+            errors.append(
+                "Post-Stage 5 Visual Study requires delivered production SVGs in deliverables/logo-svg/ "
+                "(complete Stage 5 before running Applied Visual Studies)."
+            )
+        return errors
 
     # Stage 2 checks
     if stage_order >= 2:
@@ -405,7 +439,7 @@ def check_stage(project_dir: Path, stage_str: str) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Enforce Hard-Gate preconditions before executing workflow Stage 2, 3a, 3b, 4, or 5."
+        description="Enforce Hard-Gate preconditions before executing workflow Stage 2, 3a, 3b, 4, 5, or Post-Stage 5 study."
     )
     parser.add_argument(
         "project",
@@ -415,8 +449,8 @@ def main() -> int:
         "--stage",
         required=True,
         type=str.lower,
-        choices=["2", "3", "3a", "3b", "4", "5"],
-        help="Target workflow stage to unlock (2, 3a, 3b, 4, or 5; '3' aliases '3a')",
+        choices=["2", "3", "3a", "3b", "4", "5", "6", "study"],
+        help="Target workflow stage to unlock (2, 3a, 3b, 4, 5, or study; '3' aliases '3a', '6' aliases 'study')",
     )
     args = parser.parse_args()
 

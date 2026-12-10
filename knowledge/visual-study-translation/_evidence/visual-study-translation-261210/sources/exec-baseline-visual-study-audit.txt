@@ -1,0 +1,44 @@
+Command: python3 -c '
+import sys
+sys.path.insert(0, "/Users/quanglaam/brand-design-workflow-kit/.agents/skills/brand-design/scripts")
+import visual_study
+
+cloning_payload = {
+    "category": "specialty beverage packaging",
+    "search_passes": 1,
+    "source_pages_opened": 1,
+    "references": [{
+        "panel": "A",
+        "english_title": "Competitor Bottle",
+        "brand_or_creator": "Example Studio",
+        "source_url": "https://example.com/work/bottle",
+        "image_url": "https://example.com/bottle.jpg",
+        "design_principle": "Copy exact bottle silhouette and packaging trade dress lighting",
+        "image_inspected": True,
+    }]
+}
+errs1, warns1, _ = visual_study.validate_study_references(cloning_payload)
+print("BASELINE_CLONING_RESULT:", {"errors": errs1, "warnings": warns1})
+
+vague_payload = {
+    "category": "specialty beverage packaging",
+    "search_passes": 1,
+    "source_pages_opened": 1,
+    "references": [{
+        "panel": "A",
+        "english_title": "Warm Lighting Study",
+        "brand_or_creator": "Example Studio",
+        "source_url": "https://example.com/work/warm",
+        "image_url": "https://example.com/warm.jpg",
+        "design_principle": "Warm lighting",
+        "image_inspected": True,
+    }]
+}
+errs2, warns2, _ = visual_study.validate_study_references(vague_payload)
+print("BASELINE_VAGUE_RESULT:", {"errors": errs2, "warnings": warns2})
+'
+Exit: 0
+Ran: 2026-12-10T15:54:05+00:00
+
+BASELINE_CLONING_RESULT: {'errors': [], 'warnings': []}
+BASELINE_VAGUE_RESULT: {'errors': [], 'warnings': []}

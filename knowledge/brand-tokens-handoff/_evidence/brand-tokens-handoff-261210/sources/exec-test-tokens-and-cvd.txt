@@ -1,0 +1,20 @@
+Command: python3 -m unittest /Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd.py -v
+Exit: 1
+Ran: 2026-12-10T15:23:30+00:00
+
+/Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd (unittest.loader._FailedTest./Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd) ... ERROR
+
+======================================================================
+ERROR: /Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd (unittest.loader._FailedTest./Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: /Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+ModuleNotFoundError: No module named '/Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

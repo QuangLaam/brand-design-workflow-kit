@@ -1,0 +1,30 @@
+{
+  "run_id": "brand-tokens-handoff-261210",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 15,
+  "budget_total": 400,
+  "remaining_budget_calls": 385,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "dtcg-value-and-type-properties",
+    "dtcg-alias-reference-syntax",
+    "wcag-text-contrast-thresholds",
+    "wcag-non-text-contrast-threshold",
+    "wcag-luminance-linearization-threshold",
+    "cvd-machado-three-types"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 0.875,
+  "researcher_runtime": "antigravity",
+  "resolutions": [
+    {
+      "atom": "a15",
+      "reason": "WCAG 2.2 (May 2021 update) supersedes legacy 0.03928 with canonical 0.04045; standardize both relative_luminance implementations on 0.04045."
+    }
+  ],
+  "is_target_version_matched": true,
+  "has_viable_probe_remaining": false,
+  "consecutive_low_delta_rounds": 0
+}

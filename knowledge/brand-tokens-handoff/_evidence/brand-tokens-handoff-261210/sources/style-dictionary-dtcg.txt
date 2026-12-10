@@ -1,0 +1,90 @@
+Source-URL: https://styledictionary.com/info/dtcg/
+Fetched: 2026-12-10T15:23:05+00:00
+
+Skip to content
+Style Dictionary
+SearchCtrlK
+Cancel
+GithubSlack
+Select themeDarkLightAuto
+Menu
+Getting Started
+Overview
+Using the CLI
+Using the NPM Module
+Examples
+More info
+Design Tokens
+Architecture
+Package Structure
+Design Tokens Community Group
+Versions
+v3
+Documentation
+v4
+Migration Guidelines
+Statement
+v5
+Migration Guidelines
+Reference
+API
+Enums
+Configuration
+Logging
+Hooks
+Parsers
+Preprocessors
+Transforms
+Overview
+Built-in Transforms
+Transform Groups
+Overview
+Built-in Transform Groups
+Formats
+Overview
+Format Helpers
+Built-in Formats
+Filters
+File Headers
+Actions
+Utils
+Overview
+References
+Tokens
+Format Helpers
+Transform Utils
+Design Token Community Group
+Types
+Examples
+Basic Example
+Splitting output files
+GithubSlack
+Select themeDarkLightAuto
+On this page
+Overview
+Convert your tokens to the DTCG format
+Live demo
+On this page
+Overview
+Convert your tokens to the DTCG format
+Live demo
+Design Tokens Community Group
+The Design Tokens W3C Community Group’s (DTCG) goal is to “provide standards upon which products and design tools can rely for sharing stylistic pieces of a design system at scale”.
+The Community Group publishes a specification defining how Design Tokens ought to be formatted for cross-tool and cross-platform interoperability.
+As of version 4, Style Dictionary has first-class support for the DTCG format.
+Important note: the latest format 2025.10 does not have full support yet in Style Dictionary
+This is a work in progress in v5
+Convert your tokens to the DTCG format
+Section titled “Convert your tokens to the DTCG format”
+We provide a tool that converts design tokens from the Style Dictionary v3 JSON format to the DTCG format:
+What it does:
+✅ Converts value, type and description design token property keys into $value, $type and $description respectively.
+✅ Moves $type properties from the uppermost common ancestor token group to individual design tokens
+What it does not do (at the moment, suggestions welcome):
+⛔ It does not refactor type values commonly used to the DTCG types (for example: "$type": "size" -> "$type": "dimension").
+Live demo
+Section titled “Live demo”
+Edit page
+Previous
+Package StructureNext
+Documentation

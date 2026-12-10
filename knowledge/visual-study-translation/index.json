@@ -1,0 +1,914 @@
+[
+  {
+    "id": "copyright-excludes-typefaces-layouts-and-familiar-shapes",
+    "path": "claims/copyright-excludes-typefaces-layouts-and-familiar-shapes.md",
+    "sha256": "a3765272acb535fd5bb1310053467804cff8795ce9e0659ae3a058fe08b60345",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-copyright-gov-what-is-copyright"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-copyright-gov-help-faq-faq-protect-html"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-idea-e2-80-93expression-divide"
+      },
+      {
+        "link_type": "about",
+        "target_id": "idea-expression-dichotomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "copyright-idea-vs-expression"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "copyright-protects-expression-not-ideas-or-style",
+    "path": "claims/copyright-protects-expression-not-ideas-or-style.md",
+    "sha256": "5aff5c63ef4aed6bfb1c694849734735bad758b05568c81c87464d3b0bc4e293",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-copyright-gov-what-is-copyright"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-wipo-int-en-web-copyright"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-gov-uk-copyright"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-idea-e2-80-93expression-divide"
+      },
+      {
+        "link_type": "about",
+        "target_id": "idea-expression-dichotomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "copyright-idea-vs-expression"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "formal-levers-composition-and-lighting-are-transferable",
+    "path": "claims/formal-levers-composition-and-lighting-are-transferable.md",
+    "sha256": "387431764c4e42eb3e4dbca27173dcb8a877eaf35bd74a30cedff505ac21cba4",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-composition-visual-arts"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-three-point-lighting"
+      },
+      {
+        "link_type": "about",
+        "target_id": "formal-art-direction-levers"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "substantial-similarity-filters-unprotectable-elements",
+    "path": "claims/substantial-similarity-filters-unprotectable-elements.md",
+    "sha256": "66c6d0772386874ee2e01ee7c291ea4f73858bc7bbc394eab74362a843f16b8a",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-substantial-similarity"
+      },
+      {
+        "link_type": "about",
+        "target_id": "formal-art-direction-levers"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "total-concept-and-feel-imitation-risk",
+    "path": "claims/total-concept-and-feel-imitation-risk.md",
+    "sha256": "1ddf902199944261f90d6ccadd0671ce7e09271bdedd054c648b5d7dbf056057",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-substantial-similarity"
+      },
+      {
+        "link_type": "about",
+        "target_id": "idea-expression-dichotomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "copyright-idea-vs-expression"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "trade-dress-confusion-failure-mode",
+    "path": "claims/trade-dress-confusion-failure-mode.md",
+    "sha256": "55c9e782c704f7751a3d832179e7764d76ee5e55f6b09da239d0daee257c84db",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-trade-dress"
+      },
+      {
+        "link_type": "about",
+        "target_id": "packaging-trade-dress-doctrine"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "trade-dress-packaging-boundaries"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "trade-dress-protects-distinctive-nonfunctional-packaging",
+    "path": "claims/trade-dress-protects-distinctive-nonfunctional-packaging.md",
+    "sha256": "216ed5895f0f53c15203f6676873b3da20a296b23f99e7b98e2c823f2a9d2d89",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uspto-gov-trademarks-basics-what-trademark"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-wipo-int-en-web-trademarks"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-uspto-gov-trademarks-basics-strong-trademarks"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-trade-dress"
+      },
+      {
+        "link_type": "about",
+        "target_id": "packaging-trade-dress-doctrine"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "trade-dress-packaging-boundaries"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "visual-study-baseline-tests-green",
+    "path": "claims/visual-study-baseline-tests-green.md",
+    "sha256": "1b16a3b7bc50b448eb65ca88404cc112778591a4fca1d89a5d83ae7ea81ec02d",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-visual-study-translation-261210-sources-exec-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "formal-art-direction-levers"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "visual-study-regex-blindspot-baseline",
+    "path": "claims/visual-study-regex-blindspot-baseline.md",
+    "sha256": "8068df1bcb52e1bb443bcec0689c59e0bb914dd402713515c32700ac293d1a60",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-visual-study-translation-261210-sources-exec"
+      },
+      {
+        "link_type": "about",
+        "target_id": "formal-art-direction-levers"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "formal-art-direction-translation"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "trade-dress-packaging-boundaries"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "copyright-idea-vs-expression",
+    "path": "copyright-idea-vs-expression.md",
+    "sha256": "d586c89dc4a4898d94ffb65a61c9a7d4b58113408175b985dce7cb3c2d1cc92f",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "visual-study-translation",
+    "trust_tier": "draft",
+    "when": [
+      "Evaluating design references in Stage 1 Option 5(c) and Post-Stage 5 visual_study.py before drafting art-direction panels."
+    ],
+    "description": "Defines what copyright protects (original photographs, illustrations, artwork) vs. unprotectable ideas, styles, structural grids, typefaces, and scenes a faire.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "copyright-protects-expression-not-ideas-or-style"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "copyright-excludes-typefaces-layouts-and-familiar-shapes"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "total-concept-and-feel-imitation-risk"
+      },
+      {
+        "link_type": "about",
+        "target_id": "idea-expression-dichotomy"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "formal-art-direction-levers",
+    "path": "entities/formal-art-direction-levers.md",
+    "sha256": "4540efad9c1d58f17ccc33191d4de9e6e6076b772871882d5c3a44f9f4346531",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "doctrine",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "formal-art-direction-translation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "formal-levers-composition-and-lighting-are-transferable"
+      },
+      {
+        "link_type": "about",
+        "source_id": "substantial-similarity-filters-unprotectable-elements"
+      },
+      {
+        "link_type": "about",
+        "source_id": "visual-study-baseline-tests-green"
+      },
+      {
+        "link_type": "about",
+        "source_id": "visual-study-regex-blindspot-baseline"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 5
+  },
+  {
+    "id": "idea-expression-dichotomy",
+    "path": "entities/idea-expression-dichotomy.md",
+    "sha256": "38e5ebfc4a0aef3a9398a678b63f4875d5d8c8547b4bac6f790004410973948a",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "doctrine",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "copyright-excludes-typefaces-layouts-and-familiar-shapes"
+      },
+      {
+        "link_type": "about",
+        "source_id": "copyright-idea-vs-expression"
+      },
+      {
+        "link_type": "about",
+        "source_id": "copyright-protects-expression-not-ideas-or-style"
+      },
+      {
+        "link_type": "about",
+        "source_id": "total-concept-and-feel-imitation-risk"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "packaging-trade-dress-doctrine",
+    "path": "entities/packaging-trade-dress-doctrine.md",
+    "sha256": "e01b63273e5c76999b29be929b9c237b90871ab18062d51315cba4df7aa6f1d9",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "doctrine",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "trade-dress-confusion-failure-mode"
+      },
+      {
+        "link_type": "about",
+        "source_id": "trade-dress-packaging-boundaries"
+      },
+      {
+        "link_type": "about",
+        "source_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 3
+  },
+  {
+    "id": "formal-art-direction-translation",
+    "path": "formal-art-direction-translation.md",
+    "sha256": "6e2827f628616a5fd965537bcc36bdf483ef9a8f025fd9a5925465d0cda6449d",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "visual-study-translation",
+    "trust_tier": "draft",
+    "when": [
+      "Authoring design_principle entries for references.json, generating A-C study panels, and enforcing automated validation in visual_study.py."
+    ],
+    "description": "Operational guide separating transferable formal art-direction levers (composition, lighting, crop, material physics) from protected trade dress and expression, addressing visual_study.py baseline regex blind spots.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "substantial-similarity-filters-unprotectable-elements"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "formal-levers-composition-and-lighting-are-transferable"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "visual-study-baseline-tests-green"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "visual-study-regex-blindspot-baseline"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "total-concept-and-feel-imitation-risk"
+      },
+      {
+        "link_type": "about",
+        "target_id": "formal-art-direction-levers"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "copyright-idea-vs-expression"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "trade-dress-packaging-boundaries"
+      }
+    ],
+    "links_in": [],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "en-wikipedia-org-wiki-composition-visual-arts",
+    "path": "sources/en-wikipedia-org-wiki-composition-visual-arts.md",
+    "sha256": "3ffd8fa879c2f5fdd04f9616e27ec2e8293abe25f75c4f47c426ff2a7c50adaa",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "formal-levers-composition-and-lighting-are-transferable"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-idea-e2-80-93expression-divide",
+    "path": "sources/en-wikipedia-org-wiki-idea-e2-80-93expression-divide.md",
+    "sha256": "9bd037fa2575992d6645312f8a9ec5703036f9b9fe1bfba06e14dbf1d1aa0448",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-excludes-typefaces-layouts-and-familiar-shapes"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-protects-expression-not-ideas-or-style"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-substantial-similarity",
+    "path": "sources/en-wikipedia-org-wiki-substantial-similarity.md",
+    "sha256": "13d519c4f3577b911458865407824f0dd94be0a8084fd4a5aaaffbfefa0a4aad",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "substantial-similarity-filters-unprotectable-elements"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "total-concept-and-feel-imitation-risk"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "en-wikipedia-org-wiki-three-point-lighting",
+    "path": "sources/en-wikipedia-org-wiki-three-point-lighting.md",
+    "sha256": "2d58f1f737e501075f0b37ca665a13872a9d45310a3e2f882bd1aec3cfa816c4",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "formal-levers-composition-and-lighting-are-transferable"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-trade-dress",
+    "path": "sources/en-wikipedia-org-wiki-trade-dress.md",
+    "sha256": "b929546ea70316ce8cf7247ab75b2fdd82b3a0ba4110528c6f9d5396b3c7f825",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "trade-dress-confusion-failure-mode"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "local-evidence-visual-study-translation-261210-sources-exec-2",
+    "path": "sources/local-evidence-visual-study-translation-261210-sources-exec-2.md",
+    "sha256": "737e7020c78558fccd71135c45bc3added9bcbd1cdbec46007929cc103725b74",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "visual-study-baseline-tests-green"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-visual-study-translation-261210-sources-exec",
+    "path": "sources/local-evidence-visual-study-translation-261210-sources-exec.md",
+    "sha256": "ffa229f34eb7d06a477cddb7f90174c793b2f105ea0ab2b48ae81b3cb9263ace",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "visual-study-regex-blindspot-baseline"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-copyright-gov-help-faq-faq-protect-html",
+    "path": "sources/www-copyright-gov-help-faq-faq-protect-html.md",
+    "sha256": "6f50eaf2f5fabdf709d2c2ae179b92deb0dbe37d1a09cfe5014be3d5bff3111f",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-excludes-typefaces-layouts-and-familiar-shapes"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-copyright-gov-what-is-copyright",
+    "path": "sources/www-copyright-gov-what-is-copyright.md",
+    "sha256": "3cb590e1af56270ceff94e8d6bc7d68fec0acf696d7105db860aa0e1e298ea43",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-excludes-typefaces-layouts-and-familiar-shapes"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-protects-expression-not-ideas-or-style"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-gov-uk-copyright",
+    "path": "sources/www-gov-uk-copyright.md",
+    "sha256": "351901beffbf8d91e52c440dbcd66cc4bedfeb1ea0b3563c982c29f5f6b87da7",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-protects-expression-not-ideas-or-style"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-uspto-gov-trademarks-basics-strong-trademarks",
+    "path": "sources/www-uspto-gov-trademarks-basics-strong-trademarks.md",
+    "sha256": "eebc8a5abb500975738cbe86d354b70e1920c1e1f01ecbd6bd6c6545b6c114a2",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-uspto-gov-trademarks-basics-what-trademark",
+    "path": "sources/www-uspto-gov-trademarks-basics-what-trademark.md",
+    "sha256": "9e89673f2e89335be5bb4de388c57f42eb475ad11c8bb4f0660ec0615e36389b",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-wipo-int-en-web-copyright",
+    "path": "sources/www-wipo-int-en-web-copyright.md",
+    "sha256": "3382be540d192180692f9095d4d15968d6fb7574b6fdbae0d8b6b96ec1ea630b",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "copyright-protects-expression-not-ideas-or-style"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-wipo-int-en-web-trademarks",
+    "path": "sources/www-wipo-int-en-web-trademarks.md",
+    "sha256": "5d10d6cde86044d240fd46be3a21c0dd1447813b06198528f61877b982997d00",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "trade-dress-packaging-boundaries",
+    "path": "trade-dress-packaging-boundaries.md",
+    "sha256": "8954678858c2dd01f6095e14e1a47ca9f235e2537bb2dab5f12e6c22e5252e1d",
+    "ontology_sha256": "0ce2af394b3d00b44764e52335e18d99ea84102ca87145a132f566cae5d0ef51",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "visual-study-translation",
+    "trust_tier": "draft",
+    "when": [
+      "Translating real-world packaging, bottle, box, or surface photography references into applied brand visual studies."
+    ],
+    "description": "Defines how distinctive non-functional packaging silhouettes, color combinations, and overall commercial image are protected under trademark/trade dress law.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "trade-dress-protects-distinctive-nonfunctional-packaging"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "trade-dress-confusion-failure-mode"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "visual-study-regex-blindspot-baseline"
+      },
+      {
+        "link_type": "about",
+        "target_id": "packaging-trade-dress-doctrine"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "formal-art-direction-translation"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  }
+]
