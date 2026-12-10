@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.10+ | stdlib + Pillow](https://img.shields.io/badge/Python-3.10%2B%20%7C%20stdlib%20%2B%20Pillow-3776AB.svg)](#testing-contributing--license)
 
-A hard-gated **AI Agent Brand Identity Workflow Kit** that transforms either a raw moodboard (Finder folders, Pinterest drops, `NOTES.md`, or local `.library` Eagle archives) **or** a zero-moodboard text brief into **taste-matched brand concepts and pure-`<path>` SVG + offline Google Fonts production masters**.
+A hard-gated **AI Agent Brand Identity Workflow Kit** that transforms either a raw moodboard (Finder folders, Pinterest drops, `NOTES.md`, or local `.library` Eagle archives) **or** a zero-moodboard text brief into **taste-matched brand concepts, pure-`<path>` SVG suites, offline Google Fonts packages, W3C DTCG design tokens (`tokens/brand-tokens.json`, `tokens/tokens.css`, `DESIGN.md`), CMYK/CVD accessibility proofs, and optional Post-Stage 5 read-only Applied Visual Studies**.
 
 Compatible out of the box with **Google Antigravity**, **Claude Code** (`CLAUDE.md` + `.claude-plugin/`), **OpenAI Codex** (`.codex-plugin/`), **Cursor**, and any agent supporting self-contained `.agents/skills/` packages.
 
@@ -22,23 +22,26 @@ This kit solves all three with **One Unified Master Skill (`.agents/skills/brand
 ```mermaid
 flowchart LR
     S1["1. Curation &<br>Taste Interview"] ==>|"🛑 Gate 1<br>Lock Taste Contract<br>(or Skip if Brief-Only)"| S2["2. Surface-First Framing<br>& Prod Spec"]
-    S2 ==>|"🛑 Gate 2<br>Lock Physics, Roster<br>& Wordmark Mode"| S3A["3A. Word-Map, 2D Drafts<br>& Peer Taste Check"]
+    S2 ==>|"🛑 Gate 2<br>Lock Physics, Roster<br>& Wordmark Mode"| S3A["3A. Word-Map, 2D Drafts,<br>Peer Sheet & Blind Critic"]
     S3A ==>|"🛑 Gate 3A<br>Lock Core Symbol /<br>Wordmark (_locked_3a)"| S3B["3B. 16:9 Surface Boards<br>& Google Font Check"]
-    S3B ==>|"🛑 Gate 3B<br>Select Board & Fonts"| S4["4. Master SVG &<br>Overlay IoU Diff"]
-    S4 ==>|"🛑 Gate 4<br>Approve Master Diff"| S5["5. Full SVG Suite,<br>Proof & Font Pack"]
+    S3B ==>|"🛑 Gate 3B<br>Select Board & Fonts"| S4["4. Master SVG &<br>Overlay IoU Receipt (>=85%)"]
+    S4 ==>|"🛑 Gate 4<br>Approve Master Diff"| S5["5. SVG Suite, Fonts,<br>W3C Tokens & CVD/CMYK Proof"]
+    S5 -.->|"Optional Post-Stage 5<br>SHA-256 Read-Only Seal"| S6["Applied Visual Studies<br>(1–3 Primary Refs → A–C Board)"]
 ```
 
 ---
 
-## Dynamic Mark Architectures & Dual Craft Branches
+## Dynamic Mark Architectures, Dual Craft Branches & Blind-Critic Gate
 
 Locked explicitly during the **Gate 1 Taste Interview** (citing `#ID`s from `moodboard.html` / `north_star_digest.md`, or chosen in Stage 2 Discovery if starting without images):
 
-- **`wordmark_led`:** Concentrates Stage 3A exclusively on custom typographic character (`W1..W3`) with zero unrelated clip-art icons, deriving a cohesive `1–2` letter monogram/submark strictly from the locked wordmark DNA for `1:1` avatars and favicons.
+- **`wordmark_led`:** Concentrates Stage 3A exclusively on custom typographic character (`W1..W3`) with zero unrelated clip-art icons, deriving a paired `1:1` monogram/submark (`--submark-svg` → `_00_master_submark.svg` / `<g id="submark">`) strictly from the locked wordmark DNA for `1:1` avatars and `16×16px` favicons.
 - **`combination`:** Runs completely decoupled **Track S (Symbol-Only, `0%` text)** and **Track W (Wordmark-Only, `0%` icons)** with clean cropped references (`stage_clean_refs.py`, `ImagePaths <= 3`).
 - **`integrated`:** Crafts letter-integrated or container-glyph hybrids (`MORA`, `SUKU`, `Kiln`, `Brightdose` archetypes) and contrasts options cleanly at Stage 3A.
 
-Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_path.py` with `GPOS` kerning + `1,432`-logo empirical anchor caps) and **Organic / `custom_bezier`** (*wabi-sabi* stoneware, scissor papercut, calligraphic ribbons traced via `trace_organic_svg.py` sub-pixel Marching Squares + Philip Schneider Cubic Bézier fitting).
+Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_path.py` with `GPOS` kerning + `1,432`-logo empirical anchor caps + `--line-tol` straight `L` polygon fitting and `[bowed-bezier]` geometric edge auditing) and **Organic / `custom_bezier`** (*wabi-sabi* stoneware, scissor papercut, calligraphic ribbons traced via `trace_organic_svg.py` sub-pixel Marching Squares + Philip Schneider Cubic Bézier fitting).
+
+- **Independent Blind-Critic Separation of Duties:** Read-only critic subagents evaluate Stage 3A (`_peer_taste_sheet*.png`), Stage 4 (`_gate4_concept_vs_master.png`), and Post-Stage 5 Visual Studies (`board_studies.png`) strictly against locked `BRIEF.md` Taste Contracts and rendered visuals—omitting generator rationale—returning `PASS | REVISE | REFUSE`.
 
 ---
 
@@ -50,35 +53,37 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 | [`01_discovery_taste_and_mark_types.md`](./.agents/skills/brand-design/references/01_discovery_taste_and_mark_types.md) | Gate 1 / Stage 2 | Ref-Grounded Taste Interview (with Consent-Gated Supplemental Research Discipline: primary sources, `<= 2` search passes / `<= 4` pages, `1` design principle), Form Grammar vs. Subject Separation, Multi-Offering Neutrality, **5-Axis Taste Contract** & **8 Mark Types** matrix |
 | [`02_exemplary_patterns_and_wit.md`](./.agents/skills/brand-design/references/02_exemplary_patterns_and_wit.md) | Stage 3A | Word-Mapping (`8–12` one-liners → Top `3`), Multi-Offering Neutrality & Local Cultural `1-Bit` Silhouette Read, and sector-balanced **Visual Wit** archetypes |
 | [`03_form_typography_and_color_craft.md`](./.agents/skills/brand-design/references/03_form_typography_and_color_craft.md) | Stage 3A / 3B | **6-Point Micro-Form Grammar** (defeats stock clip-art & sausage script) + `1-bit` order of ops + **4 Type Ownership Levels** |
-| [`04_surface_physics_and_peer_critique.md`](./.agents/skills/brand-design/references/04_surface_physics_and_peer_critique.md) | Stage 2 / Stage 3A | Physical (`40–48px` circle + `>=1.2mm` print gap) vs Digital (`16px` pixel-grid) framing, **10-Dimension Peer Critique Scorecard**, and Single-Track Client Revision Loop |
-| [`05_optical_and_svg_production.md`](./.agents/skills/brand-design/references/05_optical_and_svg_production.md) | Stage 4 / Stage 5 | Anti-bone-effect squircle (`1.3r` / `0.6r`), 6 optical corrections, empirical anchor ceilings, exact Stage 4–5 CLI recipes |
-| [`06_post_delivery_visual_studies.md`](./.agents/skills/brand-design/references/06_post_delivery_visual_studies.md) | Post-Stage 5 | Read-only Applied Visual Study / Daily Moodboard workflow: translates `1–3` verified primary-source refs into ONE `A–C` creative-review board through the delivered Brand Kit |
+| [`04_surface_physics_and_peer_critique.md`](./.agents/skills/brand-design/references/04_surface_physics_and_peer_critique.md) | Stage 2 / Stage 3A | Physical (`40–48px` circle + `>=1.2mm` print gap) vs Digital (`16px` pixel-grid) framing, **10-Dimension Peer Critique Scorecard**, **Independent Blind-Critic Pass**, and Single-Track Client Revision Loop |
+| [`05_optical_and_svg_production.md`](./.agents/skills/brand-design/references/05_optical_and_svg_production.md) | Stage 4 / Stage 5 | Anti-bone-effect squircle (`1.3r` / `0.6r`), 6 optical corrections, empirical anchor ceilings, exact Stage 4–5 CLI recipes (`W3C DTCG` tokens, `--check-cmyk`, `--cvd-strip`) |
+| [`06_post_delivery_visual_studies.md`](./.agents/skills/brand-design/references/06_post_delivery_visual_studies.md) | Post-Stage 5 | Read-only Applied Visual Study / Daily Moodboard workflow: **4-Axis Formal Lever Matrix**, Copyright/Trade-Dress boundaries, **5-Dimension Rubric**, and ONE `A–C` creative-review board |
 
 ### Deterministic Scripts (`.agents/skills/brand-design/scripts/` + `scripts/`)
 | Script | Responsibility |
 | :--- | :--- |
-| [`scripts/new_project.py`](./scripts/new_project.py) | Scaffolds isolated `./projects/<slug>/` workspaces from [`templates/BRIEF.template.md`](./templates/BRIEF.template.md) |
-| [`scripts/gate_check.py`](./scripts/gate_check.py) | Enforces Hard-Gate preconditions (`--stage 2\|3a\|3b\|4\|5\|study`) and Taste/Roster/Concept/Delivery locks (backward-compatible with 4-gate ledgers) |
+| [`scripts/new_project.py`](./scripts/new_project.py) | Thin root wrapper mirroring `.agents/skills/brand-design/scripts/new_project.py` (scaffolds isolated `./projects/<slug>/` workspaces from [`templates/BRIEF.template.md`](./templates/BRIEF.template.md)) |
+| [`scripts/gate_check.py`](./scripts/gate_check.py) | Thin root wrapper mirroring `.agents/skills/brand-design/scripts/gate_check.py` (enforces Hard-Gate preconditions `--stage 2\|3a\|3b\|4\|5\|study` and Taste/Roster/Concept/Delivery locks) |
 | [`ingest_refs.py`](./.agents/skills/brand-design/scripts/ingest_refs.py) | Source-agnostic importer: raw drops, Finder subfolders/prefixes, `NOTES.md`, legacy `eagle_source_map.json`, optional `--from-eagle <.library>`, URL/SHA-256 dedup, and `--strict-supplemental` primary-source provenance guard |
 | [`build_moodboard.py`](./.agents/skills/brand-design/scripts/build_moodboard.py) | Lossless metadata merge, role-scoped `00_north_star/` buckets (with non-empty `palette_craft/` fallback), `aesthetic_lane` signals, `<150`-line digest, and interactive `moodboard.html` |
 | [`stage_clean_refs.py`](./.agents/skills/brand-design/scripts/stage_clean_refs.py) | Crops clean mark-only / wordmark-only anchors, enforces `ImagePaths <= 3` batch hygiene, and composites deterministic Stage 3B 2D specimen panels (`--compose-3b-panel`) |
 | [`build_peer_sheet.py`](./.agents/skills/brand-design/scripts/build_peer_sheet.py) | Builds deterministic Stage 3A **Peer Taste Sheet**: `5★` Hero Anchors beside drafts + Otsu `1-bit` positive/reversed + `40px` circle ink-spread or `16px` pixel survival |
 | [`verify_google_fonts.py`](./.agents/skills/brand-design/scripts/verify_google_fonts.py) | Verifies required language subsets (`--brief` auto-inferred, e.g. `latin` or `vietnamese`) & static `glyf` TTF availability *before* Stage 3B proposals |
 | [`font_to_svg_path.py`](./.agents/skills/brand-design/scripts/font_to_svg_path.py) | Zero-dependency TrueType + OpenType `GPOS` kerning extractor → pure-`<path>` glyph outlines |
-| [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, or omit `--symbol-svg` for `wordmark_led`) |
-| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`, `--check-cmyk`), `gate4-diff` (Overlay `IoU %` + `avatar40`/`favicon16`), luminance-aware `render-proof` (`--cvd-strip`), and `doctor` preflight |
+| [`trace_organic_svg.py`](./.agents/skills/brand-design/scripts/trace_organic_svg.py) | Marching Squares + Philip Schneider Cubic Bézier (`C`) + `--line-tol` straight `L` polygon fitting + `evenodd` tracer + `--compose-lockup` (`stacked`, `horizontal`, or `wordmark_led` with paired `--submark-svg` → `_00_master_submark.svg`) |
+| [`verify_svg_suite.py`](./.agents/skills/brand-design/scripts/verify_svg_suite.py) | AST & optical auditor (`--style geometric\|organic`, `[bowed-bezier]`, `--check-cmyk`), `gate4-diff` (Overlay `IoU %`, `--min-iou`, `--receipt` SHA-256 lock, `avatar40`/`favicon16`), luminance-aware `render-proof` (`--cvd-strip`), and `doctor` preflight |
 | [`package_google_fonts.py`](./.agents/skills/brand-design/scripts/package_google_fonts.py) | Bundles offline `.ttf`, `OFL.txt`, `.woff2`, `fonts.css`, and client-ready `.zip` |
 | [`export_brand_tokens.py`](./.agents/skills/brand-design/scripts/export_brand_tokens.py) | Emits Stage 5 W3C DTCG `tokens/brand-tokens.json`, `tokens/tokens.css`, and Google Labs `DESIGN.md` for downstream UI/Figma handoff |
-| [`visual_study.py`](./.agents/skills/brand-design/scripts/visual_study.py) | Post-Stage 5 Read-Only Applied Visual Study engine: SHA-256 brand-kit integrity seal, search-budget & primary-source validator, `A–C` board composer, `REPORT.md` & `studies/history.json` dedup |
+| [`visual_study.py`](./.agents/skills/brand-design/scripts/visual_study.py) | Post-Stage 5 Read-Only Applied Visual Study engine: SHA-256 brand-kit integrity seal, search-budget & primary-source validator, trade-dress cloning guardrails, `A–C` board composer, `--critic-verdict` quality gate, `REPORT.md`, & `studies/history.json` dedup |
 
 ---
 
-## Quickstart in 3 Steps
+## Quickstart & Cross-Runtime Installation
 
-### 1. Scaffold a Brand Workspace
+### 1. Install Dependencies, Preflight & Scaffold a Brand Workspace
 ```bash
 git clone https://github.com/QuangLaam/brand-design-workflow-kit.git my-brand-studio
 cd my-brand-studio
+python3 -m pip install Pillow   # or: pip install -e .
+python3 .agents/skills/brand-design/scripts/verify_svg_suite.py doctor
 python3 scripts/new_project.py acme --name "Acme"
 ```
 
@@ -92,6 +97,31 @@ python3 scripts/new_project.py acme --name "Acme"
 Read projects/acme/BRIEF.md and run .agents/skills/brand-design/SKILL.md.
 Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1 Taste Interview to lock my Mark Architecture and Taste Contract, and stop at Gate 1 before drafting concepts.
 ```
+
+### Cross-Runtime & Standalone Installation
+| Runtime | Entry / Manifest | Skill Path |
+| :--- | :--- | :--- |
+| **Google Antigravity / Cursor** | [`AGENTS.md`](./AGENTS.md) | [`.agents/skills/brand-design/`](./.agents/skills/brand-design/SKILL.md) |
+| **Claude Code** | [`CLAUDE.md`](./CLAUDE.md) + [`.claude-plugin/plugin.json`](./.claude-plugin/plugin.json) | [`.agents/skills/brand-design/`](./.agents/skills/brand-design/SKILL.md) |
+| **OpenAI Codex** | [`AGENTS.md`](./AGENTS.md) + [`.codex-plugin/plugin.json`](./.codex-plugin/plugin.json) | [`.agents/skills/brand-design/`](./.agents/skills/brand-design/SKILL.md) |
+| **Standalone Skill Copy** | Copy `.agents/skills/brand-design/` into any project's skills folder | Bundles `templates/BRIEF.template.md`, `scripts/{new_project,gate_check}.py`, & co-located `scripts/tests/` |
+
+---
+
+## Post-Stage 5 Extension — Read-Only Applied Visual Studies (`visual_study.py`)
+
+Once a brand's Stage 5 deliverables are signed off, run bounded category visual research (`1–3` verified primary brand/studio references) to explore campaign, packaging, photography, or editorial art direction **without mutating `BRIEF.md` or `deliverables/`**:
+
+```bash
+python3 scripts/gate_check.py projects/acme --stage study
+python3 .agents/skills/brand-design/scripts/visual_study.py context projects/acme --category "packaging & editorial"
+python3 .agents/skills/brand-design/scripts/visual_study.py validate-refs <study_dir>/references.json --project projects/acme
+python3 .agents/skills/brand-design/scripts/visual_study.py compose-board --panels ... --refs <study_dir>/references.json --brand "Acme" --out <study_dir>/board_studies.png
+python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir> --project projects/acme --recommend C --critic-verdict PASS --rationale "..."
+```
+
+- **SHA-256 Read-Only Seal:** `context` hashes `BRIEF.md` and every file under `deliverables/`; `finalize` aborts non-zero if any canonical file changed.
+- **Research & Legal Boundaries:** Caps discovery at `<= 2` search passes and `<= 4` primary pages, blocks stock/aggregator domains (`pinterest.*`, `shutterstock.*`, `freepik.*`, etc.), enforces visually inspected images + history deduplication, and translates **transferable formal levers** (composition, lighting geometry, crop, material physics) while blocking copyright/trade-dress cloning—backed by [`knowledge/visual-study-translation/`](./knowledge/visual-study-translation/) and [`knowledge/brand-tokens-handoff/`](./knowledge/brand-tokens-handoff/).
 
 ---
 
@@ -117,36 +147,40 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 │           ├── templates/BRIEF.template.md                # Bundled brief template for standalone installs
 │           ├── references/01..06_*.md                     # Progressive-loaded Art Direction, Production & Visual Study guides
 │           └── scripts/                                   # 13 stdlib + Pillow tools + co-located tests/
+├── knowledge/
+│   ├── brand-tokens-handoff/                              # Ontology-first W3C DTCG, WCAG 2.2 & Machado CVD knowledge pack
+│   └── visual-study-translation/                          # Ontology-first Copyright, Trade-Dress & Formal Lever translation pack
 ├── examples/
 │   ├── design-os-games/                                   # End-to-end 5-Stage, 5-Gate DESIGN:OS Games case study
 │   └── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
 ├── tests/
-│   └── test_*.py                                          # Automated kit & packaging test suites
+│   └── test_*.py                                          # Automated kit, tokens, wordmark, visual-study & packaging suites
 └── projects/                                              # Git-ignored per-brand workspaces
     └── <slug>/
         ├── BRIEF.md                                       # Single source of truth across chat sessions
         ├── references/                                    # raw/, 00_north_star/, 05_surface_benchmarks/, moodboard.html
-        ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_concept_vs_master.png
-        ├── deliverables/                                  # Clean client/dev handoff (README.md, logo-svg/, fonts/)
+        ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_receipt.json, archived _00_master_*.svg
+        ├── deliverables/                                  # Clean client/dev handoff (README.md, DESIGN.md, logo-svg/, fonts/, tokens/)
         └── studies/                                       # Optional Post-Stage 5 read-only Applied Visual Studies (history.json + A-C boards)
 ```
 
 ---
 
-## Public Case Study
+## Public Case Study & CI Demo Fixture
 
-Explore a complete end-to-end 5-Stage, 5-Gate walkthrough on [**DESIGN:OS Games**](./examples/design-os-games/README.md) (`examples/design-os-games/`), covering reference curation, decoupled Stage 3A peer taste sheets, bilingual EN/VI Google Fonts verification, Gate 4 Overlay IoU diffing, and full Stage 5 production deliverables.
-
-- **Verified Output:** `combination` architecture · `#E36323` / `#111111` / `#EDEEEE` / `#121215` · `Plus Jakarta Sans` + `Inter` + `JetBrains Mono` · `94.0%` Gate 4 Overlay IoU (`22` symbol anchors) · `9/9` pure-`<path>` SVGs passing `--style geometric --strict-warn` with `0` warnings.
+- **Full End-to-End Case Study — [**DESIGN:OS Games**](./examples/design-os-games/README.md) (`examples/design-os-games/`):** Reference curation, decoupled Stage 3A peer taste sheets, bilingual EN/VI Google Fonts verification, Gate 4 Overlay IoU diffing (`94.0%`, `22` symbol anchors), and `9/9` pure-`<path>` SVGs passing `--style geometric --strict-warn` with `0` warnings plus W3C DTCG tokens.
+- **Anonymized CI Fixture — [`examples/kestrel-demo/`](./examples/kestrel-demo/BRIEF.md):** Tracked Stage 1→5 reference project verified continuously in GitHub Actions CI (`gate_check.py --stage 5`, `verify_svg_suite.py audit --strict-warn`, and `render-proof`).
 
 ---
 
 ## Testing, Contributing & License
 
-Run the full automated verification suite (zero external dependencies beyond Python 3 stdlib + `Pillow`):
+Run the rasterizer preflight and full automated verification suites (zero external Python dependencies beyond Python 3 stdlib + `Pillow`):
 
 ```bash
+python3 .agents/skills/brand-design/scripts/verify_svg_suite.py doctor
 python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s .agents/skills/brand-design/scripts/tests -v
 ```
 
 - **Open Source License:** Released freely for personal and commercial use under the [**MIT License**](./LICENSE).
