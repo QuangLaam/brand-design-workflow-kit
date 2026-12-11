@@ -20,6 +20,10 @@ Never jump from a brand brief straight to image generation with literal noun pro
    - **Multi-Offering Neutrality:** If `BRIEF.md` lists `>= 2` equal pillars (*Tea + Coffee*), reject any draft featuring only 1 pillar's literal object (*Tea leaf only*); solve via Gestalt duality, shared pour/vessel action, or sculpted letterform.
    - **Local Cultural `1-Bit` Silhouette Read:** Check the `1-bit` silhouette in the target market (`Target Languages` in `BRIEF.md`) — e.g., in Vietnamese F&B, wide shallow bowls (`W:H > 1.6`) read as dinner rice bowls (*"cái chén ăn cơm"*), not takeaway drinks (`W:H <= 1.1` tumbler/cup proportions or pour droplets).
 
+### Iterative Sculpting Loop (Initial → Refinement → Clean Silhouette)
+- **Diverge First, Sculpt Second:** Draft rough conceptual directions rapidly before polishing curves; never overwrite an earlier promising variant in-place — compare candidates side-by-side (**Dialectical Pairing**) and revert if a refinement weakens the silhouette.
+- **Palate-Cleanser Mirror Check:** Inspect complex or figurative/animal drafts **horizontally mirrored (`flip-H`)** to catch proportional drift and unintended visual double-entendres masked by familiarity.
+
 ---
 
 ## 2. Sector-Balanced Exemplary Visual Wit Library
@@ -43,6 +47,14 @@ Study *how* strong marks turn ordinary letters or objects into an ownable idea w
 - **Gestalt Figure-Ground (`mothlight`, `apache-camel`, `unity`):** Carve one recognizable form directly out of the outer vessel/frame so figure and ground carry equal meaning with zero extra strokes.
 - **Expressive Mascot-Minimal (`zestly`, `roamwheel`):** Flip a single simple geometric slice (citrus wedge → winking grin) so attitude/appetite reads faster than a literal bowl or delivery scooter.
 - **Structural Symbol-Wordmark Echo (`tracelane`, `tallybook`, `soundcloud`):** Repeat one geometric motif from the symbol (corner bevel, `15°` shear, ribbon curve, or paper-cut edge tremor) inside 1–2 terminals of the wordmark so symbol and type unmistakably belong to the same hand.
+
+### D. Visual Paradoxes & Monochrome Depth Levers (No RGB Gradient Crutches)
+- **Impossible Perspective Twist:** Reverse depth cues or line connections along one clean break in a letterform or geometric ribbon so the eye solves a crisp spatial surprise without adding extra objects.
+- **Directional Motion Taper:** Convey forward speed in left-to-right markets by expanding strokes or staggered stripes from thin-left to dense/thick-right.
+- **Ambiguous-Form Guardrail:** Dual-reading silhouettes fail fast when viewers misread the secondary shape (e.g., negative-space animals misread as another creature, or accidental anatomical shapes); test cold in `1-bit` before advancing.
+- **Gradient-Free Chiaroscuro & Stroke Gradation:** When a flat silhouette feels too bare, build volume using **one** `1-bit`-safe technique instead of multi-stop gradients:
+  1. *Chiaroscuro Reduction:* Limit shading to Highlight + Core/Occlusion Shadow + at most `1` Midtone step (for simple letterforms/abstract marks, `1` shadow fold only).
+  2. *Tapered Stroke Gradation:* Modulate parallel bar or engraving stroke widths across negative space so depth survives screenprints and rubber stamps.
 
 ---
 

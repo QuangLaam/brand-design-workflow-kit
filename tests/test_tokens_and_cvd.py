@@ -130,6 +130,47 @@ class TestTokensCmykAndCvd(unittest.TestCase):
             self.assertFalse(ebt.is_out_of_cmyk_gamut("#c64d2b"))
             self.assertEqual(ebt.srgb_to_cmyk("#000000"), (0, 0, 0, 100))
 
+            # Prepress TAC <= 300%/280%, >= 7% tint floor, and 100% small-text plate guards
+            tac_bad = ebt.evaluate_cmyk_print_safety((80, 80, 80, 90))
+            self.assertTrue(tac_bad["tac_exceeded"])
+            self.assertEqual(tac_bad["total_ink_pct"], 330)
+            self.assertTrue(ebt.evaluate_cmyk_print_safety((70, 60, 60, 95), uncoated=True)["tac_exceeded"])
+
+            self.assertTrue(ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#FAFBFD"))["faint_tint_risk"])
+            self.assertFalse(ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#FFFFFF"))["faint_tint_risk"])
+            self.assertFalse(ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#EDEEEE"))["faint_tint_risk"])
+
+            self.assertTrue(
+                ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#4A6B82"), is_small_text_ink=True)[
+                    "halftone_text_risk"
+                ]
+            )
+            self.assertFalse(
+                ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#000000"), is_small_text_ink=True)[
+                    "halftone_text_risk"
+                ]
+            )
+
+            faint_svg = tp / "01_faint_badge.svg"
+            faint_svg.write_text(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
+                '<g id="symbol"><path d="M 15 15 H 85 V 85 H 15 Z" fill="#F6FAFC"/></g></svg>',
+                encoding="utf-8",
+            )
+            errs_f, warns_f = vss.audit_single_svg(faint_svg, style="geometric", check_cmyk=True)
+            self.assertEqual(errs_f, [])
+            self.assertTrue(any("cmyk-tint-floor" in w for w in warns_f))
+
+            rev_svg = tp / "02_symbol_mono_white.svg"
+            rev_svg.write_text(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
+                '<g id="symbol"><path d="M 15 15 H 85 V 85 H 15 Z" fill="#F8FAFC"/></g></svg>',
+                encoding="utf-8",
+            )
+            errs_r, warns_r = vss.audit_single_svg(rev_svg, style="geometric", check_cmyk=True)
+            self.assertEqual(errs_r, [])
+            self.assertFalse(any("cmyk-tint-floor" in w for w in warns_r))
+
     def test_cvd_simulation_and_render_proof_cvd_strip(self) -> None:
         # Pure Pillow Machado (2009) simulation unit check (no rasterizer required)
         img = Image.new("RGB", (32, 32), (220, 40, 40))

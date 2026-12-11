@@ -108,6 +108,26 @@ def is_out_of_cmyk_gamut(hx: str) -> bool:
     return False
 
 
+def evaluate_cmyk_print_safety(
+    cmyk: tuple[int, int, int, int],
+    *,
+    is_small_text_ink: bool = False,
+    uncoated: bool = False,
+) -> dict[str, Any]:
+    """Evaluate CMYK Total Ink Coverage (TAC <= 300%/280%), >= 7% screen tint floor, and 100% small-text plate rule."""
+    total_ink_pct = sum(cmyk)
+    max_plate_pct = max(cmyk)
+    tac_limit = 280 if uncoated else 300
+    return {
+        "total_ink_pct": total_ink_pct,
+        "max_plate_pct": max_plate_pct,
+        "tac_exceeded": total_ink_pct > tac_limit,
+        "tac_uncoated_risk": total_ink_pct > 280,
+        "faint_tint_risk": 0 < max_plate_pct < 7,
+        "halftone_text_risk": bool(is_small_text_ink and 0 < max_plate_pct < 100),
+    }
+
+
 def extract_svg_palette(svg_dir: Path) -> list[str]:
     """Extract unique non-white/non-black chromatic and primary hex colors from logo-svg/*.svg."""
     if not svg_dir.exists():
@@ -240,13 +260,15 @@ def build_dtcg_tokens(
         "ink_on_light": wcag_contrast(colors["ink-on-light"], colors["surface-light"]),
         "ink_on_dark": wcag_contrast(colors["ink-on-dark"], colors["surface-dark"]),
     }
-    cmyk_report = {
-        role: {
-            "cmyk": list(srgb_to_cmyk(hx)),
+    cmyk_report = {}
+    for role, hx in colors.items():
+        cmyk_tuple = srgb_to_cmyk(hx)
+        safety = evaluate_cmyk_print_safety(cmyk_tuple, is_small_text_ink=(role == "ink-on-light"))
+        cmyk_report[role] = {
+            "cmyk": list(cmyk_tuple),
             "out_of_cmyk_gamut": is_out_of_cmyk_gamut(hx),
+            **safety,
         }
-        for role, hx in colors.items()
-    }
 
     display_w = max(fonts["display"]["weights"])
     body_w = min(fonts["sans"]["weights"])

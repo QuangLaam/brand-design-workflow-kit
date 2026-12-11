@@ -67,3 +67,10 @@ Use at least **2 candidate mark types** during Stage 2–3A ideation when `Mark 
 | **6. Negative-Space Mark** | Two closely related ideas can share positive figure & carved ground | Highest memorability and wit (`exemplary` signature across top identities) | Over-clever riddles nobody decodes in `2s`; tiny internal holes plug up on rubber stamps | Minimum internal gap `>= 1.2mm` print / `>= 1px` at `16px` digital |
 | **7. Emblem / Seal** | Heritage craft, coffee/bakery stamps, packaging-heavy brands | Built-in container badge makes stickers/stamps feel cohesive | Crammed details inside badge rims vanish when reduced below `40px` | Strip inner rings/micro-text for micro-surface cut |
 | **8. Combination Mark** | New brands needing both clear naming AND portable pictorial recognition | Separates flexibly: lockup for signage, symbol for `1:1` avatar, wordmark for wide header | AI often designs symbol and wordmark from mismatched visual languages | Symbol and wordmark MUST share stroke weight logic, corner softness, or axis slant |
+
+### 4-Tier Symbol Abstraction Ladder (Calibrate Recognition Speed)
+Select abstraction deliberately based on brand scale and repeat exposure:
+1. **Similar** *(literal single object/action)* — instant `<1s` recognition, highest commodity cliché risk unless styled crisply.
+2. **Example** *(single concrete image evoking a wider service/ritual)* — sweet spot for new consumer/F&B brands needing `<3s` recall without literal clutter.
+3. **Symbolic** *(conventional metaphor such as shield, arch, or bolt)* — balanced durability across expanding product lines.
+4. **Arbitrary** *(purely invented geometric sign)* — highest long-term differentiation, but requires sustained repetition and a proprietary hue (`Color + Time = Brand`) before audiences learn the association.

@@ -570,6 +570,18 @@ def _is_symbol_like_id(gid: str) -> bool:
     return any(tok in low for tok in ("symbol", "submark", "monogram"))
 
 
+def srgb_to_cmyk(hx: str) -> tuple[int, int, int, int]:
+    """Convert hex color to rounded CMYK percentages (0-100)."""
+    r, g, b = (c / 255.0 for c in hex_to_rgb(hx))
+    k = 1.0 - max(r, g, b)
+    if k >= 0.999:
+        return 0, 0, 0, 100
+    c = (1.0 - r - k) / (1.0 - k)
+    m = (1.0 - g - k) / (1.0 - k)
+    y = (1.0 - b - k) / (1.0 - k)
+    return round(c * 100), round(m * 100), round(y * 100), round(k * 100)
+
+
 def is_out_of_cmyk_gamut(hx: str) -> bool:
     """Flag saturated screen-only sRGB hues (neon greens, electric cyans/blues, vivid magentas) that dull in CMYK."""
     r, g, b = (c / 255.0 for c in hex_to_rgb(hx))
@@ -943,6 +955,22 @@ def audit_single_svg(
                 f"{svg_path.name} [cmyk-gamut]: Vivid sRGB ink(s) may dull noticeably in CMYK print "
                 f"(verify Pantone/press proof): {', '.join(gamut_hits)}"
             )
+        stem_l = svg_path.stem.lower()
+        is_reversed_asset = any(
+            tok in stem_l for tok in ("mono_white", "mono_light", "on_dark", "dark_bg", "reversed")
+        )
+        has_carrier = any(_is_carrier_context(anc_ids) for _bb, _fc, anc_ids in painted_boxes)
+        if not is_reversed_asset and not has_carrier:
+            faint_hits = []
+            for c in sorted(non_muted_colors):
+                max_plate = max(srgb_to_cmyk(c))
+                if 0 < max_plate < 7:
+                    faint_hits.append(f"{c} (max plate {max_plate}%)")
+            if faint_hits:
+                warnings.append(
+                    f"{svg_path.name} [cmyk-tint-floor]: Faint <7% CMYK screen tint(s) risk dropping out on press "
+                    f"(use >=7-10% screen or 100% light spot ink): {', '.join(faint_hits)}"
+                )
 
     return hard_errors, warnings
 

@@ -69,6 +69,11 @@ Generate original visual study panel(s) translating each reference's **specific 
 - Create **original interpretations** — borrow formal art direction, never imitate or copy the reference brand's assets or literal product trade dress.
 - Keep `ImagePaths <= 3` per `image-generator` call (reference approved brand mark/board + clean source cue).
 
+#### Photography Framing & Copy-Visual Discipline
+- **Intentional Face-ism Ratio:** Control the head-to-body crop ratio deliberately in human subjects (tight facial crops emphasize intellect, character, and authority; full-body crops emphasize action, apparel, or setting) while avoiding unconscious gender-crop bias.
+- **Orientation Integrity:** Never force horizontal compositions into vertical crops (or vice versa) when doing so breaks focal balance; re-compose natively for the target frame.
+- **Complement Copy, Never Repeat It (`Anti-Flash-Card`):** Pair visual studies with headlines that extend meaning or create tension rather than repeating literal nouns like flash cards.
+
 Assemble the single labelled `A–C` creative review board deterministically:
 ```bash
 python3 .agents/skills/brand-design/scripts/visual_study.py compose-board \
