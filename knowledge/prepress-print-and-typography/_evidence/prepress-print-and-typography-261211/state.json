@@ -1,0 +1,23 @@
+{
+  "run_id": "prepress-print-and-typography-261211",
+  "round": 0,
+  "status": "RUNNING",
+  "budget_used": 29,
+  "budget_total": 400,
+  "remaining_budget_calls": 371,
+  "gaps": [],
+  "resolved": [],
+  "required_claim_ids": [
+    "cmyk-total-ink-coverage-limits",
+    "halftone-minimum-tint-and-small-text-plate",
+    "opentype-numeral-variants-and-hyphenation",
+    "packaging-bleed-and-ink-free-glue-reserve",
+    "signage-viewing-distance-cap-height"
+  ],
+  "minimum_independent_sources": 2,
+  "last_weighted_delta": 1.7,
+  "researcher_runtime": "antigravity",
+  "consecutive_low_delta_rounds": 0,
+  "is_target_version_matched": true,
+  "has_viable_probe_remaining": false
+}

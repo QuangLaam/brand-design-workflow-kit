@@ -1,0 +1,123 @@
+Source-URL: https://gwg.org/workflow-tools/packaging/
+Fetched: 2026-12-11T12:44:04+00:00
+
+Packaging
+Skip to main content
+Skip to main content
+Ghent Workgroup
+Menu
+Main navigation
+About GWG
+Who we are
+Our impact
+Executive Committee
+Subcommittees
+Membership categories
+Solutions
+Creating PDFs
+Printing PDFs
+Community
+Our members
+Student projects
+Resources
+Webinars & video’s
+User guides
+Ghent PDF output suite
+Processing Steps test suite
+Application settings
+Specifications
+Meeting notes
+News & Events
+Latest news
+Events & gallery
+Login
+Contact us
+arrow_outward
+Become a member
+arrow_outward
+search
+Login
+Packaging
+Mainly due to the complex nature of the packaging ecosystem, the introduction of PDF has been slower than in other sectors. New ISO standards and improvements in software are changing this quickly.
+The GWG has supported the use of PDF in packaging through its work on ISO 19593-1, the standard known as Processing Steps, and through the development of a specification specifically targeted at packaging.
+Mission
+Our mission is to extend the work of the Ghent Workgroup (GWG) specifications, which initially focused on validating the printable content of PDF files and enabling reliable, predictable exchange of print-ready PDFs. We have since expanded that work to address the specific needs of packaging production, where a PDF contains more than just the content intended to appear in the final print. It may also include information required for cutting, creasing, folding, varnishing, Braille, and other production and finishing processes. Furthermore, the final product may be three-dimensional or otherwise more complex than a flat printed page.
+To address these needs, we initiated the development of what is now known as Processing Steps, subsequently standardized as ISO 19593-1. This standard defines a consistent, vendor-neutral way to associate production-step information with content in a PDF file. It supports the reliable exchange of packaging files between different systems and provides a foundation for more efficient workflow automation.
+To encourage adoption and ensure consistent implementations, we also develop test suites that vendors and other industry participants can use to verify that their software and PDF files correctly implement the standard.
+Finally, the knowledge and experience gained through this work feed back into the GWG specifications, helping refine the requirements, validation rules, and checks that ensure PDF files meet the needs of real-world production workflows.
+Who we are
+arrow_outward
+Our impact
+arrow_outward
+Current activities
+article
+Adding features to processing steps, and creating an updated revision of the ISO specification
+accessibility
+Investigating and creating new test patches related to processing steps
+picture_as_pdf
+Discussing potential problems when working with spot colors and extended gamut printing, which is a hot topic in our business.
+arrow_back
+arrow_forward
+Chair
+Frank Vyncke
+Member + Chair Packaging subcommittee
+Frank studied at KU Leuven and immediately started as a developer for Barco Graphics (now Esko) in 1989. There he learned the needs of Packaging indus...
+Frank Vyncke
+at GWG
+Member + Chair Packaging subcommittee - Ghent Workgroup
+In 2016, he joined the GWG, becoming highly active in the Packaging Subcommittee. We like to call him “Patch Man” for his knack for finding practical solutions and improving specifications. His hands-on approach and technical expertise have made him a valued contributor to the group’s work on packaging workflows and standards.
+outside GWG
+CLOUDFLOW Development Manager - HYBRID software
+Frank studied at KU Leuven and immediately started as a developer for Barco Graphics (now Esko) in 1989. There he learned the needs of the packaging industry, and grew into the position of technical product manager. After moving to Artwork Systems in 2001, he took the lead in developing a PDF-based workflow solution, and PDF editing tools. Currently at Hybrid Software (since 2011), he is responsible for the workflow engine in Cloudflow, the most versatile and robust workflow system for the packaging industry. Over the years, he has also contributed to the development of Adobe Illustrator plugins – some integrating high-end functionality into the software operators use in their day-to-day work, others bringing packaging features to Adobe Illustrator. His long experience has taught him all the specific details of the tools, file formats and protocols used in modern prepress for the packaging industry. In 2016 he joined the GWG, becoming most active in the Packaging subcommittee. We like to call him “Patch Man”.
+View member profile
+arrow_forward
+Read more
+expand_more
+Participation
+Join the GWG and help shape the future of print and packaging workflows. Collaborate with industry experts, contribute to internationally recognized specifications, and make a lasting impact on the industry.
+Contact us
+arrow_outward
+Secret Link
+Subscribe to our newsletter
+Stay in the loop with fresh updates, exciting news, and exclusive content.
+Subscribe to our newsletter
+Enter your email *
+Subscribe
+I accept the terms and am aware of the privacy policy
+Message sent
+Your message was successfully sent.
+Send new message
+refresh
+Contact us
+Become a member
+Login
+About GWG
+Who we are
+Our impact
+Executive Committee
+Subcommittees
+Membership categories
+Solutions
+Printing PDFs
+Creating PDFs
+Community
+Our members
+Student projects
+Resources
+Webinars & video’s
+User guides
+Ghent PDF output suite
+Processing Steps test suite
+Application settings
+Specifications
+Meeting notes
+News & events
+Latest news
+Events & gallery
+© 2026 GWG. All rights reserved.
+Legal links
+Privacy Policy
+Cookie Policy
+Legal notice
+Follow us on social media
+Website by FelmakerOpens in new tab

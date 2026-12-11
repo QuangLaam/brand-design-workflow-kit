@@ -1,0 +1,268 @@
+Source-URL: https://www.prepressure.com/design/basics/rich-black
+Fetched: 2026-12-11T12:41:59+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Design » Design basics » Rich black
+Search for:
+Rich black
+The black ink used in offset printing doesn’t produce a really dense or deep black. If larger surfaces are printed using 100% black, they look a bit grayish. Professional designers add a percentage of the other printing colors to the black to create what is called rich or deep black.
+This is often also done to avoid that black text or rectangles which partially overprint other objects appear ‘more black’ where they do. The black bar in the example below shows the problem.
+Below is a real-world example. Look at the hair of the guy which is grayish wherever it does not overprint any of the other elements. The irony is that this image is taken from the cover of a brochure for an introduction to graphic arts. The training promises to teach businesses how to spot quality issues and is taught by a well-known professor. I guess it did not take him long to spot the problem since a fixed version of the same graphic appeared in all subsequent brochures.
+How to create rich black
+There are many formulas for rich black. A pretty popular choice consists of 40% cyan, 40% magenta, 40% yellow, and of course 100% black. A lot of people leave yellow out of this mix since it doesn’t really add much to the density of the black and may cause issues with ink build-up and spread. On the other hand, adding yellow does help to neutralize the hue.
+Another popular choice is 60% cyan, 40% magenta, 40% yellow and 100% black. This produces a slightly more neutral rich black. Please note that by adding up these percentages, you get 240%. This is the maximum ink coverage that most printers will not fuss about. Adding more undercolor might cause problems on press.
+Experienced operators adapt the mixture of colors to the content of the page. On pages that have a lot of cool colors in them, they use a cool rich black that only adds cyan to the black (60C, 0M, 0Y, 100K). This mix is sometimes called blue black. On pages containing a lot of warm brown colors, a warm rich black is used which contains only magenta and yellow (0C, 60M, 30Y, 100K).
+In case of doubt: ask your printer. They can recommend their preferred settings based on their experience with the paper, inks, varnishes, and presses that they use. For a more yellowish paper, as used in newsprint, they may, for instance, prefer a little less yellow in the mix. For some types of work, they may prefer to print the black twice (a so-called double hit or double bump) instead of using rich black.
+Things to look out for
+Rich black shouldn’t be used for small objects such as type (unless it is poster size text) or thin lines. This is done to avoid difficult registration issues when printing. In general, use rich black for objects that are at least 5 millimeters thick.
+It is important to never use the ‘registration color’ for rich black. Printing flats with 100% of all colors in them is a nightmare for press operators.
+If you use the ‘Fill’ option in Photoshop and select ‘Black’, this adds 100% of all process colors to the image selection. You should never use this menu option.
+The above rules apply to offset printing. For digital presses the behavior of the press, as well as the RIP driving it, can be different.
+Other sources of information
+The professional designer’s guide to using black offers excellent advice on using different types of black.
+7 thoughts on “Rich black”
+mug Printing says:
+February 22, 2018 at 5:32 pm
+Me too. Well, one at any fee. Thanks, andy.
+Reply
+Ciaran says:
+November 16, 2011 at 9:17 pm
+Me too. Well, one at any rate. Thanks, Andy.
+Reply
+Chris Anastasi says:
+March 9, 2011 at 2:33 pm
+Thank you Andy,
+I just bought three copies of your handbook to use in our design studio.
+🙂
+Reply
+Andy Brown says:
+February 10, 2011 at 7:25 pm
+We wanted to find out the best rich black to use too. As part of this we produced a handbook which shows six examples next to each other. We show examples which have a CMYK value of:
+0/0/0/100
+20/0/0/100
+100/100/100/100
+40/0/0/100
+50/20/20/100
+60/40/40/100
+So you can see for yourself.
+You can buy the handbook at http://www.printhandbook.com if you want. We hope you find it useful.
+Reply
+FUZEDOT Printing says:
+January 17, 2010 at 8:54 am
+I setup a quick and easy tutorial on how to set up a rich black. check it out on the link below. I uploaded it as a YOUTUBE video. Enjoy =)
+http://www.youtube.com/watch?v=0zhr-XiKhGs
+Reply
+RJ says:
+July 22, 2009 at 10:17 pm
+i was using a 15:15:15:100 mix under the presumption that less ink would cause less headaches for my press op. it turns out he had to make up for my reduced ink coverage by pounding his black, screwing up the rest of the images in the ad. now i know: 60:40:40:100
+Reply
+Andrew Kelsall says:
+January 29, 2009 at 11:02 pm
+Great Article. I think that different printers and designers across the globe have different names for different mixes of Black, but still use 60C, 0M, 0Y 100K quite frequently/
+BTW, Thanks for the link…
+Reply
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+None found
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

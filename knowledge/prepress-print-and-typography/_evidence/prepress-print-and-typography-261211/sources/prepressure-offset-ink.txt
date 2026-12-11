@@ -1,0 +1,378 @@
+Source-URL: https://www.prepressure.com/printing/processes/offset-ink
+Fetched: 2026-12-11T12:43:19+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Printing » Printing processes » Offset printing ink
+Search for:
+Offset printing ink
+Ink used for lithographic offset presses is a paste, rather than a fluid. That means it is thick and tacky. It is typically delivered in canisters. The image below shows Quattro offset printing inks from 4S Graphics.
+Canisters of ink for offset presses
+Like all printing inks, offset lithography ink consists of three substances:
+The ink vehicle is the fluid part of the ink that transports the pigment onto the substrate. This is typically an oil-based material.
+The pigment is the part of the ink that imparts gloss, color, texture, and other characteristics to the printed image. Pigments can be black, white (either opaque or transparent), and colored. The colored pigments are usually produced from either mineral sources or from derivatives of organic coal tar. Other materials such as metallic powders are used for specialty inks.
+Various additives influence the characteristics of the ink. Driers speed up the drying of inks. Bodying agents increase the viscosity. Waxes help prevent printing defects like ink setoff and blocking and they increase the scuff resistance of the ink. Other materials are added to reduce the ink’s tack, improve its distribution on the printing plate, prevent oxidizing, and enhance other properties of the ink.
+Web offset inks tend to be more fluid and have less tack than sheetfed lithographic inks. Most offset inks dry rapidly without the need for additional equipment, but there are also inks optimized for infrared, ultraviolet or electron beam curing. All offset inks contain water-repellent materials, needed because offset lithography is based on the fact that oil and water do not mix.
+Manufacturing offset inks
+Since offset presses can print on a wide variety of surfaces, a large number of inks are available for the process. This YouTube movie shows how it’s manufactured.
+Low-energy UV inks
+In the last few years, UV-curable inks have gained in popularity. These inks which dry faster when exposed to ultraviolet light were already in use in the packaging and label printing industry for decades. Now that cheap low-energy LED lights can be used to cure ink, the technology has also taken off in the commercial print market.
+UV-curable inks offer several advantages:
+The ink dries faster, so presses can run faster and there is less risk of offset (wet ink transferring from one sheet to the sheet on top or underneath).
+There is less absorption of ink in the substrate, so colors are more vibrant and glossy.
+Lower emissions of organic solvents.
+UV inks are more suited for printing on plastic and other non-porous substrates.
+Compared to traditional UV drying which consumes a lot of power and an ozone extraction system, the newer low-energy UV systems are simpler and require far less energy.
+There are obviously also disadvantages:
+You need a press with UV curing. New presses include the technology but bars with UV LED lights can also be retrofitted on existing presses. According to a Graphic Arts Magazine article 70% of all new Japanese presses are now low-energy UV presses.
+The use of these inks affects the entire printing process, so you may need to use other blankets and press chemicals. The blanket washes and plate cleaners that are used with UV-inks are more aggressive, which may affect the life span of the printing plates. If these wear down earlier, additional sets of plates may be needed for long print runs. The wear down affects small dots first, so the pressman may see loss of highlight details after a few (ten) thousand impressions.
+UV-inks are significantly more expensive.
+Due to shortages in some chemicals required for the production of UV-inks, there have been supply issues in 2019. These have driven up prices even more.
+Special offset printing inks
+Regular process inks or spot color inks can have unique properties. They can be extra glossy, resistant to abrasion, low-odor, dry fast under UV light, etc, and of course, they are usually optimized for a specific printing process and/or type of substrate. There are however also special inks. These are often used to make advertising material, packaging and labels stand out. Some of them are used for security purposes.
+Thermochromic inks
+These inks either change color or become transparent when temperatures increase or decrease. There are inks that will keep changing color or transparency and others that will only change once. Thermochromic inks are used in toys, battery indicators and some types of thermometers. They are also used frequently in packaging, to show commercial messages or to indicate if the packaged product is warm or cold enough.
+Metallic inks
+These inks have a metal-like character. They contain metallic particles that rise to the surface after printing, reflecting light, and creating a metallic sheen that simulates zinc, copper, gold, or silver. Inks that aim to create a metallic sparkle effect are called glitter inks.
+Mirror inks
+Mirror inks are a special kind of metallic inks. When printed on the reverse side of a transparent substrate like glass, polyester or poly-carbonate you achieve a mirror effect. This can be done with offset but also with screen printing.
+Pearlescent inks
+The metal oxide-based pigments in these inks give a characteristic gloss to the printed image that is comparable to the iridescent gloss of pearls.
+Watermark imitation inks
+As the name implies these colorless inks imitate a watermark.
+Scented inks
+These inks give off a scent when the printed surface is scratched. The inks contain tiny nano-sized particles that encapsulate a fragrance. Scratching the printed surface tears open the capsules so that the scent is released.
+Scratch-off inks
+Instant win lottery tickets have a thick layer of scratch-off ink applied. Scratch off ink is also used to hide secrets codes for contests on beverage cans or other types of packaging. First a release varnish or UV coating is printed and then the scratch-off ink layer is printed on top. This can be done with screen printing as well as offset lithography. In offset, you may have to print multiple layers to get a good result.
+Magnetic inks
+These inks are used as a security measure on checks and other high-value documents. They contain particles of a magnetic substance whose presence can be detected by magnetic sensors. A counterfeit copy produced using regular inks will not pass validation by a MICR (magnetic ink character recognition) reader.
+Luminescent inks
+These have two completely different uses: Luminescence security inks, which are sometimes called marking inks or UV/IR excitation inks, light up when exposed to ultraviolet or infrared light. They are used as a security measure on banknotes and other high value printed documents. A bit more frivolous are photo luminous glow-in-the-dark inks, which temporarily emit a weak light in the dark.
+Other sources of information
+More information on inks is available on this page.
+28 thoughts on “Offset printing ink”
+Richard T Watson says:
+August 29, 2026 at 4:30 pm
+I am interested in the composition of offset printing inks used in the early 1970’s. what chemicals were used in the process and what chemicals were used in clean up or thinning of the ink. especially black ink.
+Reply
+Kelly says:
+June 7, 2023 at 8:33 pm
+Can uuou use this ink to screenprint tshirts
+Reply
+Laurens says:
+June 12, 2023 at 8:04 pm
+No, offset inks are translucent while screen printing inks are opaque. The viscosity is also different.
+Michael says:
+October 13, 2023 at 2:47 am
+Plastic can for UV inks
+Metal can for Conventional inks
+Nex says:
+September 6, 2022 at 11:43 pm
+Sir,
+please can you tell me which is the best way to store my inks for offset machine. Those are big factory offset machines, type Roland, but I think we making mistakes with inks storage. Is there some special cans? Thank you.
+Reply
+Laurens says:
+September 17, 2022 at 5:33 pm
+Sorry, I don’t know the answer to your question.
+Hasa says:
+June 26, 2022 at 10:53 pm
+What is wax formulation or adhesive used in offset ink?
+Reply
+David D. says:
+February 4, 2022 at 3:51 pm
+We’re a web offset printing company that makes business forms with older presses (i.e., no UV). The contraction in the market means it’s harder to find offset inks for web press. Do you happen to know who is still offering web inks? Also, can you point me toward any information about how to keep ink open longer? Our main problem is sheetfed offset inks dries much too fast. If I can add something to keep it open, that would solve a lot of issues.
+Reply
+John Young says:
+April 20, 2022 at 4:26 pm
+Press Color Inc. in Menasha, WI.
+Eoin says:
+April 24, 2021 at 9:10 pm
+Hi
+Very good article.
+Would you know the longevity of offset sheet fed print ink on the paper?
+I am wondering if it’s suitable to offset print reproductions of Lino print art..
+Do modern offset inks last a very long time?
+How do they compare to Gilchee prints (ink longevity).
+Any thoughts appreciated.
+Thanks
+Eoin
+Reply
+Laurens says:
+April 28, 2021 at 9:12 pm
+I have no data on the longevity of offset inks, compared to giclee. It seems logical that the gilled inkjet ink most likely ages the best. The two processes are also fundamentally different: giclee printing is done for one-off or small series of art reproductions whereas offset really excels for high run lengths. If you need longevity, you’re going to use more expensive paper or cotton substrates. With offset the first few dozen or even first few hundred sheets (for highly critical jobs) are wasted, making the process even more expensive.
+Nigel Briggs says:
+October 31, 2021 at 7:32 pm
+I think it would last a long time if the reproductions were for example framed copies. It’s things like air and light that are going to make the inks and paper discolour over time. I did on a few occasion reproduce some lino printed art. They were however only cards to advertise an exhibition. Not reproductions of the art for sale purposes. You could always inquire from the printer about things like matt varnishing to encapsulate the ink. Though obviously care would need to be taken with the type of varnish as some may discolour faster than any printing ink.
+Rica says:
+February 11, 2021 at 8:13 am
+How to make iridescent effect in offset printing?
+Reply
+Laurens says:
+March 16, 2021 at 11:39 am
+That can be done using metalic or pearlescent inks. The special luminescent inks change color when the print is tilted. It can also be done using foils.
+Marvin I. Calipayan says:
+November 23, 2020 at 3:35 pm
+Hello Sir, can offset inks be used for manual intaglio printing?
+Reply
+Nigel Briggs says:
+October 31, 2021 at 7:44 pm
+Having been a printer I don’t see why not, These inks are quite viscous. Printers often have to soften the ink before using it. Especially in colder climates as not all print factories have the luxury of environment control 😀 Maybe you could ask a local printer for some waste ink you could experiment with. There are as far as I know both oil based and rubber based inks you could experiment with. I say as far as I know, it’s been about 15 years since I worked in print.
+Mangesh says:
+October 16, 2020 at 7:27 am
+Sir, I wish to start production of Offset Ink and Flexo Ink In India.
+Can you give me all technical support, I am ready to pay for your consultancy
+If with, I can meet u as covid 19, under control.
+Meanwhile we can talk.
+Mangesh – India – + 91 98220 69696
+Reply
+Laurens says:
+November 8, 2020 at 10:33 am
+I’m not an ink specialist, nor a consultant. Maybe others who are both can chime in.
+Gaby Abou youssef says:
+April 23, 2020 at 6:52 pm
+Dear sir i want to ask what is the difference between the paper offset printing Inks and the metal offset printing inks that required curing at 160 Celsius degree. is there any additive to be add to the metal offset printing inks to allow it to dry under the heat.
+Thanks
+Reply
+Laurens says:
+April 24, 2020 at 1:33 pm
+I have no idea and hope someone else can answer your question.
+devendra says:
+November 23, 2019 at 11:11 am
+i want to know the exact name of the chemicals which are used in offset color making.especially “vehicles ” and “additives”names.
+also please do suggest me any other references.
+Reply
+ISAAC ETSE GLAH says:
+October 11, 2018 at 10:07 am
+i want to buy your product – peony processing printing ink to Ghana. i need the price quotation.
+Reply
+Laurens says:
+October 17, 2018 at 6:58 am
+I think you misunderstand the purpose of this site. I do not sell inks or other print related products.
+Antoine Zarif says:
+October 7, 2020 at 2:53 pm
+we can help, feel free to email us at [email protected]
+Uttam mishra says:
+May 21, 2017 at 5:09 pm
+Also i wanted to know as while printing we get variation in the shade in the final results on the substrate.
+Can something be done so as to get uniform print with uniform shade over ghe substrate eg. Film or paper or paperboard.
+Can you suggest some measures by which it can be controlled.
+Reply
+Laurens says:
+May 23, 2017 at 6:14 am
+I am not the most suited to answer such a question because there may be a wide range of reasons why tints are not uniform and I have no practical knowledge of troubleshooting such problems. The plates might cause this if they are not uniformly exposed and developed. The inking mechanism on the press, its ink keys, non-uniform pressure or deformed rollers may all be reasons but how you determine the exact cause is beyond me. The question is better asked to your press vendor or posted on a specialist forum like printplanet.com.
+Uttam mishra says:
+May 21, 2017 at 5:07 pm
+Hello sir my name is uttam and i have gone through your page for printing ink for offsett.
+I had a doubt as why a repellent agent is used in this process eg. Water and oil.
+Why only ink cannot be used and print directly. Is it a compulsion to mix it with oil and water.
+Would be verry helpfull if you could help me with this doubt.
+Thank you.
+Reply
+Laurens says:
+May 22, 2017 at 6:21 am
+In an offset printing press, a set of rollers is used to apply an even thin layer of ink on the paper. You need some agent to keep this from happening everywhere, otherwise you just print black pages. Usually that agent is water, but there is an alternative:
+In a waterless offset press special printing plates are used that have a silicone rubber coating. This coating is kept on the non-image parts and removed for all the image parts during the imaging and development process. That coating determines where the specially formulated inks are applied to the paper. Waterless offset has a number of advantages but also downsides: the two main ones are that you need actively cooled cylinders on the press and there is just one manufacturer of these types of plates. My daily newspaper is printed on a waterless KBA Cortina offset press (https://www.youtube.com/watch?v=u-2KKEfixzw). The Wikipedia page about waterless printing is at https://en.wikipedia.org/wiki/Waterless_printing
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+None found
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

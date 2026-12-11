@@ -1,0 +1,62 @@
+Source-URL: https://www.color.org/chardata/fogra39.xalter
+Fetched: 2026-12-11T12:41:16+00:00
+
+ICC Main Site
+International Color Consortium
+Making color seamless between devices and documents
+Registry Home
+CMYK Characterization Data
+FOGRA39
+FOGRA39
+Reference Name: FOGRA39
+Short designation: OFCOM
+Printing process definition: ISO 12647-2:2004 / Amd 1, Offset commercial and specialty printing according to ISO 12647-2, paper type 1 or 2 (gloss or matte coated offset, 115 g/m2), screen frequency 60/cm
+Responsible Organization: Fogra, Graphic Technology Research Association, Munich, Germany
+Contact Information:
+Andreas Kraushaar
+Fogra
+Forschungsgesellschaft Druck e.V.
+Graphic Technology Research Association
+Abt./Dept. Vorstufe/Prepress
+Streitfeldstraße 19
+D-81673 München
+Tel. +49 89. 431 82 - 335
+Fax +49 89. 431 82 - 100
+Email: [email protected]
+CHARACTERIZATION DATA
+Documentation source: see ISO 12647-2:2004 / Amd 1.
+Electronic data source:
+1485 patches: FOGRA39.txt
+1617 patches: FOGRA39L.txt
+see also http://www.fogra.org.
+Created: December 2006
+Measurement backing: white
+This data set is intended as a replacement for FOGRA27.
+TONAL VALUE INCREASE
+Densitometric:
+ISO 12647-2 curves A (CMY) and B (K)
+TVI aim values in ISO 12647-2 are specified as densitometric TVI, as described in ISO 12647-2 sections 4.3.5 and 5.
+Colorimetric:
+TVI for cyan, magenta, yellow and black computed from colorimetric data is shown below.
+50% 15.0, 13.7, 14.4, 17.2
+40% 14.0, 12.3, 13.1, 16.0
+Note that colorimetric TVI values will not exactly match densitometric TVI values. See What is colorimetric TVI?
+PROFILES
+For profiles see www.eci.org.
+← Back to CMYK Characterization Data
+About the ICC
+About the ICC
+Join the ICC
+Participate
+Member List
+Working Groups
+ICC Specifications
+Profile Format Introduction
+ICC Specifications
+Technical Notes
+White Papers
+Frequently Asked Questions
+Developer Tools
+iccDEV
+Report a Website Issue
+Copyright © INTERNATIONAL COLOR CONSORTIUM

@@ -1,0 +1,317 @@
+Source-URL: https://www.prepressure.com/printing/processes/offset
+Fetched: 2026-12-11T12:44:47+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Printing » Printing processes » Offset printing
+Search for:
+Offset printing
+Offset printing is the dominant industrial printing technique – used for printing a wide range of products such as cards, stationery, leaflets, brochures, magazines, and books. It can also be used for packaging, such as boxes or cartons. This page provides more information about this technique. For an overview of other printing processes, check this page.
+How offset printing works
+The full name of the offset printing process is offset lithography. Both terms each describe part of the process:
+Lithography is a printing process in which the image area and the non-image area co-exist on the same plane. That means the surface from which you print is completely flat. This is feasible because of a very useful chemical principle: offset printing ink is an oily substance, which means it repels water. If you can create a surface on which some parts contain a thin layer of water, those areas will repel ink. The image areas need to be lipophilic (or oleophilic) – they accept ink – while the non-printing areas need to be hydrophilic – they are repellent to oil and receptive to water.
+Some offset litho presses do not use a water-based dampening system but instead use printing plates on which a silicone layer repulses the ink. These are called dry offset or waterless offset presses.
+Offset refers to the fact that the image is not transferred from a lithographic printing plate to a sheet of paper. Instead, the inked image is transferred (or offset) from the printing surface to a rubber blanket and then to the printing surface. The process can be used to print on paper, cardboard, plastic, or other materials, but these have to have a flat surface.
+Anatomy of an offset printing press
+A sheetfed offset press consist of the following components:
+The sheet control system
+This mechanism transfers the sheets of paper that will be printed on through the press.
+In the feeder section sheets are picked up from a paper pile. The stack of sheets is placed on an adjustable pile table. Jets of air and/or a vacuum make sure the feeder mechanism only picks up a single sheet of paper each time. That sheet is then transferred to a feedboard where it is properly positioned before being transferred to the printing unit.
+In the infeed section each sheet of paper is transferred to grippers on the impression cylinder.
+If the press has multiple printing units, the transfer section assures that the sheet moves to the next impression cylinder. This is typically done using some kind of chain mechanism.
+Once the printed sheet leaves the final impression cylinder, the delivery section carries the sheet to the delivery pile. This is a table on which the printed sheets pile up in a stack.
+One or more printing units
+A printing unit contains everything needed to print one color on the sheet of paper that is moved around by the sheet control system. Offset presses typically contain 1 to 10 printing units. A single-color press obviously contains one single unit to transfer ink to one side of the printing sheet. To print on the other side you have to wait until the ink has dried, then rotate the pile of paper 180 degrees and print on the other side. A press with 4 printing units can print full-color text and images using cyan, magenta, yellow and black ink. Often a fifth printing unit is added for varnish or maybe adding a special metallic ink or so. Such a press with 5 units still only prints on one side of the paper. By adding a reversing cylinder and another 5 printing units, you end up with a very long and expensive press with 10 printing units that can print up to 5 colors on both sides of the press sheet. Such a press that prints on both sides of the sheet simultaneously is called a convertible perfector press.
+A printing unit consists of the following components:
+The inking system
+The ink fountain is a reservoir that holds ink. Offset ink is not a fluid ink, it looks more like a kind of thick paste. From the ink fountain, this ink needs to be transferred to the printing plate or cylinder. From there that ink will be transferred to the paper or another substrate. The inking system is responsible for this transfer. It needs to break the thick, viscous ink down into a thinner, more workable, and uniform ink film. This is done using a set of rollers. Presses can have up to 10 (or even more) rollers in their roller train. The amount of ink is usually controlled by so-called fountain keys that control the gap between the ink fountain and the first roller. The wider open this gap is, the more ink can be picked up by the roller. Controlling that gap is done manually with a screw on some presses but nowadays those keys are often motorized. The fountain keys are lined up in a series across the width of the ink fountain so that more ink can be transferred to the left part of a page if there are more images or solid tints on that side of the paper. Some presses do not use fountain keys: they periodically dip the first ductor roll in the ink fountain and control the amount of ink that is picked up by the duration of that dip. The inking system assures that a thin layer of ink that is typically 0.2 to 0.4 mils thick is transferred to the printing plate.
+The dampening system
+The dampening system makes sure the non-image areas of the printing plate are moistened so that they will repel ink. This is mainly done using water, but additives are needed for long print runs to improve the ink repellency, lower the surface tension, desensitize the non-image plate regions and make sure corrosion, mildew, bacteria, and fungi don’t cause issues. That’s why gum, alcohol, a fungicide, and other agents are added to the water of the fountain solution. To make sure an even layer of water is put down on the non-printing parts of the printing plate, a mechanism similar to the inking system is used. The dampening system is, however, less complicated and requires fewer rollers.
+The plate, blanket and impression cylinders
+The plate cylinder is a large roll to which the printing plate is attached. The plate is usually made of aluminum. Its non-imaging parts will be covered by a thin layer of water that is applied by the dampening system. This means the ink which is fed by the inking system will only adhese on all the other areas. During printing, this image created by ink is transferred to a rubber blanket that is attached to the blanket cylinder. From there is the image is transferred to the press sheet. An impression cylinder carries the paper through the printing unit and provides a hard backing against which the blanket can impress the image on the paper. Not all presses use impression cylinders: there are for example perfecting presses that print blanket-to-blanket: the impression cylinder is replaced by a second blanket cylinder, printing both sides of the press sheet simultaneously in a single printing unit.
+Now let’s see an offset press in action:
+Offset presses are fast. Modern presses can print up to 18000 sheets per hour. Such a sheet can contain up to 48 A4 or Letter-sized pages. Most common are presses that can print 8 pages in one go on a press sheet. That means such a press running at 15000 sheets per hour can print up to 120000 pages per hour.
+Depending on the page content, quality requirements and a lot of other parameters presses do not necessarily run at their full speed. One of the key parameters is the speed at which the inks dry.
+Presses also do not run all of the time – when switching to another set of pages that need to be printed, the printing plates need to be replaced, and first a number of pages are printed to check if the quality is optimal. This is called the setup or makeready time. It can range from 3 minutes to 15 minutes, depending on the complexity of the job and the automation level of the press. On a single-color press switching to printing another color includes completely cleaning the inking system, which is quite some work!
+History of offset printing
+The offset press was accidentally invented by Ira Rubel, a paper mill owner in New Jersey, at the beginning of the 20th century. He used a lithographic stone press to print bank deposit slips and his press operators would occasionally miss a sheet, causing the press to print an image on the rubber surface of the impression roller. Consequently, the next page fed to the press would get printed on both sides: on one side by the image from the lithographic stone and on the other side by the ink from the rubber blanket of the impression roller. Rubel noticed that the image transferred by the blanket was clearer and sharper than the one transferred by the stone plate. He joined forces with another printer to build a press that would always transfer the image first to a rubber blanket and then have it ‘offset’ on a sheet of paper. Their first offset press was soon followed by others and nowadays this is the most commonly used industrial printing technique.
+For more information check this page on the history of printing from 1900 onwards.
+19 thoughts on “Offset printing”
+Shwetank says:
+June 12, 2023 at 5:33 pm
+Can you explain the feeding unit in detail with all the parts
+Reply
+Laurens says:
+June 12, 2023 at 7:57 pm
+Sorry, that’s beyond me and beyond the scope of this page.
+Aaron Miller says:
+April 5, 2022 at 7:25 pm
+Usually caused by not enough water and or too much ink. Try etching your plate before start up. Make sure dampening roller is making contact with the plate. Make sure ink is not emulsified. Make sure dampening system does not have any solvent in it.
+Reply
+Dubbya says:
+November 21, 2021 at 4:56 am
+Hello, If one wanted to print on flexible polymer film packaging would offset printing give the thinnest possible ink layer on the final packaging? If not, what would be a printing process that would provide the thinnest ink layer on the packaging? I see that in the article for offset that 0.2-0.4 mil is the average ink layer transferred to the printing plate, can it be assumed that this is the thickness of the ink on the packaging (assuming no “soaking” of the ink)?
+Reply
+jack says:
+September 6, 2020 at 1:18 pm
+how does a dampening unit differentiate between the image and non-image area?
+Reply
+JP says:
+March 3, 2021 at 3:51 pm
+The dampening water solution have chemicals in it, the printing plate have ”non-image” area, the dampening solution will repel the ink everywhere on the printing plate except where you have an image, so the chemical reaction between the non-image area on the printing plate, the ink and the dampening solution make it happened
+William says:
+September 5, 2019 at 9:01 pm
+May I know whether an offset machine can be used for ruling lines / graph lines for use in making school note books? Can it print double sided?
+Reply
+Laurens says:
+October 3, 2019 at 10:00 pm
+Yes, there are offset presses that can print double sided. Fine details like rules or graph lines are no problem either. Agendas and notebooks are usually printed using offset.
+bhagya says:
+November 29, 2018 at 10:24 am
+Great resource! Thank you for posting this.
+Reply
+Tammy Prince says:
+November 1, 2018 at 9:19 pm
+What would cause a plate to scum and not open up properly. This is a chemistry free plate.
+Reply
+Ahmad Pourjavadi says:
+July 26, 2018 at 5:44 pm
+Very impressive detailed information. Thank you.
+Reply
+Shrikant Athavale says:
+April 18, 2018 at 12:11 am
+This is very Informative article even for a person who is nw to offset Printing. I find it very valuable contribution from your company
+Reply
+Tooba says:
+May 13, 2017 at 12:23 pm
+Is there any way to reduce the setup waste in KBA 106 Press which has an operator to keep an eye on the controls?
+Reply
+Laurens says:
+May 14, 2017 at 7:50 pm
+That’s a question that is far too specific to expect an answer on a general website like this. Ask that question on the Printplanet forums and you might get the right answer – https://printplanet.com/forum/press-technology/sheetfed-web-offset-discussion
+abid siddique says:
+January 27, 2017 at 8:56 am
+sir hello
+when we feed paper in printer it get crease pl explian why
+i will be highly obliged
+thank .
+abid
+Reply
+Laurens says:
+February 10, 2017 at 7:32 am
+I find this a weird question. Somewhere in the world on some unidentified printer (not a press, a printer) some unidentified size of unspecified paper creases. There is no information on where it happens in the device, how often and what actions have been taken to try and troubleshoot this. Yet I am expected to somehow magically come up with a solution. How about contacting the manufacturer or the vendor? New pointless questions like this one will be removed. The oracle has spoken!
+C says:
+September 8, 2017 at 4:28 pm
+This is a rude and arrogant answer. It’s bizarre that someone who willingly puts themselves in a position to supposedly be helpful and answer questions would have such a pathetically poor attitude.
+Laurens says:
+September 9, 2017 at 7:25 pm
+On occasion I lose my patience when people expect help without putting any effort themselves in properly describing their problem or asking themselves if they are at the right place to expect help. In the first comment I already stated that a forum like PrintPlanet is the best suited for in-depth questions. There is a limit to the number of pointless questions I can deal with each day.
+That being said, I do appreciate the feedback and will try to be a bit more diplomatic next time.
+billy says:
+September 3, 2021 at 3:11 pm
+I have a questiona bout this I just dont undestand a t all cn not prin help pl thank
+billy
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+None found
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

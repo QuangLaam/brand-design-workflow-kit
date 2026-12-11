@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "bleed-omission-and-creep-failure",
+    "path": "claims/bleed-omission-and-creep-failure.md",
+    "sha256": "da402c9e4b586229a0e398a84bd1eb4434d078f660c5bd8d29998fc792563d51",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-bleed"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "packaging-bleed-glue-and-signage-scale"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "cmyk-total-ink-coverage-limits",
+    "path": "claims/cmyk-total-ink-coverage-limits.md",
+    "sha256": "71f9d747d2609d72f16b8d0e51166b53a4c3d43aac9b86c1a01b8fe5bac7ef73",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-tic"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-pdf-basics-preflight"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-color-org-chardata-fogra39-xalter"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-color-org-chardata-fogra47-xalter"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cmyk-ink-and-halftone-thresholds"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "halftone-minimum-tint-and-small-text-plate",
+    "path": "claims/halftone-minimum-tint-and-small-text-plate.md",
+    "sha256": "3f68df00cca25ca57a9fbbb671ce1358c718c81866b05c25e14a16f639a0e941",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-pdf-basics-preflight"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-cmyk-color-model"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "printwiki-org-tint"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cmyk-ink-and-halftone-thresholds"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "opentype-numeral-variants-and-hyphenation",
+    "path": "claims/opentype-numeral-variants-and-hyphenation.md",
+    "sha256": "6e5e3abb76a53723e456b94f0e1a257fc7b750e3f64a31f2a6cb8ee3f1ea8b02",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-font-variant"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "developer-mozilla-org-en-us-docs-web-css-hyphens"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-text-figures"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-css-fonts-and-text"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "opentype-numerals-and-hyphenation-rules"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "packaging-bleed-and-ink-free-glue-reserve",
+    "path": "claims/packaging-bleed-and-ink-free-glue-reserve.md",
+    "sha256": "449fb98250e5da8fdea0a226c57badadff8cae361bfe25129d726b7366dad2e4",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-bleed"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "gwg-org-workflow-tools-packaging"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-bleed-printing"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "en-wikipedia-org-wiki-folding-carton"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-finishing-how-to-fold-a-brochure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "packaging-bleed-glue-and-signage-scale"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 3,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "repo-cmyk-and-typography-guards-verified",
+    "path": "claims/repo-cmyk-and-typography-guards-verified.md",
+    "sha256": "ab6efb9bcae63ee0512180f1d7bc4761011f033b147ba199c07f7b163c582d80",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-prepress-print-and-typography-261211-sources"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "local-evidence-prepress-print-and-typography-261211-sources-2"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-css-fonts-and-text"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "reversed-type-serif-clog-failure",
+    "path": "claims/reversed-type-serif-clog-failure.md",
+    "sha256": "cb7bd942dbda7ec7f0353165a01cc258d5135205cd56d0764636cb187a4c7da5",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-reversed-type"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cmyk-ink-and-halftone-thresholds"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "rich-black-small-text-registration-failure",
+    "path": "claims/rich-black-small-text-registration-failure.md",
+    "sha256": "0118bd5f7938c9217ccfe2c12f1a6f248b2fc2b7f15c95b83db512e43d0458c7",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-rich-black"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-prepressure-com-design-basics-tic"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "cmyk-ink-and-halftone-thresholds"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "signage-viewing-distance-cap-height",
+    "path": "claims/signage-viewing-distance-cap-height.md",
+    "sha256": "6e68dd91ccad0aa321fbdd9053854fa9318834de2f186faa4645233c28161560",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "claim",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [
+      {
+        "link_type": "supported-by",
+        "target_id": "www-access-board-gov-ada"
+      },
+      {
+        "link_type": "supported-by",
+        "target_id": "www-ada-gov-law-and-regs-design-standards-2010-stds"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "cites",
+        "source_id": "packaging-bleed-glue-and-signage-scale"
+      },
+      {
+        "link_type": "cites",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "cmyk-ink-and-halftone-thresholds",
+    "path": "cmyk-ink-and-halftone-thresholds.md",
+    "sha256": "bb1ffc93d4cd67f25cdc0e0e464e1da1464851d0bf2fb400489b6f8040cff92d",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "print-prepress",
+    "trust_tier": "draft",
+    "when": [
+      "Auditing brand color tokens or SVG assets for offset/packaging CMYK print safety in export_brand_tokens.py and verify_svg_suite.py."
+    ],
+    "description": "Deterministic CMYK TAC limits (<= 300% coated, <= 280% uncoated), >= 7% halftone tint floor, 100% single-plate small text, and reversed type rules.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "cmyk-total-ink-coverage-limits"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "halftone-minimum-tint-and-small-text-plate"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "rich-black-small-text-registration-failure"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "reversed-type-serif-clog-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 4,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "ada-703-and-carton-prepress",
+    "path": "entities/ada-703-and-carton-prepress.md",
+    "sha256": "0348bc2a95efcee5f0c9b4dc2995546b847b4b8df39f97d965be33feb748be90",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "bleed-omission-and-creep-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      },
+      {
+        "link_type": "about",
+        "source_id": "packaging-bleed-glue-and-signage-scale"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-cmyk-and-typography-guards-verified"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-prepress-and-typography-verification"
+      },
+      {
+        "link_type": "about",
+        "source_id": "signage-viewing-distance-cap-height"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 6
+  },
+  {
+    "id": "iso-12647-fogra-prepress",
+    "path": "entities/iso-12647-fogra-prepress.md",
+    "sha256": "a01fda140823fff9b3dd09b5b9aecd1e99074e58d491d492cc410b1242825cea",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "cmyk-ink-and-halftone-thresholds"
+      },
+      {
+        "link_type": "about",
+        "source_id": "cmyk-total-ink-coverage-limits"
+      },
+      {
+        "link_type": "about",
+        "source_id": "halftone-minimum-tint-and-small-text-plate"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-cmyk-and-typography-guards-verified"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-prepress-and-typography-verification"
+      },
+      {
+        "link_type": "about",
+        "source_id": "reversed-type-serif-clog-failure"
+      },
+      {
+        "link_type": "about",
+        "source_id": "rich-black-small-text-registration-failure"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 7
+  },
+  {
+    "id": "w3c-css-fonts-and-text",
+    "path": "entities/w3c-css-fonts-and-text.md",
+    "sha256": "8a05e1c2ab010f6cbc2a5cef3c85356ac2de6d5ad47c3882394e1b9797f42c93",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "standard",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "active",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "about",
+        "source_id": "opentype-numeral-variants-and-hyphenation"
+      },
+      {
+        "link_type": "about",
+        "source_id": "opentype-numerals-and-hyphenation-rules"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-cmyk-and-typography-guards-verified"
+      },
+      {
+        "link_type": "about",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": null,
+    "links_in_count": 4
+  },
+  {
+    "id": "opentype-numerals-and-hyphenation-rules",
+    "path": "opentype-numerals-and-hyphenation-rules.md",
+    "sha256": "6e21479878e4b51ace43ee6554f340db12ab4fda7c36de71207e5fc62e65646e",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "typography-css",
+    "trust_tier": "draft",
+    "when": [
+      "Generating brand CSS typography tokens, DESIGN.md type rules, or EPUB editorial stylesheets in ebook-vn-studio."
+    ],
+    "description": "Deterministic CSS font-variant-numeric selection (oldstyle-nums, lining-nums, tabular-nums) and anti-river ragged-right / hyphenation controls.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "opentype-numeral-variants-and-hyphenation"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-css-fonts-and-text"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 2,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "packaging-bleed-glue-and-signage-scale",
+    "path": "packaging-bleed-glue-and-signage-scale.md",
+    "sha256": "fa2df154feea5e8a5e855ed33e3ab64c0b7a57efa19f416cb86e63cb5969d0be",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "guide",
+    "superseded_by": null,
+    "domain": "packaging-signage",
+    "trust_tier": "draft",
+    "when": [
+      "Specifying Stage 2 surface constraints in brand-design-workflow-kit or generating folding carton dielines in es-origami-cad and es-origami-studio."
+    ],
+    "description": "Deterministic >= 3 mm packaging bleed, 100% ink-free adhesive flap reserve, inward fold panel reduction, and viewing-distance signage cap-height floors.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "packaging-bleed-and-ink-free-glue-reserve"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "signage-viewing-distance-cap-height"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "bleed-omission-and-creep-failure"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      }
+    ],
+    "links_in": [
+      {
+        "link_type": "depends-on",
+        "source_id": "repo-prepress-and-typography-verification"
+      }
+    ],
+    "source_count": 5,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "repo-prepress-and-typography-verification",
+    "path": "repo-prepress-and-typography-verification.md",
+    "sha256": "2a07b6a50fc028550e9a673b56edae52946b371564b40dc37e601c78b5a3695d",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "decision-record",
+    "superseded_by": null,
+    "domain": "brand-workflow-verification",
+    "trust_tier": "draft",
+    "when": [
+      "Reviewing provenance, test coverage, and regulatory calibration (including ADA 703.5.5 vs general wayfinding floor) for distilled print and typography rules."
+    ],
+    "description": "Cross-check of distilled single-meaning quantitative thresholds in brand-design-workflow-kit, ebook-vn-studio, and design-os-origami against public specs and executable tests.",
+    "status": "experimental",
+    "links_out": [
+      {
+        "link_type": "cites",
+        "target_id": "repo-cmyk-and-typography-guards-verified"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "cmyk-total-ink-coverage-limits"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "halftone-minimum-tint-and-small-text-plate"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "opentype-numeral-variants-and-hyphenation"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "packaging-bleed-and-ink-free-glue-reserve"
+      },
+      {
+        "link_type": "cites",
+        "target_id": "signage-viewing-distance-cap-height"
+      },
+      {
+        "link_type": "about",
+        "target_id": "iso-12647-fogra-prepress"
+      },
+      {
+        "link_type": "about",
+        "target_id": "w3c-css-fonts-and-text"
+      },
+      {
+        "link_type": "about",
+        "target_id": "ada-703-and-carton-prepress"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "cmyk-ink-and-halftone-thresholds"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "opentype-numerals-and-hyphenation-rules"
+      },
+      {
+        "link_type": "depends-on",
+        "target_id": "packaging-bleed-glue-and-signage-scale"
+      }
+    ],
+    "links_in": [],
+    "source_count": 8,
+    "evidence_age_days": 0,
+    "links_in_count": 0
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-font-variant",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-font-variant.md",
+    "sha256": "43dfe17e78aafbfb84d0e01b2ae752ac12f77de7e9abf65bfd7e60e96fad7c73",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "opentype-numeral-variants-and-hyphenation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "developer-mozilla-org-en-us-docs-web-css-hyphens",
+    "path": "sources/developer-mozilla-org-en-us-docs-web-css-hyphens.md",
+    "sha256": "688b7f8f2a2f681459fccb34c00bc8082c606886abeb34fafd7b772073a38b59",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "opentype-numeral-variants-and-hyphenation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-bleed-printing",
+    "path": "sources/en-wikipedia-org-wiki-bleed-printing.md",
+    "sha256": "aa21514aaecc6a859e9b25b25037cb03dd33b4a9eed9efa3c55c4b6c12f2c414",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-cmyk-color-model",
+    "path": "sources/en-wikipedia-org-wiki-cmyk-color-model.md",
+    "sha256": "9a1c112cccb190186529149f2e61379b19e8684b6cf801b6a2c185a3bfd3d58a",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "halftone-minimum-tint-and-small-text-plate"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-folding-carton",
+    "path": "sources/en-wikipedia-org-wiki-folding-carton.md",
+    "sha256": "24f484b735a86f5910a5e36b8320263a6b80518467fefccc62c66834fddf463b",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "en-wikipedia-org-wiki-text-figures",
+    "path": "sources/en-wikipedia-org-wiki-text-figures.md",
+    "sha256": "9e74603f9bdc84582eaed44b0b0ca6ec2c82c3aac5141511092c098c86508b93",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "opentype-numeral-variants-and-hyphenation"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "gwg-org-workflow-tools-packaging",
+    "path": "sources/gwg-org-workflow-tools-packaging.md",
+    "sha256": "7825485bc6e33af98345c1595f891726640b940adb1eea873bfb9904978a102e",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-prepress-print-and-typography-261211-sources-2",
+    "path": "sources/local-evidence-prepress-print-and-typography-261211-sources-2.md",
+    "sha256": "d1935638fb1f751403d5c5f3ad464197235421b659bdd3f606579338eb4a7068",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "repo-cmyk-and-typography-guards-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "local-evidence-prepress-print-and-typography-261211-sources",
+    "path": "sources/local-evidence-prepress-print-and-typography-261211-sources.md",
+    "sha256": "64149bd68ce8e0f22dcd7069baff8eedd4185e99fb1379383df23f3c4925539e",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "repo-cmyk-and-typography-guards-verified"
+      }
+    ],
+    "source_count": 0,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "printwiki-org-tint",
+    "path": "sources/printwiki-org-tint.md",
+    "sha256": "2623f63083a4bfa63973cb809a44797aeb44f6e05b9533c13a6d0fa3ee7dc647",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "halftone-minimum-tint-and-small-text-plate"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-access-board-gov-ada",
+    "path": "sources/www-access-board-gov-ada.md",
+    "sha256": "eefd71dacd52cfe9a57a75764faa5afe6bd70866f44fd9fa4f677d077755fc6f",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "signage-viewing-distance-cap-height"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-ada-gov-law-and-regs-design-standards-2010-stds",
+    "path": "sources/www-ada-gov-law-and-regs-design-standards-2010-stds.md",
+    "sha256": "275b9d7f7f9be7a531c9a2d309239d4ced724288423087e9dd1240f833e32bbc",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "signage-viewing-distance-cap-height"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-color-org-chardata-fogra39-xalter",
+    "path": "sources/www-color-org-chardata-fogra39-xalter.md",
+    "sha256": "8db4abe0d89d0cb80876ae4a15f075c0dbba95723edc5325144dd3a2b1f82a13",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cmyk-total-ink-coverage-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-color-org-chardata-fogra47-xalter",
+    "path": "sources/www-color-org-chardata-fogra47-xalter.md",
+    "sha256": "f3fa9f505f5ba00810cfd7e2df50dd41c61c60417a2fe928618cdd023afccded",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cmyk-total-ink-coverage-limits"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-prepressure-com-design-basics-bleed",
+    "path": "sources/www-prepressure-com-design-basics-bleed.md",
+    "sha256": "772c428d96f0615efedbe9429730a0542260b666078d3aff10e9732c80d19ab9",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "bleed-omission-and-creep-failure"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-prepressure-com-design-basics-reversed-type",
+    "path": "sources/www-prepressure-com-design-basics-reversed-type.md",
+    "sha256": "e14a50824073679087cfcf84b4dabb36c0f5656a85f262eb1b2776cb59a3d802",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "reversed-type-serif-clog-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-prepressure-com-design-basics-rich-black",
+    "path": "sources/www-prepressure-com-design-basics-rich-black.md",
+    "sha256": "6f50eba8a2327693b6da5106125df2f8d66b12cd14494761848851a59a7e5a38",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "rich-black-small-text-registration-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-prepressure-com-design-basics-tic",
+    "path": "sources/www-prepressure-com-design-basics-tic.md",
+    "sha256": "8b23ff5ee9b805ef95471905c70d1deb5b00ebb3d2d6cf5bc445331645061a08",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cmyk-total-ink-coverage-limits"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "rich-black-small-text-registration-failure"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  },
+  {
+    "id": "www-prepressure-com-finishing-how-to-fold-a-brochure",
+    "path": "sources/www-prepressure-com-finishing-how-to-fold-a-brochure.md",
+    "sha256": "86e1de9f09eb124684923f66a344f375f509b0857fe21a6d5f36d6dd10f811f8",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "packaging-bleed-and-ink-free-glue-reserve"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 1
+  },
+  {
+    "id": "www-prepressure-com-pdf-basics-preflight",
+    "path": "sources/www-prepressure-com-pdf-basics-preflight.md",
+    "sha256": "c91ded5435feabc5e09681ffbb187ae04654ee1d326aab44ac4f545d2b2a4f13",
+    "ontology_sha256": "f63f8f049c6ab55a448559d256cd25e0db96255b49baa54adb9d8736b593be95",
+    "object_type": "source",
+    "superseded_by": null,
+    "domain": null,
+    "trust_tier": null,
+    "when": null,
+    "description": null,
+    "status": "experimental",
+    "links_out": [],
+    "links_in": [
+      {
+        "link_type": "supported-by",
+        "source_id": "cmyk-total-ink-coverage-limits"
+      },
+      {
+        "link_type": "supported-by",
+        "source_id": "halftone-minimum-tint-and-small-text-plate"
+      }
+    ],
+    "source_count": 1,
+    "evidence_age_days": 0,
+    "links_in_count": 2
+  }
+]

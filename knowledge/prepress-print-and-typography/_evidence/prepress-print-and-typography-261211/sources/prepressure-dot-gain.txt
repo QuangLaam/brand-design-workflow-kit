@@ -1,0 +1,333 @@
+Source-URL: https://www.prepressure.com/design/basics/dot_gain
+Fetched: 2026-12-11T12:43:10+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Design » Design basics » Dot gain
+Search for:
+Dot gain
+Dot gain is a phenomenon that causes printed material to look darker than intended. This happens because the diameter of halftone dots increases during the prepress and printing process. The optical and physical properties of the media and machines used both in preparing the job for print and the printing process itself cause this behavior. Below is an example of what happens when a nice flat tint (left) gets printed on newspaper stock: ignore the fact that the paper is grayish – look at how the dots get fuzzy and a lot bigger.
+Simulation of dot gain in a newspaper
+Prepress and press operators can try to minimize certain types of dot gain but cannot avoid that dot gain occurs. As such it is also the responsibility of the designer to be aware of dot gain and to anticipate its effect. You typically find dot gain controls in applications like Adobe Photoshop.
+Dot gain controls in Photoshop
+Dot gain basics
+Dot gain is expressed as a numerical value which equals the difference between the wanted value and the resulting value. For instance: if a page has a 50% flat tint as a background but after measuring the printed result, this flat tint is now 65%, the dot gain equals 15%.
+Please note that the convention for specifying dot gain is slightly weird: it is expressed as a percentage at a certain tint. The percentage, however, is not a real percentage but an absolute value – 20% dot gain at 50% does not mean the end result are halftone dots that are 60% but that the resulting halftone dots measure 70%!
+If no target percentage is specified, it is assumed that dot gain is specified for a 50% tint.
+Dot gain is not identical for all the colors used in color printing. There are slight differences in dot gain between cyan, magenta, yellow, and black.
+Total dot gain is the difference between the dot size on the source file and the corresponding dot size on the printed result.
+Dot gain is sometimes referred to as TVI (tone value increase). TVI is a more generic description of the difference in tone value between a requested value and the final output. It is also a more suitable name for processes in which some devices may not actually deliver a dot in the final output.
+Types of dot gain
+There are different types of dot gain in the prepress and printing process.
+Dot gain caused by imaging devices & media
+The optical system in computer to plate systems or imagesetters is not always perfectly linear. In order to make sure that the media are exposed sufficiently, the laser beam is a bit wider than needed so that the lines that are exposed slightly overlap each other. Depending on the process (positive/negative), this may cause either a slight dot gain or a dot loss.
+Media such as plates or film also can be non-linear: some are but polymer plates, for instance, can have a dot gain of 5 percent of so.
+Mechanical dot gain on a printing press
+On an offset printing press, ink is transferred from the printing plate to the blanket and from the blanket to the paper. Each time the dots get squashed a little bit, increasing the physical diameter of the printed dot. The ink that is used, the fountain solution, the blanket, the pressure (over/underpacking), and the speed at which the press runs all influence this type of dot gain.
+When ink is absorbed in the paper, this occurs both vertically (into the paper) and sideways, which again increases the dot diameter. This effect is more pronounced 0n newsprint than it is on coated paper.
+Optical dot gain
+When light hits the printed surface, it becomes slightly diffused around the dots. The human eye (as well as measuring devices) perceive this as a darkening. Dots appear to be larger than they really are.
+Compensating for dot gain
+Applications like Adobe Photoshop will automatically compensate for dot gain when images are converted from RGB to CMYK. This is done based on the selected preferences, as shown in the above screen capture of Photoshop CS3’s color settings. Designers need to be aware of this and make sure that their software is configured properly for the printing process that will be used to print their jobs. They also need to be aware that vector-based applications like Adobe Illustrator don’t compensate for dot gain. If you draw infographics for a newspaper, you need to make sure that flat tints don’t get too dark in print.
+Prepress operators are expected to make sure that plates delivered to the press are linear, with a typical tolerance of around 2%. Workflows and RIPs come with calibration tools to achieve this. If a system has 5% dot gain, instructing the RIP to image a 50% tint as a 45% tint assures that the end result is once again 50%. This process is called linearization.
+Given the fact that so many people supply files that are optimized for sheetfed offset printing with a dot gain of 12 to 20%, operators may tweak other devices such as digital presses to mimic the dot gain behavior of offset presses.
+In general, higher screen rulings exhibit more dot gain. Vendors of workflow and computer to plate systems sometimes anticipate this: for the very fine dots that are used in screening algorithms such as stochastic screening, they create screen cells that aren’t linear – the 50% dots may, for instance, be 38% dots. By including a pre-compensation in the screen cells, printers achieve better results with the out-of-the-box set-up and only have to focus on fine-tuning the system to their particular needs.
+19 thoughts on “Dot gain”
+K Lager says:
+March 17, 2024 at 11:45 am
+What dot gain is recommended for Greyscale photos printed in offset only Black on uncoated offset paper?
+Reply
+Daniel Hahn says:
+February 14, 2024 at 3:02 pm
+No easy way around Profiling the Press, substrate, Ink set. Whenever any one of these factors in the process change, we must re-profile. A blanket, your chemistry, rollers. You change any one thing in the process you will need to re-profile…..
+Reply
+David B. Ingram says:
+July 6, 2022 at 7:59 am
+So for Silkscreen the Gain is going to be MASSIVE, all depends what you are printing ON with What kind of plate and how fine your Line Screen is.
+So for a kind of Raggy Newspaper at 100 Line Screen, If you are using a METAL plate, Imaged by UV or Laser, You can expect the Shadow at 85% to fill in totally so Minimum 15% 20 is probably better
+Your Highlight end is going to blow out at 8% so make sure the highlight in bald CEOs head is 10% k on a greyscale image, So your Whitest white is still 10% and your Darkest Black is 85%.
+In a finer Process say 150 or 175 Linescreen to a metal plate, Your typical dot gain is something like 7% in The Shadow end, so 93% Black will still just fill in, And you whitest whites should still be at least 3-5% to avoid blowing out.
+QUICK WAY, for greyscale images, Open in Photoshop, Open Levels window, Drag center Slider LEFT from 1.0 to about 1.25 or 1.3 – Automate this with an action if you have a bunch to do.
+That is very quickly lightening the whole midrange. By setting your Foreground and background to 10 black and 85 black, you can quickly hit the Shadow point and snap it to 85% or 93% depending.
+Use the info window. and either use the eyedroppers to set highlight and shadow point, OR just drag in the outer triangles so that the percentages are lightened off accordingly. Moving that slider to 1.3 is about equivalent of lightening everything off 15%
+Reply
+Steve Shaw says:
+August 22, 2012 at 2:05 pm
+How do I calculate dot gain on a digital large format inkjet press?
+Reply
+peter cook says:
+July 20, 2012 at 9:04 am
+Hi
+we are trying to print 3 colour process for the first time on a corugated flexo printer am i correct in the fact that the stereos should made in accordance to the finger print of the press?
+our first attempt we produced a very dark product which i believe is due to incorect stereos being made with the wrong dot gain as the more we ran the more darker our product became?
+Reply
+ivin victoria says:
+July 11, 2012 at 2:36 am
+What is the acceptable tolerance for dot gain in printing in each percentage
+Reply
+दुर्गा नारायण लाल दास says:
+August 17, 2022 at 5:24 pm
+3-5% in pre press and 10-19% in press
+Bry says:
+September 21, 2011 at 12:56 pm
+Hi
+Some interesting comments we are screen printers onto plasitic bottles we are being asked to print halftone at 50% what do you think would be the average dot gain with this type of process.
+Reply
+eknath khade says:
+July 27, 2011 at 5:52 pm
+This ie realy usefull & informative article
+thanks
+Reply
+Laur says:
+March 1, 2011 at 7:06 pm
+Very usefull! Thanks!
+Reply
+Avi says:
+September 20, 2010 at 9:40 pm
+Free Dot Gain compensation curve calculator may be found at http://www.calcurve.com. It is very simple but useful tool.
+Reply
+b says:
+June 11, 2010 at 8:32 pm
+I’m totally with a on this one.
+What’s the point in writing such a nice article, if you leave out the punch line???
+Reply
+Sushil says:
+April 29, 2010 at 9:01 am
+Hi,
+What is the exact rquirement of Dot Gain for good qualityof Picture to be printed with the Art Paper of 170 GSM. Kindly describe us in easy way.
+Reply
+Barrington Barnes says:
+February 4, 2011 at 8:43 pm
+I am experiencing tinting all ove the press. What can I do to avoid this.
+a says:
+February 2, 2010 at 8:55 am
+This looks like a really good article. I was hoping you could put a simple sentence for beginners. Does 20% dot gain make the end result darker, or does it *prevent* the end result from becoming darker, by anticipating the problem and pre-correcting it?
+I’m guessing it means something like this: “When finally printed, it’s going to be 20% darker, so select 20% dot gain to correct for that, and then it will end up the way you wanted it.”
+Not sure though.
+Reply
+cy davies says:
+September 29, 2010 at 4:15 pm
+The dot gain conversation is a very interesting one. I am a flexographic printer working on a wide web high speed press and 99% of the work we produce is created using dots (tone work). Dot gain in just one colour will increase the percieved darkness of the colour but the bigger issue is that with overlapping colours that are being used to create another colour ie cyan and magenta being used to create a purple it will alter both the visual strenght and the actual colour. Dot gain of the cyan will make the purple look ‘bluer’ and gain on the magenta will make the purple look ‘redder’. I understand that there must be dot gain parameters at the design and prepress stage but a printer can, at the press of some buttons, completely ruin the work of all of the other stages.
+Helen says:
+December 6, 2020 at 1:10 pm
+Precisely my question 10 years later. Thanks.
+Gordon Pritchard says:
+January 11, 2010 at 3:33 am
+There are some statements that may be misleading:
+“Prepress operators are expected to make sure that plates delivered to the press are linear, with a typical tolerance of around 2%.” That is not correct. Prepress operators are expected to deliver plates to the press that will deliver the correct final tonality on press. I.e. the plates may or may not be linear.
+While some prepress vendors pre-compensate for dot gain in their screening algorithms (e.g. for high lpi or FM/stochastic screens), it is not the screen “cells” that aren’t linear – it’s the tone values/threshold values in the screens that aren’t linear. So a 50% request in the native file becomes, for example, a 45% tone value in the resulting bitmap to be imaged to plate or film.
+For most situations it is better to create shop-specific dot gain compensation curves that to rely on vendor generic pre-compensated screens.
+Unless otherwise agreed to, it is also usually best for the prepress/printer to apply compensation curves than have the document creator do so
+Reply
+Marcelo says:
+December 2, 2009 at 3:11 am
+Hi, really usefull info!
+But one question,, what about if I am working in the flexo industry and I already have a fingerprint for the printing machine? Do I have to convert my rgb file into cmyk using dot gain (eg 20%)?
+I am going to apply my compensation curve (that I ´ve got from my fingerprint) before ripping. If I apply the photoshop dot gain, plus compensation curve, Will I be applying double compensation?
+Thanks a lot! great web site by the way..
+Marcelo
+Reply
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+Dot loss
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

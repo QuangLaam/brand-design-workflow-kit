@@ -1,0 +1,167 @@
+Source-URL: https://en.wikipedia.org/wiki/Bleed_(printing)
+Fetched: 2026-12-11T12:41:19+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Bleed information
+2
+Full bleed
+3
+See also
+4
+References
+Toggle the table of contents
+Bleed (printing)
+14 languages
+Azərbaycanca
+Čeština
+Deutsch
+Español
+Eesti
+Polski
+Português
+Română
+Русский
+Slovenčina
+Svenska
+Tiếng Việt
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Type of printing technique
+This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.
+Find sources: "Bleed" printing – news · newspapers · books · scholar · JSTOR (April 2015) (Learn how and when to remove this message)
+"Full bleed" redirects here. For the album by Caught on Tape, see Full Bleed.
+1. Trim; where the product will be cut.
+2. Bleed; the zone outside the trim area.
+3. Margin; the zone inside the trim area.
+In printing, bleed is printing that goes beyond the edge of where the sheet will be trimmed. In other words, the bleed is the area to be trimmed off. The bleed is the part on the side of a document that gives the printer a small amount of space to account for natural movement of the paper during guillotining,[1] and design inconsistencies. Artwork and background colors often extend into the bleed area. After trimming, the bleed ensures that no unprinted edges occur in the final trimmed document.[2]
+It is very difficult to print exactly to the edge of a sheet of paper; therefore, it is necessary to print a slightly larger area than is needed and then trim the paper down to the required finished size. Any content that is intended to extend to the edge of the paper must be extended beyond the trim line in order to produce bleed.
+Bleeds in the imperial system generally are 1/8 of an inch from where the cut is to be made.[3] Bleeds in the metric system generally are 2mm-5mm from where the cut is to be made, often varying by printing company. Some printers ask for specific sizes; most of these companies place the specific demands on their website or offer templates that are already set to their required bleed settings.
+Bleed information
+[edit]
+Bleed information refers to elements outside the finished piece. Often a printer requires bleed information on pieces that have bleed to allow for "printer bounce" when cutting a job down to size. Failing to provide bleed information and crop marks can result in finished pieces showing a thin area of white on the edge. Bleed marks are fine (hairline) rules in the corners of the page that define the amount of extra area to image outside the defined page size.[4]
+A standard bleed is about one-eighth of an inch or very similar 3 mm. For large-format posters an extra 0.25 inches (6.35mm) is usually allowed on all sides.[5][6]
+Die-cuts sometimes require a 1/4" bleed from where the page is intended to be cut;[7] this is because of the possible movement of the paper during the die-cut procedure.
+Bleed is most commonly set up in artwork for print using professional graphic design software.
+Full bleed
+[edit]
+Full bleed is printing from one edge of the paper to the other without the standard borders by which most personal printers are limited. This is useful for printing brochures, posters, and other marketing materials. Often the paper is trimmed after printing to ensure the ink runs fully to the edge and does not stop short of it.
+See also
+[edit]
+Overscan, analogous concept in video
+Cropping (image)
+References
+[edit]
+↑ "What Is Bleed in Printing". Rogue Print and Mail. 14 May 2021. Archived from the original on 2021-11-05. Retrieved 5 November 2021.
+↑ "Bleeds". Kentucky Printing - Bleeds. Kentucky Printing. Retrieved 12 December 2017.
+↑ McCue, Claudia (2009). "Binding and Finishing". Real World Print Production with Adobe Creative Suite Applications. Peachpit Press. Chapter 3, "Rule Number Two: Provide Bleed". ISBN 978-0-321-63759-8. Retrieved 13 November 2026.
+↑ "Specify printer's marks, bleeds, or slug areas - section Bleed marks". Adobe Help Center. 24 December 2024.
+↑ "What Does "Bleed" Mean in Printing? UK Size Standards Explained". Banana Print Blog. 25 November 2019.
+↑ "Guide To Standard Bleed Size For Printing In mm". Print Hub (Australia). 29 February 2024.
+↑ Bann, David (2007). The All New Print Production Handbook. Watson-Guptill. p. 164. ISBN 978-0-8230-9992-4. Die-cutting requires greater tolerances than straight trimming; a 1/4-inch (6mm) bleed is common for complex shapes to ensure coverage during paper shift.
+Authority control databases
+International
+GND
+Other
+Yale LUX
+This publishing-related article is a stub. You can help Wikipedia by adding missing information.
+v
+t
+e
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Bleed_(printing)&oldid=1385554792"
+Categories:
+Printing terminology
+Publishing stubs
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Articles needing additional references from April 2015
+All articles needing additional references
+All stub articles
+This page was last edited on 13 November 2026, at 22:45 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Bleed (printing)
+14 languages
+Add topic

@@ -1,0 +1,170 @@
+Source-URL: https://en.wikipedia.org/wiki/Rich_black
+Fetched: 2026-12-11T12:41:18+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+References
+2
+External links
+Toggle the table of contents
+Rich black
+4 languages
+Deutsch
+فارسی
+Bahasa Indonesia
+Svenska
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Black ink mixed with other colors for a darker tone
+This article is about the ink mixture created by combining black and some other color. For people named Richard Black, see Richard Black (disambiguation).
+Rich black, in printing, is an ink mixture of solid black over one or more of the other CMYK colors,[1] resulting in a darker tone than black ink alone generates in a printing process.[2][3]
+A typical rich black mixture might be 100% black, 50% of each of the other three inks. Other percentages are used to achieve specific results, for example 100% black with 70% cyan (C), 35% magenta (M), and 40% yellow (Y) is used to achieve "cool" black. "Warm Black" is 35%C, 60%M, 60%Y, and 100%K. The colored ink under the black ink makes a "richer" result; the additional inks absorb more light, resulting in a closer approximation of true black. While, in theory, an even richer black can be made by using 100% of each of the four inks, in practice, the amount of non-black ink added is limited by the wetness that the paper and printing process can handle.[4] A safe and practical rule of thumb is that ink coverage should not exceed 240% on normal papers. Papers that "pick", such as low-end recycled papers, or thin papers, such as newspaper, should have even less coverage. Wetness is not a problem with laser printers, however, and registration black (or "400% black") produces very striking results in laser prints.[5]
+Rich black is often regarded as a color that is "blacker than black".[6] While this is impossible from the point of view of color theory, the difference can often be seen in the printed piece. The difference is most apparent in backlit (also known as "translite"[7]) pieces, where rich black more thoroughly blocks the light from coming through.
+The use of rich black has to be based on a full understanding of the printing conditions, including the inks, printing press and especially the paper. If too much ink is used on poor quality paper such as newsprint, this may cause the paper to literally fall apart. In addition, excessive amounts of ink may not have a chance to fully dry before the printed result comes into contact with other pages. The additional ink used to create rich black also results in higher printing costs.[8]
+Care must be taken when using electronic design programs (e.g. when managing a CMYK document in Adobe Illustrator or Corel Draw) – "black" may or may not equal 100%K depending on the CMYK profile specified in the image's settings, and Photoshop will represent the various tones using RGB values close to black; in an RGB document, "black" always equals RGB value (0, 0, 0).[8]
+Another reason to use rich black for small areas of black is to avoid trapping issues. Rich black is often used for text printed over a picture or colored background, because otherwise any slight mis-registration between printing plates would produce a white or colored halo around the text, making it much harder to read.[2][8][9]
+References
+[edit]
+↑ Elaine R. S. Hodges (2003). The Guild Handbook of Scientific Illustration. John Wiley and Sons. ISBN 0-471-36011-2.
+1 2 Koopman, Harry Lyman (2007). The Booklover and His Books. p. 6.
+↑ Obermeier, Barbara; Chan, Ron (2006). How to Wow with Illustrator. Peachpit Press. p. 68. ISBN 9780132705080.
+↑ Johansson, Kaj; Lundberg, Peter; Ryberg, Robert (2012). A Guide to Graphic Print Production. John Wiley & Sons. p. 332. ISBN 9781118184875.
+↑ Batchelor, Bruce; Whelan, Paul (2012). Intelligent Vision Systems for Industry. Springer Science & Business Media. p. 12. ISBN 9781447104315.
+↑ Brown, Chris (September–October 2014). "The Question of K: A Primer on Gray Component Replacement" (PDF). SGIA Journal. SGIA. p. 39. Retrieved 23 December 2025. Press operators sometimes add C, M and Y ink to the K channel to produce rich blacks that appear blacker-than-black.
+↑ "Black is Beautiful, but..." Packaging South Asia. 2020-07-16. Retrieved 2025-12-23. The difference can also be apparent in backlit (also known as "translite") pieces
+1 2 3 Gatter, Mark (2010). Production for Print. Laurence King Publishing. p. 160. ISBN 9781856696999.
+↑ Downs, Simon (2005). "Is it a book, is it a screen, no it's…—graphics and the interface in electronic paper". Digital Creativity. 16 (1): 31–32. doi:10.1080/14626260500147751. S2CID 5418426.
+External links
+[edit]
+Rich black versus plain black - Printernational[clarification needed]
+v
+t
+e
+Shades of black
+Bistre
+Black
+Black bean
+Black Coral Pearl
+Black olive
+Charcoal
+Charleston green
+Cool black
+Davy's gray
+Dim gray
+Ebony
+Eerie black
+Eggplant
+Eigengrau
+Gray
+Jet
+Jungle green
+Licorice
+Midnight blue
+Midnight blue (Crayola)
+Milky way
+Olive
+Onyx
+Outer space
+Raisin black
+Rich black
+Russian violet
+Smoky black
+Super black
+Taupe
+Vantablack
+A typical sample is shown for each name; a range of color-variations is commonly associated with each color-name.
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Rich_black&oldid=1386798203"
+Categories:
+Shades of black
+Shades of gray
+Graphic design
+Printing terminology
+Hidden categories:
+Articles with short description
+Short description matches Wikidata
+Wikipedia articles needing clarification from January 2022
+This page was last edited on 20 November 2026, at 17:39 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Rich black
+4 languages
+Add topic

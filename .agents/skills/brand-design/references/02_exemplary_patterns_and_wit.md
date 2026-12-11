@@ -20,9 +20,9 @@ Never jump from a brand brief straight to image generation with literal noun pro
    - **Multi-Offering Neutrality:** If `BRIEF.md` lists `>= 2` equal pillars (*Tea + Coffee*), reject any draft featuring only 1 pillar's literal object (*Tea leaf only*); solve via Gestalt duality, shared pour/vessel action, or sculpted letterform.
    - **Local Cultural `1-Bit` Silhouette Read:** Check the `1-bit` silhouette in the target market (`Target Languages` in `BRIEF.md`) — e.g., in Vietnamese F&B, wide shallow bowls (`W:H > 1.6`) read as dinner rice bowls (*"cái chén ăn cơm"*), not takeaway drinks (`W:H <= 1.1` tumbler/cup proportions or pour droplets).
 
-### Iterative Sculpting Loop (Initial → Refinement → Clean Silhouette)
-- **Diverge First, Sculpt Second:** Draft rough conceptual directions rapidly before polishing curves; never overwrite an earlier promising variant in-place — compare candidates side-by-side (**Dialectical Pairing**) and revert if a refinement weakens the silhouette.
-- **Palate-Cleanser Mirror Check:** Inspect complex or figurative/animal drafts **horizontally mirrored (`flip-H`)** to catch proportional drift and unintended visual double-entendres masked by familiarity.
+### Non-Destructive Iteration & Mirror Gate
+- **Dialectical Pairing (Zero In-Place Overwrite):** Save each Stage 3A revision to a distinct versioned file (`_v1`, `_v2`, ...); compare `v(N)` and `v(N+1)` side-by-side in `1-bit` monochrome and discard `v(N+1)` if any counter or outer silhouette loses separation at `40px`/`16px`.
+- **Mandatory Horizontal Mirror Gate (`flip-H`):** Inspect every Stage 3A candidate flipped horizontally (`scaleX(-1)`) before Gate 3A; reject any draft whose mirrored read exposes unintended axis lean or an unintended object/anatomical shape.
 
 ---
 
@@ -48,13 +48,13 @@ Study *how* strong marks turn ordinary letters or objects into an ownable idea w
 - **Expressive Mascot-Minimal (`zestly`, `roamwheel`):** Flip a single simple geometric slice (citrus wedge → winking grin) so attitude/appetite reads faster than a literal bowl or delivery scooter.
 - **Structural Symbol-Wordmark Echo (`tracelane`, `tallybook`, `soundcloud`):** Repeat one geometric motif from the symbol (corner bevel, `15°` shear, ribbon curve, or paper-cut edge tremor) inside 1–2 terminals of the wordmark so symbol and type unmistakably belong to the same hand.
 
-### D. Visual Paradoxes & Monochrome Depth Levers (No RGB Gradient Crutches)
-- **Impossible Perspective Twist:** Reverse depth cues or line connections along one clean break in a letterform or geometric ribbon so the eye solves a crisp spatial surprise without adding extra objects.
-- **Directional Motion Taper:** Convey forward speed in left-to-right markets by expanding strokes or staggered stripes from thin-left to dense/thick-right.
-- **Ambiguous-Form Guardrail:** Dual-reading silhouettes fail fast when viewers misread the secondary shape (e.g., negative-space animals misread as another creature, or accidental anatomical shapes); test cold in `1-bit` before advancing.
-- **Gradient-Free Chiaroscuro & Stroke Gradation:** When a flat silhouette feels too bare, build volume using **one** `1-bit`-safe technique instead of multi-stop gradients:
-  1. *Chiaroscuro Reduction:* Limit shading to Highlight + Core/Occlusion Shadow + at most `1` Midtone step (for simple letterforms/abstract marks, `1` shadow fold only).
-  2. *Tapered Stroke Gradation:* Modulate parallel bar or engraving stroke widths across negative space so depth survives screenprints and rubber stamps.
+### D. Visual Paradoxes & `1-Bit` Volume Rules (Zero RGB Gradients)
+- **Impossible Perspective Twist:** Limit depth or plane-connection reversals to **exactly `1` junction** per glyph or ribbon (`0` extra secondary objects).
+- **Directional Motion Taper (`LTR` Scripts):** For left-to-right languages, orient motion tapers strictly **thin-left → thick-right** (`left stroke width < right stroke width`).
+- **Dual-Read Silhouette Gate:** Reject any dual-meaning / negative-space mark if a `1-bit` blind read identifies an unintended animal, object, or anatomical form.
+- **Gradient-Free Volume (`0` `<linearGradient>` / `<radialGradient>`):** Add 3D depth using **only one** of two discrete constructions:
+  1. *Chiaroscuro Value Cap:* Maximum **`3` flat solid tones** (`Highlight` + `Shadow` + `<= 1` `Midtone`; for single letterforms and abstract marks, **`2` flat tones maximum**: base fill + `1` overlap shadow).
+  2. *1-Bit Tapered Stroke Gradation:* Parallel solid bars stepping monotonically from thick (shadow) to thin (light), with every bar and gap `>= 1.2mm` print / `>= 1px` digital.
 
 ---
 

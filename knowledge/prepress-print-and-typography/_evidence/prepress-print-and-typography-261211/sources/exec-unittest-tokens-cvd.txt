@@ -1,0 +1,20 @@
+Command: python3 -m unittest discover -s /Users/quanglaam/brand-design-workflow-kit/tests -p test_tokens_and_cvd.py -v
+Exit: 0
+Ran: 2026-12-11T12:41:27+00:00
+
+[✓] Rendered composite proof sheet -> /var/folders/f4/1x7nmn4x4rg76xlt1wsrt2tr0000gn/T/tmpz0c9fc02/plain.png
+[✓] Rendered composite proof sheet -> /var/folders/f4/1x7nmn4x4rg76xlt1wsrt2tr0000gn/T/tmpz0c9fc02/cvd.png
+test_cmyk_gamut_audit_flags_neon_srgb_and_passes_print_safe_tones (test_tokens_and_cvd.TestTokensCmykAndCvd.test_cmyk_gamut_audit_flags_neon_srgb_and_passes_print_safe_tones) ... ok
+test_cvd_simulation_and_render_proof_cvd_strip (test_tokens_and_cvd.TestTokensCmykAndCvd.test_cvd_simulation_and_render_proof_cvd_strip) ... /Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd.py:211: ResourceWarning: unclosed file <_io.BufferedReader name='/var/folders/f4/1x7nmn4x4rg76xlt1wsrt2tr0000gn/T/tmpz0c9fc02/cvd.png'>
+  self.assertGreater(Image.open(cvd_out).height, Image.open(plain_out).height)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Users/quanglaam/brand-design-workflow-kit/tests/test_tokens_and_cvd.py:211: ResourceWarning: unclosed file <_io.BufferedReader name='/var/folders/f4/1x7nmn4x4rg76xlt1wsrt2tr0000gn/T/tmpz0c9fc02/plain.png'>
+  self.assertGreater(Image.open(cvd_out).height, Image.open(plain_out).height)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_export_brand_tokens_emits_valid_dtcg_css_and_8_section_design_md (test_tokens_and_cvd.TestTokensCmykAndCvd.test_export_brand_tokens_emits_valid_dtcg_css_and_8_section_design_md) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.297s
+
+OK

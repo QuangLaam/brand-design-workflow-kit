@@ -1,0 +1,289 @@
+Source-URL: https://www.prepressure.com/finishing/how-to-fold-a-brochure
+Fetched: 2026-12-11T12:43:14+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Finishing » How to fold a brochure or flyer
+Search for:
+How to fold a brochure or flyer
+There are many ways a printed piece of paper can be folded. Below is a list of the most common ways in which brochures, leaflets, pamphlets or folders that are printed on a single page can be folded.
+Once folded, each side or section of the printed piece is called a panel. The names of the folding schemes are not standardized, the list below shows the most common naming convention.
+One fold – 4 panels
+Half fold
+Two folds – 6 panels
+Tri-fold
+Z fold
+Gate fold
+French fold
+Three folds – 8 panels
+Double gate fold
+Double parallel fold
+Roll fold
+Accordion fold
+The recommendations on this page are fairly general: if you are a designer it is best to consult with your printer before designing a folded document. Many printing companies offer downloadable templates on their website.
+Half fold or single fold
+As the name implies, simply fold the page in half. Sometimes this is also called a gatefold, for example in the music industry where vinyl LP albums were often packaged in a gatefold cover.
+The front cover (1) is the right panel of the first page and the back cover (2) is the left panel of the first page. Both panels have the same width.
+Tri-fold or letter fold
+Trifolds are commonly used for marketing events, services, or products. The panels fold in on each other to form the finished size. The three panels do not have the same width since you need to compensate for the thickness of the paper in the fold and tolerances of the folding machine. For an 8.5″ x 11″ tri‑fold brochure or pamphlet, one approach is to make part 3 which folds to the inside 3.625″ wide while the 2 other panels are 3.688″ wide. Some printers recommend making panel 2 a bit less wide than panel 1. For users of the metric system, for example, an A4 page which is 297mm wide is often folded like this: panel 3 is 98 mm wide, panel 2 measures 99 mm and the front panel 1 is 100 mm wide.
+You can use the guides in an application like InDesign to visualize this during the design of the document. Keep in mind that panel 2 is the back cover. The user first sees the front cover (panel 1) and then upon opening panel 3 so these two panels should have a matching or consistent style.
+Z-fold
+This is a 6-panel accordion fold. Each fold opens in the opposite direction to its neighbor, giving a pleated or concertina effect. All the panels have the same width.
+Gate fold or window fold
+With a gatefold the two outside panels 1 and 3 each fold towards the middle. They are slightly smaller than half of the sheet. For a 17” x 11” sheet, for example, panels 1 and 3 are 4.21875” wide while panel 2 is 8.5625” wide. For an A5 open size (210 x 148 mm) folded to an A6, panels 1 and 3 are 52 mm wide and panel 2 is 105 mm wide.
+Double gate fold
+This is a gatefold that is folded in two. Consult with the printer if you want to line up images that must go over the inside panels (1 and 4 in the example below).
+Double parallel fold
+Paper is folded in half and then half again. The inside panels are slightly smaller than the outside panels.
+French fold or right angle fold or quarter fold
+This is a combination of two half folds – The page is first folded in half horizontally and then again vertically. This folding scheme is commonly used for cards and typically has printing on only one side.
+Roll fold or barrel fold or over-and-over
+The paper is folded so that the panels roll in on each other, like a spiral. Panel 1 and 2 have the same size but then each subsequent panel gets a little smaller so that they can fit inside each other. For example: for an open 11” x 17” document panel 1 and 2 are 4.3125” wide, panel 3 is 4,21875” wide and panel 4 4.15625”.
+Accordion fold or zig-zag fold or fan fold
+Each fold opens in the opposite direction to its neighbor, giving a pleated or concertina effect. Usually, the panels have the same width although there are printers that recommend making the front cover panel slightly wider. This folding style cannot be machine inserted into envelopes.
+Other sources of information
+Other pages with folding guidelines can be found here.
+‘Fold of the week’ is a series of videos in which Trish Witkowski shares folding samples and production tips. In the video below a wrapped waterfall booklet is discussed. There are nearly 400 other videos about folded brochures, leaflets, cards, maps, and other products in the Foldfactory YouTube channel.
+9 thoughts on “How to fold a brochure or flyer”
+Willow says:
+January 5, 2024 at 10:13 am
+this helped me and I am 6
+Reply
+Tom Hardy says:
+October 20, 2020 at 5:45 pm
+Very Informative.
+Reply
+Sandina Lewen says:
+April 21, 2020 at 10:11 pm
+I like it.
+Reply
+sam singh says:
+February 26, 2020 at 8:32 am
+While folding a coated paper ( more than 170gsm ) it cracks on the folds and look really bad..With basic crease however it limit the cracks ..
+Good for know for customers who receive flat printed sheets
+Reply
+Jill says:
+October 14, 2018 at 10:13 am
+Why can I never refold a medical information sheet as it was in the box!
+Reply
+Laurens says:
+October 17, 2018 at 6:59 am
+It’s one of those mysteries of medicine 🙂
+fdt says:
+August 29, 2021 at 3:33 pm
+I think an even bigger mystery is why they have to fold those brochures the way they do. First thing I always do is to refold it, simply folding it in half 3 times, and the only difference is that my fold is simpler and less annoying to fold/unfold.
+Mike says:
+July 5, 2018 at 10:09 am
+Good article. If someone needs, here is a brochure maker: Wilda.me
+Here you can create a great business brochure, leaflet, save it in pdf, jpeg or publish on the website. In addition to booklets, you can make any business documents, business cards, price lists, proposals, flyers, etc. Many samples and templates will help you in creation your docs.
+https://wilda.me/brochure-templates
+Enjoy
+Reply
+Bruce Cohen says:
+January 6, 2017 at 8:34 pm
+this is helpful for prepress
+Reply
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+Finishing
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

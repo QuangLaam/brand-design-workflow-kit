@@ -1,0 +1,8 @@
+Command: python3 -c 'import sys; sys.path.insert(0, "/Users/quanglaam/brand-design-workflow-kit/.agents/skills/brand-design/scripts"); import export_brand_tokens as ebt; print("TAC_COATED_330:", ebt.evaluate_cmyk_print_safety((80,80,80,90))); print("TAC_UNCOATED_285:", ebt.evaluate_cmyk_print_safety((70,60,60,95), uncoated=True)); print("FAINT_FAFBFD:", ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#FAFBFD"))); print("SMALL_TEXT_4A6B82:", ebt.evaluate_cmyk_print_safety(ebt.srgb_to_cmyk("#4A6B82"), is_small_text_ink=True))'
+Exit: 0
+Ran: 2026-12-11T12:41:27+00:00
+
+TAC_COATED_330: {'total_ink_pct': 330, 'max_plate_pct': 90, 'tac_exceeded': True, 'tac_uncoated_risk': True, 'faint_tint_risk': False, 'halftone_text_risk': False}
+TAC_UNCOATED_285: {'total_ink_pct': 285, 'max_plate_pct': 95, 'tac_exceeded': True, 'tac_uncoated_risk': True, 'faint_tint_risk': False, 'halftone_text_risk': False}
+FAINT_FAFBFD: {'total_ink_pct': 3, 'max_plate_pct': 1, 'tac_exceeded': False, 'tac_uncoated_risk': False, 'faint_tint_risk': True, 'halftone_text_risk': False}
+SMALL_TEXT_4A6B82: {'total_ink_pct': 110, 'max_plate_pct': 49, 'tac_exceeded': False, 'tac_uncoated_risk': False, 'faint_tint_risk': False, 'halftone_text_risk': True}

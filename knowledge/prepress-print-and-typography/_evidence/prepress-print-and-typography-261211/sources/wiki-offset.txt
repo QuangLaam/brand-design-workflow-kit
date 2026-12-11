@@ -1,0 +1,604 @@
+Source-URL: https://en.wikipedia.org/wiki/Offset_printing
+Fetched: 2026-12-11T12:44:51+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+2
+Modern offset printing
+3
+Process variations
+4
+Plates
+Toggle Plates subsection
+4.1
+Materials
+4.2
+Computer to plate
+5
+Sheet-fed offset
+Toggle Sheet-fed offset subsection
+5.1
+Offset duplicators
+5.2
+Feeder system
+5.3
+Printing–inking system
+5.4
+Delivery system
+5.5
+Slur
+6
+Web-fed offset
+Toggle Web-fed offset subsection
+6.1
+Heat-set web offset
+6.2
+Cold-set web offset
+7
+Sheet-fed vs. web-fed
+8
+Inks
+9
+In industry
+10
+See also
+11
+References
+12
+Further reading
+13
+External links
+Toggle the table of contents
+Offset printing
+49 languages
+العربية
+Беларуская
+Български
+বাংলা
+Català
+Čeština
+Dansk
+Deutsch
+Ελληνικά
+Esperanto
+Español
+Eesti
+Euskara
+فارسی
+Suomi
+Français
+Galego
+עברית
+हिन्दी
+Hrvatski
+Magyar
+Հայերեն
+Bahasa Indonesia
+Italiano
+日本語
+ქართული
+Қазақша
+ಕನ್ನಡ
+한국어
+Lietuvių
+Македонски
+Монгол
+Nederlands
+Norsk bokmål
+Polski
+Português
+Русский
+Slovenčina
+Shqip
+Српски / srpski
+Svenska
+தமிழ்
+ไทย
+Türkçe
+Українська
+Oʻzbekcha / ўзбекча
+Tiếng Việt
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Printing technique
+Web-fed offset lithographic press at speed
+CMYK four color offset printing on fabric
+CMYK colors of offset printing on a paper
+Part of a series on the
+History of printing
+Techniques
+Pintadera
+10,000 BC
+Woodblock printing
+200
+Movable type
+1040
+Intaglio (printmaking)
+1430
+Printing press
+c. 1440
+Etching
+c. 1515
+Mezzotint
+1642
+Relief printing
+1690
+Aquatint
+1772
+Lithography
+1796
+Chromolithography
+1837
+Rotary press
+1843
+Hectograph
+1860
+Offset printing
+1875
+Hot metal typesetting
+1884
+Mimeograph
+1885
+Daisy wheel printing
+1889
+Photostat and rectigraph
+1907
+Screen printing
+1911
+Spirit duplicator
+1923
+Dot matrix printing
+1925
+Xerography
+1938
+Spark printing
+1940
+Phototypesetting
+1949
+Inkjet printing
+1950
+Dye-sublimation
+1957
+Laser printing
+1969
+Thermal printing
+c. 1972
+Solid ink printing
+1972
+Thermal-transfer printing
+1981
+3D printing
+1986
+Digital printing
+1991
+v
+t
+e
+Offset printing (offset lithography) is a common printing technique in which the inked image is transferred (or "offset") from a plate to a rubber blanket and then to the printing surface. When used in combination with the lithographic process, which is based on the repulsion of oil and water, the offset technique employs a flat (planographic) image carrier. Ink rollers transfer ink to the image areas of the image carrier, while a water roller applies a water-based film to the non-image areas.
+The modern "web" process feeds a large reel of paper through a large press machine in several parts, typically for several meters, which then prints continuously as the paper is fed through.
+Development of the offset press came in two versions: in 1875 by Robert Barclay of England for printing on tin and in 1904 by Ira Washington Rubel of the United States for printing on paper.[1] Rubel's contemporary in Continental Europe was Kašpar Hermann, the author of the offset machine prototype (1904), holder of a patent for an offset disc machine (two rubber transfer rollers facing each other) – rolling-press. In 1907, he successfully started printing in Germany on his Triumph sheetfed offset press.[2]
+History
+[edit]
+Lithography was initially created to be an inexpensive method of reproducing artwork.[3][4] This printing process was limited to use on flat, porous surfaces because the printing plates were produced from limestone.[3] In fact the word "lithograph", which comes from Greek (λιθογραφία), means "an image from stone" or "written in stone".[5]
+Harris-Seybold lithographic press in use
+The first rotary offset lithographic printing press was created in England and patented in 1875 by Robert Barclay.[3] This development combined mid-19th century transfer printing technologies and Richard March Hoe's 1843 rotary printing press—a press that used a metal cylinder instead of a flat stone.[3] The offset cylinder was covered with specially treated cardboard that transferred the printed image from the stone to the surface of the metal. Later, the cardboard covering of the offset cylinder was changed to rubber,[3] which is still the most commonly used material.
+As the 19th century closed and photography became popular, many lithographic firms went out of business.[3] Photoengraving, a process that used halftone technology instead of illustration, became the primary aesthetic of the era. Many printers, including Ira Washington Rubel of New Jersey, were using the low-cost lithograph process to produce copies of photographs and books.[6] Rubel discovered in 1901—by forgetting to load a sheet—that printing from the rubber roller, instead of the metal, made the printed page clearer and sharper.[6] After further refinement, the Potter Press Printing Company in New York produced a press in 1903.[6] By 1907 the Rubel offset press was in use in San Francisco.[7]
+The Harris Automatic Press Company also created a similar press around the same time. Charles and Albert Harris modeled their press "on a rotary letter press machine".[8][full citation needed]
+Newspaper publisher Staley T. McBrayer invented the Vanguard web offset press for newspaper printing, which he unveiled in 1954 in Fort Worth, Texas.[9]
+Modern offset printing
+[edit]
+One of the important functions in the printing process is prepress production. This stage makes sure that all files are correctly processed in preparation for printing. This includes converting to the proper CMYK color model, finalizing the files, and creating plates for each color of the job to be run on the press.[10]
+Offset lithography is one of the most common ways of creating printed materials. A few of its common applications include: newspapers, magazines, brochures, stationery, and books. Compared to other printing methods, offset printing is best suited for economically producing large volumes of high quality prints in a manner that requires little maintenance.[11] Many modern offset presses use computer-to-plate systems as opposed to the older computer-to-film work flows, which further increases their quality.
+The 910-ton printing presses at the Las Vegas Review-Journal were the largest in the world when installed in 2000.
+There are two types of offset printing: wet offset and waterless offset. Wet offset lithography uses a mix of wetting fluids (dampening solutions) to manage ink adhesion and to protect non-image areas. Waterless offset lithography employs a different method where a plate's non-image areas are protected via a layer of ink-repellent silicone. Waterless offset lithography is newer, invented in the 1960s by 3M. It was later sold and commercialized by Toray.[12]
+Advantages of offset printing compared to other printing methods include:
+Consistent high image quality. Offset printing produces sharp and clean images and type more easily than, for example, letterpress printing; this is because the rubber blanket conforms to the texture of the printing surface;
+Quick and easy production of printing plates;
+Longer printing plate life than on direct litho presses because there is no direct contact between the plate and the printing surface. Properly developed plates used with optimized inks and fountain solution may achieve run lengths of more than a million impressions;
+Cost. Offset printing is the cheapest method for producing high quality prints in commercial printing quantities;
+Ability to adjust the amount of ink on the fountain roller with screw keys. Most commonly, a metal blade controls the amount of ink transferred from the ink duct to the fountain roller. By adjusting the screws, the operator alters the gap between the blade and the fountain roller, increasing or decreasing the amount of ink applied to the roller in certain areas. This consequently modifies the density of the color in the respective area of the image. On older machines one adjusts the screws manually, but on modern machines the screw keys are operated electronically by the printer controlling the machine, enabling a much more precise result.[13]
+Disadvantages of offset printing compared to other printing methods include:
+Slightly inferior image quality compared to rotogravure or photogravure printing;
+Propensity for anodized aluminum printing plates to become sensitive (due to chemical oxidation) and print in non-image–background areas when developed plates are not cared for properly;
+Time and cost associated with producing plates and printing press setup. As a result, very small quantity printing jobs may now use digital offset machines.
+Every printing technology has its own identifying marks, and offset printing is no exception. In text reproduction, the type edges are sharp and have clear outlines. The paper surrounding the ink dots is usually unprinted. The halftone dots can be hexagonal though there are different screening methods.[14]
+Side view of the offset printing process. Multiple ink rollers are used to distribute and homogenize the ink.[15]
+Process variations
+[edit]
+Several variations of the printing process exist:
+Blanket-to-blanket
+A printing method in which both sides of a sheet of paper are printed simultaneously, with two blanket cylinders per colour; a sheet of paper is passed between them, with each cylinder printing on one side of it.[16][full citation needed]
+Blanket-to-blanket presses are also called perfecting or duplex presses because they print on both sides of the sheet at the same time.[17] There is no impression cylinder because the opposite blanket cylinders act as impression cylinders to each other during print production. This method is most used on offset presses designed for envelope printing. There are also two plate cylinders per colour on the press. Web and sheet-fed offset presses are similar in that many of them can also print on both sides of the paper in one pass, making it easier and faster to print duplex.
+Blanket-to-steel
+A printing method similar to a sheet offset press; except that the plate and cylinder pressures are quite precise. Actual squeeze between plate and blanket cylinder is optimal at .005 in (0.13 mm); as is the squeeze or pressure between the blanket cylinder and the substrate.[18] Blanket-to-steel presses are considered one-color presses. In order to print the reverse side, the web is turned over between printing units by means of turning bars.[18] The method can be used to print business forms, computer letters and direct mail advertising.
+Variable-size printing
+A printing process that uses removable printing units, inserts, or cassettes for one-sided and blanket-to-blanket two-sided printing.[18]
+Keyless offset
+A printing process that is based on the concept of using fresh ink for each revolution by removing residual inks on the inking drum after each revolution.[18] It is suitable for printing newspapers.
+Dry offset printing
+A printing process which uses a metal backed photopolymer relief plate, similar to a letterpress plate, but, unlike letterpress printing where the ink is transferred directly from the plate to the substrate, in dry offset printing the ink is transferred to a rubber blanket before being transferred to the substrate. This method is used for printing on injection moulded rigid plastic buckets, tubs, cups and flowerpots.
+Plates
+[edit]
+Negative lithographic printing plate
+Materials
+[edit]
+The plates used in offset printing are thin, flexible, and usually larger than the paper size to be printed. Two main materials are used:
+Metal plates, usually aluminum, although sometimes they are made of multi-metal, paper, or plastic.[19]
+Polyester plates, which are much cheaper and can be used in place of aluminum plates for smaller formats or medium quality jobs, as their dimensional stability is lower.[19]
+Computer to plate
+[edit]
+Main article: Computer to plate
+Computer-to-plate (CTP) is a newer technology which replaced computer-to-film (CTF) technology, and that allows the imaging of metal or polyester plates without the use of film. By eliminating the stripping, compositing, and traditional plate making processes, CTP altered the printing industry, which led to reduced prepress times, lower costs of labor, and improved print quality.
+Most CTP systems use thermal CTP or violet technologies. Both technologies have the same characteristics in terms of quality and plate durability (for longer runs). However, the violet CTP systems are often cheaper than thermal ones, and thermal CTP systems do not need to be operated under yellow light.
+Thermal CTP involves the use of thermal lasers to expose or remove areas of coating while the plate is being imaged. This depends on whether the plate is negative, or positive working. These lasers are generally at a wavelength of 830 nm, but vary in their energy usage depending on whether they are used to expose or ablate material. Violet CTP lasers have a much shorter wavelength, 405–410 nm. Violet CTP is "based on emulsion tuned to visible light exposure".[20]
+Another process is the computer-to-conventional plate (CTCP) system in which conventional offset plates can be exposed, making it an economical option.
+Sheet-fed offset
+[edit]
+"Sheetfed" redirects here. For the type of image scanner, see Image scanner § Sheetfed.
+Roland Favorit RF01 sheet-fed offset press
+Ryobi 4 color offset press
+Sheet-fed refers to individual sheets of paper or rolls being fed into a press via a suction bar that lifts and drops each sheet onto place. A lithographic ("litho" for short) press uses principles of lithography to apply ink to a printing plate, as explained previously. Sheet-fed litho is commonly used for printing of short-run magazines, brochures, letter headings, and general commercial (jobbing) printing. In sheet-fed offset, "the printing is carried out on single sheets of paper as they are fed to the press one at a time". Sheet-fed presses use mechanical registration to relate each sheet to one another to ensure that they are reproduced with the same imagery in the same position on every sheet running through the press.[21][full citation needed]
+Offset duplicators
+[edit]
+In the United States, an offset press with paper size up to 12 in × 18 in (300 mm × 460 mm), is classified as a duplicator instead of a press. Offset duplicators are used for fast, good quality reproduction of one-color and two-color copies in sizes up to 12 in × 18 in (300 mm × 460 mm).[18] Popular models were made by A. B. Dick Company, Multilith, and the Chief and Davidson lines made by A.T.F.-Davidson. Offset duplicators are made for fast and quick printing jobs; printing up to 12,000 impressions per hour. They are able to print business forms, letterheads, labels, bulletins, postcards, envelopes
+Feeder system
+[edit]
+The feeder system is responsible for making sure paper runs through the press correctly. This is where the substrate is loaded and then the system is correctly set up to the certain specifications of the substrate to the press.[22][full citation needed]
+Printing–inking system
+[edit]
+The Printing Unit consists of many different systems. The dampening system is used to apply dampening solution to the plates with water rollers. The inking system uses rollers to deliver ink to the plate and blanket cylinders to be transferred to the substrate. The plate cylinder is where the plates containing all of the imaging are mounted. Finally, the blanket and impression cylinders are used to transfer the image to the substrate running through the press.[23][full citation needed]
+Delivery system
+[edit]
+The delivery system is the final destination in the printing process while the paper runs through the press. Once the paper reaches delivery, it is stacked for the ink to cure in a proper manner. This is the step in which sheets are inspected to make sure they have proper ink density and registration.
+Slur
+[edit]
+Production or impact of double image in printing is known as slur.[24][verification needed]
+Web-fed offset
+[edit]
+Web-fed refers to the use of rolls (or "webs") of paper supplied to the printing press.[25][full citation needed] Offset web printing is generally used for runs in excess of five or ten thousand impressions. Typical examples of web printing include newspapers, newspaper inserts or ads, magazines, direct mail, catalogs, and books. Web-fed presses are divided into two general classes: cold-set (or non-heat-set) and heat-set offset web presses, the difference being how the inks dry. Cold web offset printing dries through absorption into the paper, while heat-set utilizes drying lamps or heaters to cure or "set" the inks. Heat-set presses can print on both coated (slick) and uncoated papers, while cold-set presses are restricted to uncoated paper stock, such as newsprint. Some cold-set web presses can be fitted with heat dryers, or ultraviolet lamps (for use with UV-curing inks), thus enabling a newspaper press to print color pages heat-set and black & white pages cold-set.
+Web offset presses are beneficial in long run printing jobs, typically press runs that exceed 10,000 or 20,000 impressions. Speed is a determining factor when considering the completion time for press production; some web presses print at speeds of 3,000 feet (910 meters) per minute or faster. In addition to the benefits of speed and quick completion, some web presses have the inline ability to cut, perforate, and fold.
+Heat-set web offset
+[edit]
+This subset of web offset printing uses inks which dry by evaporation in a dryer typically positioned just after the printing units; it is typically done on coated papers, where the ink stays largely on the surface, and gives a glossy high contrast print image after the drying. As the paper leaves the dryer too hot for the folding and cutting that are typically downstream procedures, a set of "chill rolls" positioned after the dryer lowers the paper temperature and sets the ink. The speed at which the ink dries is a function of dryer temperature and length of time the paper is exposed to this temperature. This type of printing is typically used for magazines, catalogs, inserts, and other medium-to-high volume, medium-to-high quality production runs.
+Cold-set web offset
+[edit]
+This is also a subset of web offset printing, typically used for lower quality print output. It is typical of newspaper production. In this process, the ink dries by absorption into the underlying paper. A typical coldset configuration is often a series of vertically arranged print units and peripherals. As newspapers seek new markets, which often imply higher quality (more gloss, more contrast), they may add a heatset tower (with a dryer) or use UV (ultraviolet) based inks which "cure" on the surface by polymerization rather than by evaporation or absorption.
+Sheet-fed vs. web-fed
+[edit]
+Sheet-fed presses offer several advantages. Because individual sheets are fed through, a large number of sheet sizes and format sizes can be run through the same press. In addition, waste sheets can be used for make-ready (which is the testing process to ensure a quality print run). This allows for lower cost preparation so that good paper is not wasted while setting up the press, for plates and inks. Waste sheets do bring some disadvantages as often there are dust and offset powder particles that transfer on to the blankets and plate cylinders, creating imperfections on the printed sheet. This method produces the highest quality images.
+Web-fed presses, on the other hand, are much faster than sheet-fed presses, with speeds up to 80,000 cut-offs per hour (a cut-off is the paper that has been cut off a reel or web on the press; the length of each sheet is equal to the cylinder's circumference). The speed of web-fed presses makes them ideal for large runs such as newspapers, magazines, and comic books. However, web-fed presses have a fixed cut-off, unlike rotogravure or flexographic presses, which are variable.
+Inks
+[edit]
+Further information: Offset ink
+Offset printing uses inks that, compared to other printing methods, are highly viscous. Typical inks have a dynamic viscosity of 40–100 Pa·s.[26]
+There are many types of paste inks available for utilization in offset lithographic printing and each have their own advantages and disadvantages. These include heat-set, cold-set, and energy-curable (or EC), such as ultraviolet- (or UV-) curable, and electron beam- (or EB-) curable. Heat-set inks are the most common variety and are "set" by applying heat and then rapid cooling to catalyze the curing process. They are used in magazines, catalogs, and inserts. Cold-set inks are set simply by absorption into non-coated stocks and are generally used for newspapers and books but are also found in insert printing and are the most economical option. Energy-curable inks are valued for their instant curing and vibrant color reproduction, especially on uncoated stocks, and are set by the application of light energy. They require specialized equipment such as inter-station curing lamps, and are usually more expensive than conventional offset litho inks.[27]
+Letterset inks are mainly used with offset presses that do not have dampening systems and use imaging plates that have a raised image.[28]
+Waterless inks are heat-resistant and are used to keep silicone-based plates from showing toning in non-image areas. These inks are typically used on waterless Direct Imaging presses.[28]
+Single fluid inks are newer inks that use a process allowing lithographic plates on a lithographic press without using a dampening system during the process.[28]
+In industry
+[edit]
+Offset lithography became the most popular form of commercial printing from the 1950s ("offset printing"). Substantial investment in the larger presses required for offset lithography was needed, and had an effect on the shape of the printing industry, leading to fewer, larger, printers. The change made a greatly increased use of colour printing possible, as this had previously been much more expensive. Subsequent improvements in plates, inks, and paper have further refined the technology of its superior production speed and plate durability. In 2003 lithography was described as the primary printing technology used in the U.S.; most often as offset lithography, "responsible for over half of all printing using printing plates".[29]
+See also
+[edit]
+Spot color
+Variable data printing
+Printing press
+CMYK color model
+Prepress
+Flexography
+Gravure printing
+Digital printing
+Screen printing
+References
+[edit]
+↑ "offset printing (printing technique)". Encyclopædia Britannica. Retrieved 2013-11-24.
+↑ Stejskalova, Helena (14 November 2016). "Ofsetová tisková technika: Přišla na svět díky zapomnětlivosti?". EpochaPlus. No. Podzim. Retrieved 30 December 2022.
+1 2 3 4 5 6 Meggs, Philip B. (1998). A History of Graphic Design (Third ed.). John Wiley & Sons, Inc. pp. 146–150. ISBN 978-0-471-29198-5.
+↑ Carter, Rob, Ben Day, Philip Meggs. Typographic Design: Form and Communication, Third Edition. (2002) John Wiley & Sons, Inc. p 11
+↑ "Lithograph". Museum Escher in The Palace. Escher in The Palace. Archived from the original on 2025-10-15. Retrieved 2026-02-03.
+1 2 3 Howard, Nicole (2005). The book: the life story of a technology. Greenwood Publishing Group. pp. 140–148. ISBN 0-313-33028-X.
+↑ "Rubel Offset Lithographic Press". HistoryWired: A few of our favorite things. Smithsonian Institution. Retrieved 30 Sep 2012.
+↑ "Short History of Offset Printing"
+↑ "Staley McBrayer, 92; Inventor of Offset Press for Newspaper Printing". Associated Press. April 18, 2002. Retrieved October 19, 2017 – via Los Angeles Times.
+↑ "What is Offset Printing? Differences Between Offset and Digital Printing". Refine Packaging. 2020-10-20. Retrieved 2022-07-09.
+↑ Kipphan, Helmut (2001). Handbook of print media: technologies and production methods (Illustrated ed.). Springer. p. 354. ISBN 3-540-67326-1.
+↑ "History of Waterless Printing". Classic Colours. Retrieved 5 January 2023.
+↑ "Printing Process Explained - Lithography". Dynodan.com. Retrieved 2012-11-15.
+↑ Johansson, Kaj; Lundberg, Peter; Ryberg, Robert (2007). A guide to graphic print production (second ed.). Wiley. p. 353. ISBN 978-0-471-76138-9.
+↑ Kipphan, Helmut (2001). Handbook of print media: technologies and production methods (Illustrated ed.). Springer. pp. 130–144. ISBN 3-540-67326-1.
+↑ Commercial Color Offset Printing – A Compendium of Commercial Printing Terminology
+↑ Michael Bruno; Frank Romano; Michael Riordan (2003). Pocket Pal - A Graphic Arts Production Handbook. INTERNATIONAL PAPER CO. p. 137.
+1 2 3 4 5 Romano & Riordan 139–141
+1 2 Kipphan 209
+↑ Bruno, Romano and Riordan 126
+↑ "What is Offset Printing"[which?]
+↑ DeJidas & Destree, 2005, p. 55-57
+↑ DeJidas & Destree, 2005, p. 143
+↑ AMAN-2008
+↑ Spectrum Printers
+↑ Kipphan, Helmut (2001). Handbook of print media: technologies and production methods (Illustrated ed.). Springer. p. 137. ISBN 3-540-67326-1.
+↑ Henry, Patrick (4 December 2019). "The Light Fantastic: LED-UV In the Offset Pressroom". Printing Impressions. NAPCO Media. Archived from the original on 22 July 2025. Retrieved 16 November 2026.
+1 2 3 Romano & Riordan 160
+↑ Bruno, Romano and Riordan 137
+Further reading
+[edit]
+"Offset Printing". Encyclopædia Britannica. Retrieved March 22, 2004, from Encyclopædia Britannica Premium Service.
+Hird, Kenneth F. (2000). Offset Lithographic Technology. Tinley Park, Illinois: Goodheart - Willcox. ISBN 978-1-56637-621-1.
+External links
+[edit]
+Wikimedia Commons has media related to Offset printing.
+v
+t
+e
+Self-publishing
+Self-publishing
+companies
+Blurb
+CreateSpace (Amazon)
+Darkside
+DiggyPOD
+FastPencil
+FriesenPress
+Lightning Source
+Llumina Press
+Lulu
+Notion Press
+Self Publish, Be Happy
+Smashwords
+Trafford Publishing
+Wattpad
+Xlibris
+Xulon Press
+Self-publishing
+e-book platforms
+Amazon Kindle Direct Publishing
+Apple App Store
+Barnes & Noble
+Blurb
+Bookmate
+Kobo Writing Life
+Lightning Source
+Lulu
+Scribd
+Shōsetsuka ni Narō
+Smashwords
+Wattpad
+Xlibris
+Xulon Press
+E-book digital
+distribution
+platforms
+Active
+Amazon Kindle
+Apple Book Store
+Archive of Our Own
+Barnes & Noble Nook
+FanFiction.Net (aka Fiction Press)
+Google Play Books
+Hoopla Digital
+Kindle Direct Publishing
+Kindle Store
+Kobo
+Lulu
+NoiseTrade
+OverDrive
+PocketBook Reader
+Scribd
+Smashwords
+Wattpad
+Wikibooks
+Discontinued
+Sony Reader
+Oyster
+Pronoun
+Vanity publishers
+(authors pay to
+have their
+books published)
+America Star Books
+American Biographical Institute
+AuthorHouse
+Author Solutions
+Dorrance Publishing
+Famous Poets Society
+iUniverse
+Poetry.com
+International Library of Poetry
+Tate Publishing & Enterprises
+Vantage Press
+Xlibris
+Xulon Press
+Print on
+demand books
+America Star Books
+AuthorHouse
+DiggyPOD
+Espresso Book Machine
+Lightning Source
+Llumina Press
+Lulu
+Trafford Publishing
+Xlibris
+Self-printing
+products and
+custom
+merchandise
+CafePress
+Custom Ink
+Etsy
+Redbubble
+RushOrderTees
+Shopify
+Shutterfly
+Spreadshirt
+TeePublic
+Spring
+Vistaprint
+Zazzle
+Related topics
+3D printing
+3D printing marketplace
+Accessible publishing
+Alternative media
+Amateur press association
+Article processing charge
+Association of Little Presses
+Author mill
+Bill Bird
+Bootleg recording
+British small press comics
+Custom media
+Desktop publishing
+Digital printing
+Dōjin
+Dynamic publishing
+Fan fiction
+Fanzine
+Independent music
+List of English language small presses
+List of literary magazines
+List of self-publishing companies
+Literary presses
+Magnitizdat
+Mass customization
+Mimeo Revolution
+Offset printing
+Personalization
+Predatory open access publishing
+Print on demand
+Private press
+Samizdat
+Self Publish, Be Happy
+Category:Self-published books
+Category:Self-publishing companies
+Category:Self-publishing online stores
+Self publishing
+Small magazine/little magazine
+Small press
+Small Press Distribution
+Vanity award
+Vanity gallery
+Vanity label
+Vanity press
+Variable data printing
+Web-to-print
+Web fiction
+Publishing
+Self-publishing
+Authority control databases
+International
+GND
+National
+United States
+France
+BnF data
+Japan
+Czech Republic
+Israel
+Other
+Yale LUX
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Offset_printing&oldid=1386073870"
+Categories:
+1903 introductions
+Planographic printing
+Printing technology
+Typography
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+All articles with incomplete citations
+Articles with incomplete citations from January 2026
+All articles with specifically marked weasel-worded phrases
+Articles with specifically marked weasel-worded phrases from December 2011
+All pages needing factual verification
+Wikipedia articles needing factual verification from October 2018
+Commons category link from Wikidata
+This page was last edited on 16 November 2026, at 19:42 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Offset printing
+49 languages
+Add topic

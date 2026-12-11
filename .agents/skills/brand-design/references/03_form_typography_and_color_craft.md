@@ -22,10 +22,10 @@ Before writing ANY Stage 3A prompt or SVG path spec, **inspect the Hero Taste An
 5. **Restraint Budget (`<= 2` Graphic Moves):** Never jam 3–4 items together. Limit every symbol concept to **at most 2 graphic elements** (e.g., 1 asymmetric vessel silhouette + 1 bold negative cut, OR 1 integrated letterform counter + 1 clean accent). If an element does not strengthen the 1-sentence idea, delete it.
 6. **Chroma & Ground Discipline:** Match the anchor's real color temperature and saturation — e.g., muted earthy umber `#3E3524` / terracotta `#C64D2B` / oat cream `#F2ECE1`, vs. vivid category subversion (`pulsewave` / `zestly`) — never letting default neon orange/AI gradients sneak in.
 
-### Form Polarity Axes (Lock Before Stage 3A Prompting)
-- **Solid vs. Line:** Choose **Solid** fills for high distance legibility, small avatars (`<= 48px`), and rough print substrates; reserve **Line** marks for secondary UI/interior signage or ensure stroke width stays bold enough when scaled down. Never pair thin hairline icons with heavy solid logotypes without weight compensation.
-- **Sharp vs. Round:** Sharp/acute geometry projects authority, speed, or edge; rounded contours signal warmth and approachability. Match corner sharpness deliberately to `Brand Adjectives` rather than defaulting to generic rounding.
-- **Asymmetric Tension:** Break sterile bilateral mirroring via subtle weight, height, or detail offsets so the eye keeps moving across the composition.
+### Form Polarity Locks (Stage 3A Pre-Prompt)
+- **Solid vs. Line:** Use **Solid** fills whenever primary touchpoints include outdoor signage, `<= 48px` avatars, or uncoated/kraft print. Use **Line** marks only when all strokes are `>= 1/12` of mark height (`>= 1.5pt` at minimum print size) and within `0.75×–1.35×` of the paired wordmark's main stem width.
+- **Sharp vs. Round Radii:** Lock corners across symbol and wordmark to either **Sharp** (`R = 0`) or **Rounded** (`R >= 1/20` of primary stem/module width) — never mix uncalibrated radii within one mark.
+- **Asymmetry Rule (Handmade Lanes):** For `papercut_craft`, `fluid_ink_clay`, and `woodcut_editorial` lanes, forbid bilateral mirror cloning (`0` `scale(-1, 1)` mirrored halves).
 
 ---
 
@@ -52,8 +52,8 @@ Lock **`Wordmark Mode`** explicitly in `BRIEF.md` at Gate 2:
 4. Full custom draw (`custom_bezier` / constructed SVG paths) — impossible to forge by typing a stock system font.
 
 *Mandatory Stage 3B Verification:* **Companion Google Fonts (`SIL OFL`)** used for menus, packaging specs, pricing tables (`tabular-nums`), and UI MUST be verified deterministically with `verify_google_fonts.py --brief <project_dir>/BRIEF.md` *before* proposing them on Stage 3B Concept Boards (ensuring required subsets such as `vietnamese` or `latin` + static `glyf` outlines exist).
-- **Type Integrity Bans (`ttf_derived` & Display):** Never distort type via non-uniform horizontal/vertical scaling, fake sloped romans in place of true italics, outline strokes that choke letter counters, or raster/filter effects; choose native condensed/bold/italic cuts and edit anchor geometry cleanly.
-- **Companion Font & Numeral Pairing:** Select body families with true italics and `>= 2–3` usable weights; never pair two near-identical serifs in one layout. Use **lining/tabular figures** with `ALL CAPS` and pricing tables, and **oldstyle figures** inside running mixed-case prose when available. When mixing serif and sans inline, scale the sans down slightly (and true serif italics up `~0.5pt` if optically light) for uniform typographic color.
+- **Type Integrity Bans (`ttf_derived` & Display):** Forbid non-uniform scaling (`scaleX != scaleY`), synthetic oblique shear (`skewX` or CSS `oblique` on roman), outline `<stroke>` thickening on glyph paths, and raster/SVG filter effects.
+- **Companion Font & Numeral Rules:** (1) Body font family **MUST** ship a native `italic` static TTF and `>= 2` roman weights (`400` + `600`/`700`); (2) use **at most `1` serif family** per brand system (`0` serif-on-serif pairings); (3) apply `lining-nums tabular-nums` to `ALL CAPS` headings, prices, and tables, and `oldstyle-nums proportional-nums` only to mixed-case running prose; (4) when mixing inline sans-serif words inside serif body copy, set sans font-size to **`92–96%`** of serif size (and bump serif italic by **`+0.5pt`** in print body specs if its `x-height` is `< 95%` of roman).
 
 ---
 
@@ -62,12 +62,12 @@ Lock **`Wordmark Mode`** explicitly in `BRIEF.md` at Gate 2:
 1. **Subvert Category Camouflage:** List the dominant colors of `05_surface_benchmarks/` (e.g., bank blue in fintech, pale pastel cream on white GrabFood tiles) and forbid any primary mark ink that camouflages against target substrates.
 2. **1–2 Hero Hues + Companion Neutral:** Keep primary marks printable in `<= 2` active spot inks + neutral ground/ink (`>75%` of `1,432` commercial marks use `<= 3` colors).
 3. **Value Separation Check:** Colors equal in HSV brightness vibrate and turn muddy in greyscale or low-light storefronts. Ensure `>= 3:1` luminance contrast (`>= 4.5:1` for menu/UI copy) across every approved ground (`light_bg`, `dark_bg`, transparent cup liquid matrices).
-4. **Stepped Gradation Over Smooth Fades:** When dimensional color transition is justified, quantize smooth gradients into `3–5` discrete stepped tonal bands so transitions stay crisp at small scale and reproduce predictably across RGB and CMYK.
-5. **Ambient Shift, Chromatic Vibration & Press Darkening:** Complex hues (violets, pale yellows) shift more under store lighting than pure primaries — verify physical proofs under target lighting. Never butt max-chroma complementaries at equal value/area without neutral separation, and anticipate **`~5%` ink darkening** on commercial packaging press runs.
+4. **Stepped Tonal Bands (`0` Smooth Gradients):** Quantize any multi-tone brand graphic transition into **`3–5` discrete solid color bands** (`0` `<linearGradient>` or `<radialGradient>` elements).
+5. **Complementary Separation & Packaging `-5%` Press Spec:** Never place two high-chroma (`HSV S >= 0.75`) complementary colors edge-to-edge when their relative luminance difference is `< 0.15` (`contrast < 3:1`) — separate them with a neutral gap/border or shift one color's luminance until contrast is `>= 3:1`. On commercial offset/flexo packaging color specs, record a **`-5%` CMYK tint compensation** note for press dot-gain.
 
 ---
 
 ## 5. Graphic Devices & Derived Brand Patterns (Stage 3B System)
 
-1. **Aspect-Matched Containment (`Graphic Device`):** When a multi-edge mark requires separation from photography, patterns, or cluttered signage, enclose it inside a simple geometric carrier (`circle` for projecting/outdoor signage, `square/rectangle` for rectangular UI and print) whose **aspect ratio matches the logo's footprint** (square mark → square carrier; wide wordmark → horizontal carrier) with uniform optical margin.
-2. **Non-Tessellated Brand Patterns:** Derive scalable identity patterns from geometric primitives of the approved mark, favoring `45°` rotated diamonds, triangular, or hexagonal grids with unit/color variation over monotonous square grids or uniform tessellations. Keep contrast balanced and avoid heavy 4-color CMYK ink oversaturation on print collateral.
+1. **Aspect-Matched `Graphic Device` (Carrier):** When placing a multi-edge mark over photography or busy patterns, enclose it in a solid `circle` (only when mark `W:H` is `0.85–1.15`) or `rectangle/pill` whose aspect ratio stays within **`±25%`** of the mark's `W:H`, with equal padding **`>= 1×`** primary stem/module width on all sides.
+2. **Brand Pattern Grid & Ink Cap:** Build identity patterns on `45°` diamond, `60°` triangular, or hexagonal grids — or alternate motif rotation/color across adjacent cells (`0` unvaried `0°` square-tile repeats) — and cap print pattern colors at **`TAC <= 280%`**.

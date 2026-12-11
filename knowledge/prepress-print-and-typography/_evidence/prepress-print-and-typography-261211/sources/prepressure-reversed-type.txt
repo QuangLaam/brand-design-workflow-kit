@@ -1,0 +1,239 @@
+Source-URL: https://www.prepressure.com/design/basics/reversed-type
+Fetched: 2026-12-11T12:43:12+00:00
+
+Skip to content
+Prepressure
+Prepress, printing, PDF, PostScript, fonts and stuff…
+☰
+Home
+Design
+Prepress
+Printing
+Finishing
+Printing Dictionary
+Fonts
+PostScript
+PDF
+JDF
+Library
+Blog
+Home » Design » Design basics » Reversed type or knockout text
+Search for:
+Reversed type or knockout text
+Reversed type refers to text that has a light color on a darker background. When white text is set on a black background, the text is ‘knocked out’ and the paper shines through, hence the term ‘knockout text’. Reversed type doesn’t have to be white. The term is also used for text with a light color on a darker colored background.
+Reversed type is often used to emphasize text. Because the use of dark background colors draws the attention of the reader, it should only be used sparingly on a page.
+Usability research has shown that people sometimes ignore reversed type because they fail to notice the text. To avoid that people overlook the text in a reversed heading, it is a good idea to repeat its content in the text that follows.
+Technical considerations when using reversed type
+When reversed type gets printed, the ink has a tendency to spread into the type.
+The text should be large enough. Most offset printers recommend that reversed type is at least 10 points (or even 12 points for newspapers). Some printing processes (e.g. short-run digital prints) may support smaller font sizes such as 8 points.
+If you use a serif font, some of the sharp edges of the serifs may disappear. Some serif fonts have thin horizontal strokes that may clog up. In general, sans serif fonts are more suitable for reversed type.
+If the typeface you want to use is available in different weights, choosing a bold or black variant is a good idea. With thicker stems and strokes, the spreading of ink has less effect on the legibility of the text. As a general rule, make sure that the thinnest lines have a minimum thickness of 0.5 points or 0.15 millimeters.
+Don’t use script fonts for reversed type. Usually, these typefaces are so delicate that the printed result will be unreadable.
+When the background gets printed in more than one color, trapping can become an issue. Trapping is a technique that is used to minimize the effects of printing colors that are not printed in perfect registration. Imagine you use rich black for reversed type but no trapping is applied and the cyan color is printed slightly out of register. The end result could look like this.
+Usually the prepress team of a printer or service bureau will trap the job to avoid the above issue. Sometimes, however, they cannot do this so easily, for instance when you create reversed type in Photoshop by putting outlined white text on top of a photograph. It is better not to reverse text inside bitmap images. Designers need to be aware that reversed type can be more difficult to print. In case of doubt contact the printer for advice.
+If the reversed text is fairly small, has a color and the job will be printed using a coarse screen ruling (like with newsprint), it is better to use flat tints or a color mix in which the dominant colors are at least 70 percent. This makes sure that the dots of the screening don’t break up the character shapes of the text, as I’ve tried to illustrate below.
+Additional considerations
+Increase the leading between lines of reversed type to improve the legibility of the text. Sometimes it also helps to increase the letter space a bit.
+Add a drop shadow to type that is reversed on a busy photograph. It will make the text stand out a bit more on the cluttered background.
+Make sure there is enough contrast between the text and the background.
+Other sources of information
+The Simpleton has a nice article about using reversed type for headings or lists.
+2 thoughts on “Reversed type or knockout text”
+Donald A Gier says:
+June 16, 2024 at 11:13 pm
+I am writing a document of considerable length. I have about 22 in the computer at this time writing in 10 or 11 point type. I opened the document recently to continue writing and discovered that what I had written was in “knock out text” or reversed type. I don’t know how this change in style came about, but now I am having trouble finding how to get back into a conventional style, black on white. I am using a HP desk top tower computer with a standard OS and windows 365. Can you give me some direction on how to accomplish this.
+Reply
+Cynthia E. Lyle, Ed.D. says:
+November 7, 2021 at 2:59 am
+Th!ank you, thank you, thank you for your advice about reversed type. There is a veritable plague of it going around in publications of all types nowadays, and it drives me crazy! I would love to refer every writer and editor around to your article. I am a retired professor of Technical Writing and Business Communication. I don’t know why no one is teaching students these rules
+Reply
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Δ
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Related Posts
+None found
+Popular Pages
+Character, symbol & sign names
+Printing processes
+Most important fonts
+PDF Metadata
+PDF Page Boxes
+Paper Sizes
+Bitmap versus Vector
+RAID 0, 1, 5, 6 & 10
+Recently Updated
+History of print: 1400 – 1499
+The 2020 archive
+Name that character
+Printing museums
+Off-topic: Flight Simulator trips
+Photochrome prints
+Apogee Prepress
+1971 – Compuwriter & Harris
+Offset printing ink
+Printing money
+Navigation
+Home
+Design
+Basics
+Troublefree Output
+Troubleshoot InDesign
+Prepress
+Workflow Systems
+Prepress History
+Printing
+Printed Products
+Printing Industry
+Printing Processes
+History of Printing
+Printing Museums
+Print trivia
+Finishing
+Folding
+Perfect Binding
+Printing Dictionary
+A – ‘A2′ to ‘azure’
+B – ‘back lining’ to ‘byline’
+C – ‘C1S’ to ‘cyan’
+D – ‘Dagger’ to ‘Dye’
+E – ‘E-13B’ to ‘extension’
+F – ‘face’ to ‘fuzzy font’
+G – ‘GAA’ to ‘gutter’
+H – ‘hairline’ to ‘hyphen’
+I – ‘IBC’ to ‘ivory board’
+J – ‘jacket’ to ‘justify’
+K – ‘kanji’ to ‘KS/KSSM’
+L – ‘L*A*B’ to ‘LZW’
+M – ‘Mac’ to ‘M weight’
+N – ‘nameplate’ to ‘#’
+O – ‘OBC’ to ‘Ozalid’
+P – ‘packing’ to ‘pyroxylin’
+Q – ‘QC’ to ‘quire’
+R – ‘ragged’ to ‘runout’
+S – ‘saddle’ to ‘Syquest’
+T – ‘tabloid’ to ‘typo’
+U – ‘UCA’ to ‘UV’
+V – ‘vacuum’ to ‘VRML’
+W – ‘W&B’ to ‘WYSIWYG’
+X – ‘X.25′ to ‘xylography’
+Y – ‘YAG’ to ‘YMCK’
+Z – ‘z-axis’ to ‘zymurgy’
+Fonts
+Font Basics
+History Of Fonts
+Interesting Typefaces
+Most Hated Fonts
+PostScript
+PostScript Basics
+PostScript Errors
+History Of PostScript
+PDF
+PDF Basics
+History Of PDF
+JDF
+JDF Basics
+Implementing JDF
+History of JDF
+Library
+File Formats
+Compression Algorithms
+Paper Sizes
+QR Codes
+RAID Storage
+The best backup policy
+Blog
+Rants
+Reviews
+Tips & Tricks
+Photography
+Polls
+Search
+Search for:
+About
+Prepressure is a notebook about prepress, printing and publishing. It covers PDF, fonts, file formats, design and anything else that catches my interest. Thanks for visiting!
+Advertising
+About prepressure.com
+–
+Archives
+–
+Privacy policy
+© 1997-2023 – Laurens Leurs
+A cookie is used to collect visitor statistics. The ads also use one. You are free to leave if you dislike their use.Got itActivate Paranoid Mode

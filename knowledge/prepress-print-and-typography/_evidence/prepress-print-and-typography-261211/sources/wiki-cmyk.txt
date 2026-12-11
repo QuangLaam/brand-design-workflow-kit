@@ -1,0 +1,663 @@
+Source-URL: https://en.wikipedia.org/wiki/CMYK_color_model
+Fetched: 2026-12-11T12:41:17+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Halftoning
+2
+Comparison to CMY
+3
+Other printer color models
+4
+Comparison with RGB displays
+5
+Conversion
+6
+See also
+7
+References
+8
+External links
+Toggle the table of contents
+CMYK color model
+65 languages
+العربية
+Azərbaycanca
+Boarisch
+Беларуская
+Български
+বাংলা
+Brezhoneg
+Català
+Čeština
+Dansk
+Deutsch
+Ελληνικά
+Esperanto
+Español
+Eesti
+Euskara
+فارسی
+Suomi
+Français
+Frysk
+Gaeilge
+Galego
+עברית
+हिन्दी
+Hrvatski
+Magyar
+Հայերեն
+Bahasa Indonesia
+Ido
+Íslenska
+Italiano
+日本語
+한국어
+Kurdî
+Lëtzebuergesch
+Lietuvių
+Latviešu
+Олык марий
+Македонски
+മലയാളം
+Bahasa Melayu
+Nederlands
+Norsk bokmål
+Occitan
+Livvinkarjala
+Polski
+Português
+Română
+Русский
+සිංහල
+Simple English
+Slovenščina
+Shqip
+Српски / srpski
+Svenska
+Тоҷикӣ
+ไทย
+Türkçe
+Татарча / tatarça
+Українська
+اردو
+Tiếng Việt
+吴语
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Subtractive color model used in printing
+"CMYK" redirects here. For the extended play (EP) by James Blake, see CMYK (EP).
+"CMYB" redirects here. For the cMyb gene tree, see MYB (gene).
+Ink used in four-color printing: cyan, magenta, yellow, and black.
+Pairwise combinations of cyan, magenta, and yellow inks produce red, green, and blue. All three combined produce an imperfect black.
+The CMYK color model is a subtractive color model used in color printing as well as describing the printing process. The abbreviation CMYK refers to the four color components used in printing: cyan, magenta, yellow, and black (the key plate).[1]
+In subtractive models, inks reduce the amount of light reflected from a white or light background. White is the color of the substrate, and black results from the combination of inks. This contrasts with additive color models (e.g., RGB color model), where colors are produced by emitting light, white results from combining all primary colors, and black represents the absence of light. The addition of black ink reduces ink consumption and produces more consistent dark tones compared to using cyan, magenta, and yellow alone.
+The CMYK printing process was first implemented in the 1890s for color newspaper illustrations and comic strips.
+Halftoning
+[edit]
+Main article: Halftone
+Diagram showing color halftoning with CMYK separations. The combined halftone pattern appears as a uniform color to the human eye at sufficient viewing distance.
+Halftoning (or screening) allows a printer to produce continuous tones by varying the size and spacing of small ink dots. This creates the perception of intermediate colors between the primary inks. For example, 20% coverage of magenta ink produces a pink tone rather than full magenta.[2][3]
+Without halftoning, CMYK inks would only produce eight colors: the three primaries (cyan, magenta, yellow), the three secondaries (red, green, blue), white, and black.
+Comparison to CMY
+[edit]
+CMYK is an extension of the CMY model, which omits black ink. Black ink is added in four-color printing for several practical reasons:[4]
+The "key" (K) plate provides outlines and text with higher precision than using three inks alone.[5]
+Using black ink reduces ink consumption and drying time, preventing paper distortion or tearing.
+Combining 100% cyan, magenta, and yellow produces a dark but imperfect black; black ink produces more consistent dark tones.
+Black ink is more cost-effective than combining three colored inks.
+A dark area printed with CMY and then overlaid with black is referred to as rich black.[6]
+Techniques such as under color removal, under color addition, and gray component replacement determine the amount of black ink relative to other inks.[7]
+Other printer color models
+[edit]
+CMYK contrasts with spot color printing, where specific inks produce fixed colors. Some presses can combine process and spot colors. High-quality printed materials often require full-color process printing, sometimes augmented with spot colors or metallic inks.[8][9]
+Extended gamut systems (e.g., CMYKOG Hexachrome) increase the range of reproducible colors beyond standard CMYK.[10]
+Comparison with RGB displays
+[edit]
+Comparison of RGB and CMYK gamuts on the CIE 1931 xy chromaticity diagram
+RGB displays emit light and produce additive colors, while CMYK inks absorb light and produce subtractive colors.[11] Each model has a distinct color gamut; colors visible on one may not be reproducible on the other.[12]
+Conversion
+[edit]
+RGB and CMYK are device-dependent; no universal formula converts between them. Color management systems using ICC profiles are required to map between devices accurately. Conversion depends on device gamuts, rendering intents, and factors such as dot gain and Neugebauer primaries.[13]
+Predefined printing standards, such as Specifications for Web Offset Publications, include ICC profiles for software and operating systems.[14]
+Early three-color process (1902)
+Approximation using CMY colors
+See also
+[edit]
+CcMmYK color model
+Cycolor
+RGB color model
+Gray component replacement
+Jacob Christoph Le Blon
+Specifications for Web Offset Publications
+Color management
+Technicolor
+References
+[edit]
+↑ Mixam Print Support: CMYK colour charts and values.
+↑ Kang, Henry R. (1999). Digital Color Halftoning. SPIE Press. p. 1. ISBN 0-8194-3318-7.
+↑ Hibit, Eric (2022-07-29). Color Theory For Dummies. John Wiley & Sons. p. 192. ISBN 978-1-119-89228-1.
+↑ Roger Pring (2000). WWW.Color. Watson–Guptill. p. 178. ISBN 0-8230-5857-3.
+↑ Menegus, Bryan (May 20, 2016). "The Difference Between RGB and CMYK, Explained". Gizmodo. Retrieved October 4, 2020.
+↑ R. S. Hodges (2003). The Guild Handbook of Scientific Illustration. John Wiley and Sons. p. 242. ISBN 0-471-36011-2.
+↑ Kipphan, Helmut, ed. (2001). Handbook of Print Media: Technologies and Production Methods. Springer. p. 87. ISBN 3-540-67326-1.
+↑ Collins, Wayne; Bahr, Alex; Kuo, Gwen (2020). Graphic Design and Print Production Fundamentals. Graphic Communications Open Press. Archived from the original on November 3, 2025. Retrieved December 23, 2025. Process colors are typically used when a design requires full-color printing or when it includes complex images like photographs.
+↑ Davies, Helen (August 3, 2020). "Top 8 Large Format Printing Tips To Achieve High-End Projects". Front Signs. Archived from the original on September 29, 2020. Retrieved October 4, 2020.
+↑ Zeng, Huanzhao (2003). Eschbach, Reiner; Marcu, Gabriel G. (eds.). "3-D Color Separation Maximizing the Printer Gamut". Proceedings of SPIE. Color Imaging VIII: Processing, Hardcopy, and Applications. 5008: 260. doi:10.1117/12.472012.
+↑ Stone, Maureen C. (2003). A Field Guide to Digital Color. A K Peters/CRC Press. p. 11. ISBN 978-1568811611.
+↑ Wyszecki, Günther; Stiles, W. S. (2000). Color Science: Concepts and Methods, Quantitative Data and Formulae (2nd ed.). Wiley-Interscience. p. 174. ISBN 978-0471399186.
+↑ Gaurav Sharma (2003). Digital Color Imaging Handbook. CRC Press. p. 68. ISBN 0-8493-0900-X.
+↑ "KB933845 How to obtain and install the Microsoft Standard CMYK Profile (RSWOP.icm) in Windows Vista". Beta Archive. March 15, 2007. Retrieved 1 September 2023.
+External links
+[edit]
+Wikimedia Commons has media related to CMYK.
+XCmyk – Windows software for CMYK-RGB conversion
+RGB to CMYK converter – Online conversion tool
+Color Space Fundamentals – Animated illustration of RGB vs CMYK
+ICC profile registry – Standard CMYK profiles, paper types, and separation limits
+v
+t
+e
+Color space
+List of color spaces
+Color models
+CAM
+CIECAM02
+iCAM
+CAM16
+CIECAM16
+CIE
+XYZ (1931)
+RGB (1931)
+YUV (1960)
+UVW (1964)
+CIELAB (1976)
+CIELUV (1976)
+CIECAM02
+CIECAM16
+RGB
+RGB color spaces
+sRGB
+rg chromaticity
+Adobe
+Wide-gamut
+ProPhoto
+scRGB
+DCI-P3
+Rec. 601
+SMPTE 240M/"C"
+Rec. 709
+Rec. 2020
+Rec. 2100
+Y′UV
+YUV
+PAL
+YDbDr
+SECAM
+YIQ
+NTSC
+YCbCr
+Rec. 601
+Rec. 709
+Rec. 2020
+Rec. 2100
+ICtCp
+Rec. 2100
+YPbPr
+MAC
+xvYCC
+YCoCg
+Other
+CcMmYK
+CMYK
+ColorADD
+Coloroid
+LMS
+Hexachrome
+HSL, HSV
+HCL
+Imaginary color
+Oklab
+OSA-UCS
+PCCS
+RG
+RYB
+HWB
+YJK
+TSL
+Color systems
+and standards
+ACES
+ANPA
+Colour Index International
+CI list of dyes
+DIC
+Federal Standard 595
+HKS
+ICC profile
+ISCC–NBS
+Munsell
+NCS
+Ostwald
+Pantone
+RAL
+list
+JIS Z8102 [ja]
+For the vision capacities of organisms or machines, see Color vision.
+v
+t
+e
+Photography
+Equipment
+Camera
+Box camera
+light-field
+digital
+field
+instant
+mirrorless
+phone
+pinhole
+press
+rangefinder
+SLR
+still
+TLR
+toy
+view
+Darkroom
+enlarger
+safelight
+Film
+base
+format
+holder
+stock
+available films
+discontinued films
+Filter
+Flash
+beauty dish
+cucoloris
+gobo
+hot shoe
+lens hood
+monolight
+reflector
+snoot
+softbox
+Lens
+long-focus
+prime
+zoom
+wide-angle
+fisheye
+swivel
+telephoto
+Manufacturers
+Monopod
+Movie projector
+Slide projector
+Tripod
+head
+Zone plate
+Terminology
+35 mm equivalent focal length
+Abbreviations list
+Angle of view
+Aperture
+Backscatter
+Black and white
+Chromatic aberration
+Circle of confusion
+Clipping
+Color balance
+Color temperature
+Depth of field
+Depth of focus
+Exposure
+Exposure compensation
+Exposure value
+F-number
+Film format
+35mm
+large
+medium
+Film speed
+Focal length
+Guide number
+Hyperfocal distance
+Lens flare
+Metering mode
+Perspective distortion
+Telephoto compression
+Photograph
+Photographic printing
+Albumen
+Photographic processes
+Reciprocity
+Red-eye effect
+Science of photography
+Shutter speed
+Sync
+Zebra patterning
+Zone System
+Genres
+Abstract
+Aerial
+Aircraft
+Architectural
+Astrophotography
+Banquet
+Candid
+Conceptual
+Conservation
+Cloudscape
+Documentary
+Eclipse
+Ethnographic
+Erotic
+Fashion
+Fine-art
+Fire
+Fireworks
+Forensic
+Glamour
+High-speed
+Landscape
+Monochrome
+Nature
+Neues Sehen
+Nude
+Photojournalism
+Pictorialism
+Pornography
+Portrait
+Post-mortem
+Ruins
+Selfie
+space selfie
+Social documentary
+Sports
+Still life
+Stock
+Straight photography
+Street
+Underwater
+Vernacular
+Wedding
+Wildlife
+Techniques
+Afocal
+Blur
+Bokeh
+Bracketing
+Brenizer
+Burst mode
+Combination printing
+Contre-jour
+Crittercam (Pigeon photography)
+ETTR
+Fill flash
+Focus stacking
+Hand-colouring
+Harris shutter
+High-speed
+Holography
+Infrared
+Intentional camera movement
+Kirlian
+Kite aerial
+Lo-fi photography
+Lomography
+Long-exposure
+Luminogram
+Macro
+Manipulation
+Mordançage
+Multiple exposure
+Multi-exposure HDR capture
+Night
+Panning
+Panoramic
+Photogram
+Photomontage
+Pre-release capture
+Print toning
+Redscale
+Remote
+Rephotography
+Rollout
+Scanography
+Schlieren photography
+Sabattier effect
+Slow motion
+Stereoscopy
+Stopping down
+Strip
+Slit-scan
+Sprocket hole
+Sun printing
+Tilt–shift
+Miniature faking
+Time-lapse
+Ultraviolet
+Vignetting
+Xerography
+Zoom burst
+Composition
+Diagonal method
+Framing
+Headroom
+Lead room
+Rule of thirds
+Simplicity
+Golden triangle (composition)
+History
+Timeline of photography technology
+Albumen print
+Ambrotype
+Analog (film) photography
+Autochrome Lumière
+Calotype
+Camera obscura
+Daguerreotype
+Dufaycolor
+Heliography
+Lippmann plate
+Painted photography backdrops
+Photography and the law
+Photographic plate
+Salt print
+Tintype
+Visual arts
+Regional
+Albania
+Australia
+Bangladesh
+Canada
+China
+Colombia
+Denmark
+Greece
+India
+Japan
+Korea
+Luxembourg
+New Zealand
+Norway
+Philippines
+Serbia
+Slovenia
+Sudan
+Taiwan
+Turkey
+Ukraine
+United States
+Uruguay
+Uzbekistan
+Vietnam
+Digital photography
+Digital camera
+DSLR
+MILC
+camera back
+Digiscoping
+Comparison of digital and film photography
+Film scanner
+Image sensor
+CMOS APS
+CCD
+Three-CCD camera
+Foveon X3 sensor
+Photo response non-uniformity
+Image sharing
+Pixel
+Color photography
+Print film
+Chromogenic print
+Reversal film
+Color management
+color space
+primary color
+CMYK color model
+RGB color model
+Photographic
+processing
+Anthotype
+Bleach bypass
+C-41 process
+Carbon print
+Collodion process
+Cross processing
+Cyanotype
+Developer
+Digital image processing
+Dye coupler
+E-6 process
+Fixer
+Gelatin silver print
+Gum printing
+Instant film
+K-14 process
+Photogravure
+Print permanence
+Push processing
+Salt print
+Stop bath
+Lists
+Largest photographs
+Most expensive photographs
+Museums devoted to one photographer
+Photographs considered the most important
+Photographers
+Norwegian
+Polish
+street
+women
+Photography periodicals
+Related
+Conservation and restoration of photographs
+film
+photographic plates
+Polaroid art
+Stereoscopy
+Say cheese
+Retrieved from "https://en.wikipedia.org/w/index.php?title=CMYK_color_model&oldid=1390548665"
+Categories:
+Color space
+Printing
+Printing terminology
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Commons category link is on Wikidata
+This page was last edited on 9 December 2026, at 22:16 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+CMYK color model
+65 languages
+Add topic

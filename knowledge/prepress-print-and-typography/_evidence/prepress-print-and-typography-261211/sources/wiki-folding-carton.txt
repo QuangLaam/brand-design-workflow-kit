@@ -1,0 +1,483 @@
+Source-URL: https://en.wikipedia.org/wiki/Folding_carton
+Fetched: 2026-12-11T12:41:19+00:00
+
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Invention and development
+2
+Product characteristics
+3
+Opening
+4
+See also
+5
+References
+Toggle the table of contents
+Folding carton
+3 languages
+فارسی
+Türkçe
+Українська
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Type of paperboard packaging
+Variety of cartons
+The folding carton created the packaging industry as it is known today, beginning in the late 19th century.[1][2][3] The process involves folding carton made of paperboard that is printed, laminated, cut, then folded and glued. The cartons are shipped flat to a packager,[4] which has its own machinery to fold the carton into its final shape as a container for a product.[5] Some styles of folding cartons can be made of E-flute or micro-flute corrugated fiberboard.[6]
+The folding carton industry does not figure importantly in world trade, although the United States exports considerable quantities of canned foods and other products in folding cartons. The volume of folding carton exports shipped flat is relatively low, amounting to less than 0.5 percent of U.S. production.[7]
+Invention and development
+[edit]
+Typical blank for folding carton
+In the 1840s, cartons were made by hand and held together with tacks and string, and used only for expensive items (such as jewelry).[8] Although Charles Henry Foyle is described by some as the "inventor" of the paper carton, mass production of the cartons was invented, partly by accident, at the Robert Gair Company in Brooklyn, New York. Machinery at the end of the press had been set up carelessly by a pressman, and machinery cut through the material. This ruined the press but gave them an idea: printing and cutting could be done with one machine. Previously, cutting of printed cardboard had been done manually. From the mistake in 1879, Gair developed a process for mass production of boxes.[9] In 1897, the National Biscuit Company (Nabisco) became the first large company to adopt the new cartons, for Uneeda Biscuits.[10]
+Folding carton of athletic gear; 1930
+Other manufacturers soon followed. With inexpensive packaging now even common items could be placed in a showy carton and each carton became its own advertisement. The product was also protected, and the contents had a longer shelf life. This trend was to continue with force, through the 20th century. This could be seen as a contributing factor in the so-called 'throwaway' culture of America. The environmental impact of product packaging has gained attention from consumers and businesses alike, and this awareness has created a steady trend since the mid to late 1990s, on the part of manufacturers, to use recycled material and/or reduce overall materials usage.
+Product characteristics
+[edit]
+Folding carton with circular security tape seal
+Partially open carton showing tuck flap and locking tab (tongue)
+Folding cartons was an estimated $141.1 billion industry in 2024.[11] Typically, cylinder board made from pulp from reprocessed scrap paper is used for most packages. Cartons for food are made from a higher grade and lighter solid sulfate board with plastic coating. Because of the limitations of cutting machinery, the thickness of the board is limited to 0.81 mm (0.032 in), and folding cartons are generally limited to holding a few pounds or kilograms of material. Hundreds of design options are available.[12]
+Folding cartons are frequently tall and wide but very thin. For example a typical breakfast cereal box has a poor material to volume ratio and is very inefficient; it is wasteful and can be considered overpackaging. Package designers are aware of this opportunity to save packaging costs, materials, and waste but marketing and merchandising people want the "billboard" style package for advertising and graphics. An optimized folding carton would use much less paperboard for the same volume of cereal, but with reduced room for graphics.[13]
+Cartons need to be compatible with the expected packaging machinery; cartoner, conveyors, etc. Some factors can be simulated;[14] others might need a finite element analysis or an experimental process capability study.[15]
+Opening
+[edit]
+Opening a carton can be accomplished by opening an access flap, cutting, use of tear tapes or perforations.[16]
+See also
+[edit]
+Cartoning machine
+Digifold
+Oyster pail
+Tetra Pak
+Elopak
+References
+[edit]
+↑ Conference, National Food Processors Association (U S. ) (1984). Packaging Alternatives for Food Processors: Proceedings of the National Food Processors Association Conference, April 25–26, 1984, Washington, D.C. Food Processors Institute. p. 31. ISBN 978-0-937774-11-3.
+↑ Sand, Claire (2010). The Packaging Value Chain. DEStech Publications, Inc. p. 52. ISBN 978-1-60595-002-0.
+↑ Yam, Kit L. (2010-01-05). The Wiley Encyclopedia of Packaging Technology. John Wiley & Sons. p. 234. ISBN 978-0-470-54138-8.
+↑ NATARAJAN, S.; GOVINDARAJAN, M.; KUMAR, B. (2014-10-21). FUNDAMENTALS OF PACKAGING TECHNOLOGY. PHI Learning Pvt. Ltd. p. 37. ISBN 978-81-203-5054-0.
+↑ Obolewicz, P (22 September 2009), "Cartons, Folding", in Yam, K L (ed.), Encyclopedia of Packaging Technology, Wiley, pp. 234–241, ISBN 978-0-470-08704-6 {{citation}}: More than one of |publication-date= and |date= specified (help)
+↑ Pidl, R. (2022). "The Effect of Side Wall Cutout Sizes on Corrugated Box Compression Strength". Applied Sciences. 12 (14): 6939. doi:10.3390/app12146939. the so-called microflute is increasingly being used, with the letters E and F.
+↑ U.S. Industrial Outlook. Business and Defense Services Administration. 1970. p. 41.
+↑ Hanlon, Joseph F. (1984). Handbook of Package Engineering. McGraw-Hill. p. 12. ISBN 978-0-07-025994-2.
+↑ Barron's National Business and Financial Weekly. Barron's. 1958. p. 13.
+↑ Cahn, William L. Out of the cracker barrel; the Nabisco story, from animal crackers to zuzus.
+↑ "Folding Carton Packaging Market (2025 - 2030)". www.grandviewresearch.com. 2025. Retrieved 2025-10-18.
+↑ Roth, L (2012). The Packaging Designer's Book of Patterns, 4th Edition. European Carton Makers Association. ISBN 9781118134153.
+↑ Fitzgerald (August 2004). "Cereal Box Design" (PDF). Tech Directions: 22. Retrieved 4 November 2021.
+↑ Sirkett, D M (2006), "Simulating the behaviour of folded cartons during complex packing operations", Proceedings Mechanical Engineering Science, 220, retrieved 12 June 2024
+↑ Hicks, B J (2009). "A Finite Element-Based Approach for Whole-System Simulation of Packaging Systems for their Improved Design and Operation" (PDF). Packaging Technology and Science. 22 (4): 209–227. doi:10.1002/pts.846. Retrieved 12 June 2024.
+↑ Wang, Di; Changfeng, Ge (2017). "Opening of Perforated Folding Cartons: From the Field to Testing". Packaging Technology and Science. 30 (8): 411–425. doi:10.1002/pts.2266. S2CID 96493818.
+Hanlon, Kelsey, and Forcinio; Handbook of Package Engineering (CRC Press, 1998)
+Soroka, W, "Fundamentals of Packaging Technology", IoPP, 2002, ISBN 1-930268-25-4
+Yam, K. L., "Encyclopedia of Packaging Technology", John Wiley & Sons, 2009, ISBN 978-0-470-08704-6
+PPP-B-566E, FEDERAL SPECIFICATION: BOXES, FOLDING, PAPERBOARD (02 AUG 1974)
+v
+t
+e
+Packaging
+General
+topics
+Active packaging
+Child-resistant packaging
+Contract packager
+Edible packaging
+Modified atmosphere/modified humidity packaging
+Overpackaging
+Package delivery
+Package pilferage
+Package testing
+Package theft
+Packaging engineering
+Resealable packaging
+Reusable packaging
+Reuse of bottles
+Shelf life
+Shelf-ready packaging
+Shelf-stable
+Sustainable packaging
+Tamper-evident
+Tamper resistance
+Wrap rage
+Product
+packages
+Alternative wine closure
+Ammunition box
+Banana box
+Beer bottle
+Box wine
+Case-ready meat
+Coffee bag
+Cosmetic packaging
+Currency packaging
+Disposable food packaging
+Drink can
+Egg carton
+Evidence packaging
+Field ration
+Flour sack
+Foam food container
+Food packaging
+Fuel container
+Gas cylinder
+Glass milk bottle
+Growler
+Juicebox
+Low plastic water bottle
+Luxury packaging
+Milk bag
+Milk churn
+Optical disc packaging
+Oyster pail
+Popcorn bag
+Pharmaceutical packaging
+Pizza box
+Plastic milk container
+Purdue Improved Crop Storage bags
+Sand bag
+Seasonal packaging
+Self-heating food packaging
+Screw cap (wine)
+Single-serve coffee container
+Spray paint
+Toothpaste pump dispenser
+Unit dose
+Water bottle
+Wine bottle
+Containers
+Aerosol spray dispenser
+Aluminium bottle
+Aluminum can
+Ampoule
+Antistatic bag
+Bag-in-box
+Bag
+Barrel
+Biodegradable bag
+Blister pack
+Boil-in-bag
+Bottle
+Box
+Bulk box
+Cage
+Case
+Carboy
+Carton
+Chub
+Clamshell
+Corrugated box design
+Crate
+Disposable cup
+Drum
+Endcap
+Envelope
+Euro container
+Flexible intermediate bulk container
+Flexible tank
+Folding carton
+Glass bottle
+Gunny sack
+Inhaler
+Insulated shipping container
+Intermediate bulk container
+Jar
+Jerrycan
+Jug
+Keg
+Mesh bag
+Multilayered packaging
+Multi-pack
+Packet (container)
+Padded envelope
+Pail
+Paper bag
+Paper sack
+Plastic bag
+Plastic bottle
+Retort pouch
+Salvage drum
+Sachet
+Water sachet
+Security bag
+Shipping container
+Shipping tube
+Skin pack
+Soy sauce fish
+Spray bottle
+Squround
+Stand-up pouch
+Steel and tin cans
+Tetra Brik
+Thermal bag
+Tub (container)
+Tube
+Unit load
+Vial
+Wooden box
+Materials
+and
+components
+Adhesive
+Aluminium foil
+Bail handle
+Bioplastic
+Biodegradable plastic
+BoPET
+Bubble wrap
+Bung
+Cellophane
+Closure
+Coated paper
+Coating
+Coextrusion
+Container glass
+Corrugated fiberboard
+Corrugated plastic
+Cushioning
+Desiccant
+Double seam
+Flip-top
+Foam peanut
+Gel pack
+Hot-melt adhesive
+Humidity indicator card
+Kraft paper
+Label
+Lid
+Linear low-density polyethylene
+Liquid packaging board
+Living hinge
+Low-density polyethylene
+Meat absorbent pad
+Metallised film
+Modified atmosphere
+Molded pulp
+Nonwoven fabric
+Overwrap
+Oxygen scavenger
+Package handle
+Packaging gas
+Pallet
+Paper
+Paper pallet
+Paperboard
+Plastic-coated paper
+Plastic film
+Plastic pallet
+Plastic wrap
+Polyester
+Polyethylene
+Polypropylene
+Pressure-sensitive tape
+Pump dispenser
+Screw cap
+Screw cap (wine)
+Security printing
+Security tape
+Shock detector
+Shock and vibration data logger
+Shrink wrap
+Slip sheet
+Staple (fastener)
+Strapping
+Stretch wrap
+Susceptor
+Tamper-evident band
+Tear tape
+Temperature data logger
+Time temperature indicator
+Tinplate
+Velostat
+Processes
+Aseptic processing
+Authentication
+Automatic identification and data capture
+Blow fill seal
+Blow molding
+Calendering
+Canning
+Coating
+Containerization
+Converting
+Corona treatment
+Curtain coating
+Die cutting
+Die forming (plastics)
+Electronic article surveillance
+Extrusion
+Extrusion coating
+Flame treatment
+Glass production
+Graphic design
+Hazard analysis and critical control points
+Hermetic seal
+Induction sealing
+Injection moulding
+Lamination
+Laser cutting
+Molding
+Package tracking
+Papermaking
+Plastic extrusion
+Plastic welding
+Printing
+Product development
+Production control
+Quality assurance
+Radio-frequency identification
+Roll slitting
+Shearing (manufacturing)
+Thermoforming
+Track and trace
+Ultrasonic welding
+Vacuum forming
+Vacuum packaging
+Verification and validation
+Machinery
+Barcode printer
+Barcode reader
+Bottling line
+Calender
+Can seamer
+Cap torque tester
+Cartoning machine
+Case sealer
+Check weigher
+Conveyor system
+Drum pump
+Extended core stretch wrapper
+Filler
+Heat gun
+Heat sealer
+Industrial robot
+Injection molding machine
+Label printer applicator
+Lineshaft roller conveyor
+Logistics automation
+Material-handling equipment
+Mechanical brake stretch wrapper
+Multihead weigher
+Orbital stretch wrapper
+Packaging machinery
+Pallet inverter
+Palletizer
+Rotary wheel blow molding systems
+Seed-counting machine
+Shrink tunnel
+Staple gun
+Tape dispenser
+Turntable stretch wrapper
+Vertical form fill sealing machine
+Environment,
+post-use
+Biodegradation
+Can collecting
+Closed-loop box reuse
+Environmental engineering
+Extended producer responsibility
+Glass recycling
+Industrial ecology
+Life-cycle assessment
+Litter
+Packaging waste
+Paper recycling
+PET bottle recycling
+Plastic recycling
+Recycling
+Reusable packaging
+Reverse logistics
+Source reduction
+Sustainable packaging
+Waste management
+Category: Packaging
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Folding_carton&oldid=1379032344"
+Categories:
+Containers
+Paperboard packaging
+19th-century inventions
+Hidden categories:
+Articles with short description
+Short description matches Wikidata
+CS1 errors: redundant parameter
+This page was last edited on 7 October 2026, at 14:10 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Folding carton
+3 languages
+Add topic

@@ -69,10 +69,10 @@ Generate original visual study panel(s) translating each reference's **specific 
 - Create **original interpretations** — borrow formal art direction, never imitate or copy the reference brand's assets or literal product trade dress.
 - Keep `ImagePaths <= 3` per `image-generator` call (reference approved brand mark/board + clean source cue).
 
-#### Photography Framing & Copy-Visual Discipline
-- **Intentional Face-ism Ratio:** Control the head-to-body crop ratio deliberately in human subjects (tight facial crops emphasize intellect, character, and authority; full-body crops emphasize action, apparel, or setting) while avoiding unconscious gender-crop bias.
-- **Orientation Integrity:** Never force horizontal compositions into vertical crops (or vice versa) when doing so breaks focal balance; re-compose natively for the target frame.
-- **Complement Copy, Never Repeat It (`Anti-Flash-Card`):** Pair visual studies with headlines that extend meaning or create tension rather than repeating literal nouns like flash cards.
+#### Photography Framing & Copy-Visual Rules
+- **Declared `Face-ism` Tier (Gender-Consistent):** For any human subject, lock framing to either **Headshot (`head >= 50%` of subject height)** for authority/expertise focus or **Body/Environment (`head <= 25%` of subject height)** for apparel/action/setting focus, applying the **same tier across all genders** in the study.
+- **Orientation Match (`0` Cross-Axis Center Crops):** Match source composition orientation to panel orientation (`W > H` → landscape; `H > W` → portrait); **never** crop a horizontal composition into a vertical panel (or vice versa) — re-stage natively for the target aspect ratio.
+- **Zero Noun-Echo Copy (`Anti-Flash-Card`):** Panel headlines/captions **MUST NOT** repeat the literal noun of the depicted object (e.g., showing a cup with copy `"Cup"` / `"Coffee"`); state the outcome, ritual, or contrast instead.
 
 Assemble the single labelled `A–C` creative review board deterministically:
 ```bash
