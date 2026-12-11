@@ -1,12 +1,33 @@
-# Brand Design Workflow Kit (Art Director Brain + Surface Production Engine)
+# 5 stages. 5 hard gates. Pure-&lt;path&gt; SVGs.
 
-[![Kit Engine CI](https://github.com/QuangLaam/brand-design-workflow-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/QuangLaam/brand-design-workflow-kit/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Python 3.10+ | stdlib + Pillow](https://img.shields.io/badge/Python-3.10%2B%20%7C%20stdlib%20%2B%20Pillow-3776AB.svg)](#testing-contributing--license)
+### Brand Design Workflow Kit (`brand-design`)
 
-A hard-gated **AI Agent Brand Identity Workflow Kit** that transforms either a raw moodboard (Finder folders, Pinterest drops, `NOTES.md`, or local `.library` Eagle archives) **or** a zero-moodboard text brief into **taste-matched brand concepts, pure-`<path>` SVG suites, offline Google Fonts packages, W3C DTCG design tokens (`tokens/brand-tokens.json`, `tokens/tokens.css`, `DESIGN.md`), CMYK/CVD accessibility proofs, and optional Post-Stage 5 read-only Applied Visual Studies**.
+**Ref-grounded Taste Contracts, decoupled Stage 3A peer critique, deterministic Google Font subset verification, Gate 4 Overlay IoU >= 85% pure-`<path>` SVGs, W3C DTCG tokens, and Machado CVD proofs.**
 
-Compatible out of the box with **Google Antigravity**, **Claude Code** (`CLAUDE.md` + `.claude-plugin/`), **OpenAI Codex** (`.codex-plugin/`), **Cursor**, and any agent supporting self-contained `.agents/skills/` packages.
+Transform raw moodboards (Finder folders, Pinterest drops, `NOTES.md`, or `.library` Eagle archives) or zero-moodboard text briefs into audited brand identities across a hard-gated 5-stage pipeline—compatible with **Google Antigravity**, **Claude Code**, **OpenAI Codex**, and **Cursor**.
+
+<p align="center">
+  <img src="docs/images/cover.png" alt="Brand Design Workflow Kit — 3-Stage Studio Showcase" width="840">
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-202020?style=flat-square&labelColor=202020&color=444444" alt="MIT License"></a>
+  <a href="https://github.com/QuangLaam/brand-design-workflow-kit/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Kit_Engine-202020?style=flat-square&labelColor=202020&color=444444" alt="Kit Engine CI"></a>
+  <img src="https://img.shields.io/badge/Antigravity_%C2%B7_Claude_Code_%C2%B7_Codex_%C2%B7_Cursor-skill-202020?style=flat-square&labelColor=202020&color=444444" alt="Compatible agents">
+  <img src="https://img.shields.io/badge/Python-3.10%2B_%7C_stdlib_%2B_Pillow-202020?style=flat-square&labelColor=202020&color=444444" alt="Python 3.10+">
+  <a href="https://quanglaam.github.io/brand-design-workflow-kit/"><img src="https://img.shields.io/badge/live_docs-GitHub_Pages-202020?style=flat-square&labelColor=202020&color=444444" alt="Live GitHub Pages"></a>
+</p>
+
+<p align="center">
+  <strong>Live Interactive Pages (GitHub Pages):</strong>
+  <a href="https://quanglaam.github.io/brand-design-workflow-kit/">Landing Page &amp; 5-Gate Pipeline</a> ·
+  <a href="https://quanglaam.github.io/brand-design-workflow-kit/demo/gallery.html">Case-Study &amp; Pure-&lt;path&gt; SVG Workbench</a> ·
+  <a href="https://quanglaam.github.io/brand-design-workflow-kit/assets/brand-design-promo.html">15s Interactive Film (<code>window.seek(t)</code>)</a>
+</p>
+
+<p align="center">
+  <a href="#why-unified-brand-design--exemplary-taste-parity">Why this exists</a> · <a href="#15-second-motion-showreel-120-bpm--60fps-3x-tmix--bw--50-shades-of-gray">15s Showreel</a> · <a href="#master-skill-contents-agentsskillsbrand-design">Skill &amp; Scripts</a> · <a href="#quickstart--cross-runtime-installation">Quickstart</a> · <a href="#testing-contributing--license">Tests &amp; License</a>
+</p>
 
 ---
 
@@ -28,6 +49,13 @@ flowchart LR
     S4 ==>|"🛑 Gate 4<br>Approve Master Diff"| S5["5. SVG Suite, Fonts,<br>W3C Tokens & CVD/CMYK Proof"]
     S5 -.->|"Optional Post-Stage 5<br>SHA-256 Read-Only Seal"| S6["Applied Visual Studies<br>(1–3 Primary Refs → A–C Board)"]
 ```
+
+### 15-Second Motion Showreel (`120 BPM` · `60fps 3x tmix` · `B&W + 50 Shades of Gray`)
+
+<p align="center">
+  <a href="docs/assets/brand-design-promo.mp4"><img src="docs/assets/brand-design-promo.gif" alt="Brand Design Workflow Kit 15-second 120BPM monochrome showreel" width="840"></a><br>
+  <sub><a href="docs/assets/brand-design-promo.mp4"><b>Download 1080p 60fps Showreel (MP4)</b></a> · <a href="docs/assets/brand-design-promo.html"><b>Open Interactive Film <code>window.seek(t)</code> HTML</b></a> · <a href="https://quanglaam.github.io/brand-design-workflow-kit/demo/gallery.html"><b>Open SVG &amp; CVD Workbench</b></a></sub>
+</p>
 
 ---
 

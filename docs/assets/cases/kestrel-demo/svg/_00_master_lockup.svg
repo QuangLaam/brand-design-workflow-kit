@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <g id="symbol">
+    <path id="kestrel_frame" fill="#0F172A" fill-rule="evenodd" d="M 30 30 H 170 V 170 H 30 Z M 60 60 V 140 H 140 V 60 Z"/>
+    <path id="kestrel_beacon" fill="#EA580C" d="M 80 80 H 120 V 120 H 80 Z"/>
+  </g>
+</svg>
