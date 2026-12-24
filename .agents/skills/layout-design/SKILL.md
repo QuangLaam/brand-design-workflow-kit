@@ -8,10 +8,10 @@ description: >-
 
 # Dàn trang (bản nháp 0.1)
 
-**Trạng thái: nháp.** Rút ra từ một job duy nhất: một proposal A4 dạng template. Chưa chạy thử ở job thứ hai. Mỗi luật mang một nhãn:
+**Trạng thái: nháp.** Rút ra từ một job duy nhất: một proposal A4 dạng template. Đã chạy thử trên một [ví dụ hư cấu](../../../examples/lo-may-brochure/README.md), chưa chạy ở job thứ hai của khách. Mỗi luật mang một nhãn:
 
 - **[Duyệt]** designer đã chọn hoặc duyệt.
-- **[Đã thấy]** xảy ra thật ở job đầu, chưa biết job khác có vậy không.
+- **[Đã thấy]** xảy ra thật ở job đầu hoặc ở ví dụ (dòng ghi "Lò Mây"), chưa biết job khác có vậy không.
 - **[Giả định]** chưa có bằng chứng. Nói rõ với designer khi dùng tới.
 
 ## Nguyên tắc

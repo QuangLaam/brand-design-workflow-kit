@@ -1,6 +1,6 @@
 # Danh sách kiểm tra
 
-Mỗi dòng ở phần 1–3 sinh ra từ một lỗi hoặc rủi ro thật ở job đầu. Kiểm cả PDF lẫn file sửa được.
+Mỗi dòng ở phần 1–3 sinh ra từ một lỗi hoặc rủi ro thật ở job đầu; dòng ghi **(Lò Mây)** đến từ [ví dụ hư cấu](../../../../examples/lo-may-brochure/README.md). Kiểm cả PDF lẫn file sửa được.
 
 ## 1. Chữ
 
@@ -9,11 +9,15 @@ Mỗi dòng ở phần 1–3 sinh ra từ một lỗi hoặc rủi ro thật ở
 - [ ] **Tìm chữ nằm ngoài khổ giấy.** Công cụ đọc PDF thường bỏ qua phần này nên báo "không tràn" sai: phải bật chế độ đọc cả ngoài trang.
 - [ ] Dòng cạnh hình không còn một từ lẻ, không hở chữ quá rộng.
 - [ ] Cỡ chữ cùng một kiểu phải bằng nhau ở PDF và file sửa được.
+- [ ] **Đo cỡ chữ thật trong PDF**, so với cỡ đã đặt. Khổ giấy đúng và đủ chữ vẫn có thể là trang bị thu nhỏ: Chrome tự thu khi nội dung rộng hơn trang, tiêu đề 50 pt chỉ còn 33 pt. **(Lò Mây)**
+- [ ] **PDF để in không có font Type 3.** Font biến thiên có thể bị đổi thành Type 3 khi xuất; khi đó dùng bản tĩnh của font. **(Lò Mây)**
+- [ ] **Tiêu đề chữ hoa nhiều dòng: soi từng cặp dòng** xem dấu dưới của dòng trên có chạm dấu trên của dòng dưới không (dấu nặng của "MỘT" chạm dấu sắc của "ĐÁM"). **(Lò Mây)**
 
 ## 2. Trang
 
 - [ ] **Số in trên trang = mục lục = trang mở chương**, kiểm trong phần mềm thật. Affinity đếm trang đôi là một trang, nên các trang sau đó bị lệch một nếu không đặt lại số.
 - [ ] Trang đôi rơi đúng trái–phải.
+- [ ] **Đo khoảng cách từ chữ tới nếp gấp**, không chỉ tới mép giấy, nhất là chữ bám theo hình nằm vắt qua hai trang. **(Lò Mây)**
 - [ ] Liên kết mục lục chạy đúng.
 - [ ] Trang giữ yên không đổi ngoài phần đã báo.
 - [ ] Ghép trang mẫu vào bản đầy đủ xong thì kiểm lại chính các trang đó: kiểu chữ riêng có thể bị rơi khi ghép.

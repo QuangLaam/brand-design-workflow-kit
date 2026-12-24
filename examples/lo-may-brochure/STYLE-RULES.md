@@ -77,7 +77,7 @@ Mẫu thuộc thư viện riêng của designer nên không có hình trong repo
 | A5 một vật lớn mỗi trang đôi | Đạt ở 2–3. Trang 4–5 và 6 bày nhiều món nên không áp |
 | A7 giá và điều khoản giữ yên | Dùng nguyên, trang 7 |
 
-**Bài học mới, chưa đưa vào skill**
+**Bài học mới, đã đưa vào danh sách kiểm của skill**
 - Kiểm khoảng cách từ chữ tới nếp gấp, không chỉ tới mép giấy.
 - Đo cỡ chữ thật trong PDF. Khổ giấy đúng và chữ đủ vẫn có thể là trang bị thu nhỏ.
 - Font biến thiên có thể vào PDF thành Type 3.
