@@ -22,3 +22,6 @@ knowledge/**/.lock
 # Claude Code personal settings (.claude/skills stays tracked)
 .claude/settings.local.json
 .claude/worktrees/
+
+# Knowledge distilled from copyrighted books: local only
+knowledge/editorial-layout/

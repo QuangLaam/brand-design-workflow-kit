@@ -6,7 +6,8 @@ The standing workflow rules are imported from `AGENTS.md` below. Edit policy the
 
 ## Which kind of work is this?
 
-- **Brand work** (anything under `projects/<slug>/`): invoke the `brand-design` skill and follow the 5-Stage, 5-Gate workflow.
+- **Brand work** (logo, identity, packaging under `projects/<slug>/`): invoke the `brand-design` skill and follow the 5-Stage, 5-Gate workflow.
+- **Layout work** (multi-page documents under `projects/<slug>/`: proposals, brochures, reports, magazines): invoke the `layout-design` skill (draft) and follow its 4 approval points. The 5 gates, `BRIEF.md` and `gate_check.py` in `AGENTS.md` do not apply; the job's rules live in `<project_dir>/STYLE-RULES.md`. If a job needs both, or it is unclear which, ask.
 - **Kit engineering** (scripts, tests, docs, skill text): the gates do not apply; follow `CONTRIBUTING.md` and run the checks below.
 
 ## Claude Code tool mapping
@@ -20,7 +21,7 @@ The standing workflow rules are imported from `AGENTS.md` below. Edit policy the
 
 ## Repo layout notes
 
-- `.claude/skills/brand-design` is a symlink to `.agents/skills/brand-design`. Edit the files under `.agents/`.
+- `.claude/skills/brand-design` and `.claude/skills/layout-design` are symlinks into `.agents/skills/`. Edit the files under `.agents/`.
 - `scripts/gate_check.py` and `scripts/new_project.py` are thin wrappers; the real code is in `.agents/skills/brand-design/scripts/`.
 - `projects/*` is git-ignored client work with no git history to restore from: never force-add it, and look before overwriting or deleting.
 
