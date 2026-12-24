@@ -159,7 +159,8 @@ python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir>
 .
 ├── README.md
 ├── AGENTS.md                                              # Hard-Gate routing, Taste Contract & Turn-Boundary rules
-├── CLAUDE.md                                              # Thin Claude Code entry point → AGENTS.md
+├── CLAUDE.md                                              # Claude Code entry point (imports AGENTS.md)
+├── .claude/skills/brand-design                            # Symlink → .agents/skills/brand-design
 ├── pyproject.toml                                         # Python 3.10+ & Pillow package metadata
 ├── .claude-plugin/plugin.json                             # Claude Code plugin manifest
 ├── .codex-plugin/plugin.json                              # OpenAI Codex plugin manifest

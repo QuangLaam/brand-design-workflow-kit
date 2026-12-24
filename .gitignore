@@ -18,3 +18,7 @@ projects/*
 knowledge/**/_actions/.lock
 knowledge/**/.lock
 *.lock
+
+# Claude Code personal settings (.claude/skills stays tracked)
+.claude/settings.local.json
+.claude/worktrees/
