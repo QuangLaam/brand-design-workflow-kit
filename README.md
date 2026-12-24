@@ -9,7 +9,7 @@ Transform raw moodboards (Finder folders, Pinterest drops, `NOTES.md`, or `.libr
 | Skill | Use it for | Status |
 | :--- | :--- | :--- |
 | [`brand-design`](./.agents/skills/brand-design/SKILL.md) | Logos, brand identity, packaging concepts, pure-`<path>` SVG suites | Stable: scripts, tests, CI fixture, public case study |
-| [`layout-design`](./.agents/skills/layout-design/SKILL.md) | Multi-page documents: proposals, brochures, reports, magazines | **Draft 0.1:** written guide only, drawn from one job, no scripts yet |
+| [`layout-design`](./.agents/skills/layout-design/SKILL.md) | Multi-page documents: proposals, brochures, reports, magazines | **Draft 0.1:** written guide drawn from one job, plus one fictional [example](./examples/lo-may-brochure/README.md); the skill itself has no scripts yet |
 
 Everything below describes `brand-design` unless it says otherwise.
 
@@ -122,7 +122,13 @@ A seven-step guide for taking a client's text to a finished PDF plus an editable
 | [`references/rules.md`](./.agents/skills/layout-design/references/rules.md) | Type, grid, and art-direction rules, each labelled approved, seen once, or assumed |
 | [`references/checks.md`](./.agents/skills/layout-design/references/checks.md) | Checks for text, pages, and images before delivery |
 
-**Current limits:** the guide is written in Vietnamese, has been used on one A4 proposal, and has not been tried on a second job, on press, or in InDesign. The scripts that built that first job are not included.
+**Example:** [Lò Mây](./examples/lo-may-brochure/README.md) (Vietnamese), an 8-page A4 brochure for a fictional pottery workshop, with what was offered and chosen at each of the 4 approval points, the reading PDF, and an IDML file checked in Affinity.
+
+<p align="center">
+  <a href="./examples/lo-may-brochure/README.md"><img src="examples/lo-may-brochure/xem-truoc.png" alt="Lò Mây brochure: back cover, cover and three spreads" width="840"></a>
+</p>
+
+**Current limits:** the guide is written in Vietnamese and has been used on one A4 proposal and on the fictional brochure above. It has not been tried on a second client job, on press, or in InDesign. The scripts that built the proposal are not included; the ones in the example are specific to that brochure.
 
 ---
 
@@ -228,7 +234,8 @@ python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir>
 │   └── visual-study-translation/                          # Ontology-first Copyright, Trade-Dress & Formal Lever translation pack
 ├── examples/
 │   ├── design-os-games/                                   # End-to-end 5-Stage, 5-Gate DESIGN:OS Games case study
-│   └── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
+│   ├── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
+│   └── lo-may-brochure/                                   # layout-design example: fictional 8-page brochure (PDF, IDML, approval history)
 ├── tests/
 │   └── test_*.py                                          # Automated kit, tokens, wordmark, visual-study, packaging & README-sync suites
 └── projects/                                              # Git-ignored per-project workspaces
@@ -246,6 +253,7 @@ python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir>
 
 - **Full End-to-End Case Study — [**DESIGN:OS Games**](./examples/design-os-games/README.md) (`examples/design-os-games/`):** Reference curation, decoupled Stage 3A peer taste sheets, bilingual EN/VI Google Fonts verification, Gate 4 Overlay IoU diffing (`94.0%`, `22` symbol anchors), and `9/9` pure-`<path>` SVGs passing `--style geometric --strict-warn` with `0` warnings plus W3C DTCG tokens.
 - **Anonymized CI Fixture — [`examples/kestrel-demo/`](./examples/kestrel-demo/BRIEF.md):** Tracked Stage 1→5 reference project verified continuously in GitHub Actions CI (`gate_check.py --stage 5`, `verify_svg_suite.py audit --strict-warn`, and `render-proof`).
+- **Layout Example (Vietnamese) — [`examples/lo-may-brochure/`](./examples/lo-may-brochure/README.md):** Fictional 8-page brochure made with the draft `layout-design` skill: approval history, reading PDF, IDML, and its build scripts (these also need PyMuPDF and Google Chrome on macOS; not run in CI).
 
 ---
 
