@@ -30,6 +30,25 @@ Its supreme governing First Principle is **`Exemplary Taste Parity Before Produc
 
 ---
 
+## README Sync Rule (Every Large Commit)
+
+`README.md` is the public description of this repo and must match what is in it. A commit is **large** if it does any of these:
+
+- adds, removes, renames, or changes the status of a skill, script, knowledge pack, or example;
+- changes a workflow (stages, gates, approval points), a CLI flag, or how the kit is installed or run;
+- adds, removes, or moves a top-level file or folder.
+
+For a large commit:
+
+1. Update `README.md` **in the same commit**: intro, skill and script tables, commands, and `Repository Structure`. Read the whole file against the repo, not only the part you changed.
+2. State limits as they are. Something untried is called a draft; never describe planned work as if it exists.
+3. Run `python3 -m unittest tests.test_readme_sync`. It catches unnamed skills, scripts, packs, and broken links; it does **not** check whether the wording is true, so step 1 still applies.
+4. Keep client names and client work out of it.
+
+If a commit is not large, leave `README.md` alone.
+
+---
+
 ## Unified Master Skill Pipeline (`.agents/skills/brand-design/`)
 
 1. **Stage 1 — Source-Agnostic Reference Curation & Gate 1 Taste Interview (`references/01_*.md`):**

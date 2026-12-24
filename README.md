@@ -6,6 +6,13 @@
 
 Transform raw moodboards (Finder folders, Pinterest drops, `NOTES.md`, or `.library` Eagle archives) or zero-moodboard text briefs into audited brand identities across a hard-gated 5-stage pipeline—compatible with **Google Antigravity**, **Claude Code**, **OpenAI Codex**, and **Cursor**.
 
+| Skill | Use it for | Status |
+| :--- | :--- | :--- |
+| [`brand-design`](./.agents/skills/brand-design/SKILL.md) | Logos, brand identity, packaging concepts, pure-`<path>` SVG suites | Stable: scripts, tests, CI fixture, public case study |
+| [`layout-design`](./.agents/skills/layout-design/SKILL.md) | Multi-page documents: proposals, brochures, reports, magazines | **Draft 0.1:** written guide only, drawn from one job, no scripts yet |
+
+Everything below describes `brand-design` unless it says otherwise.
+
 <p align="center">
   <img src="docs/images/cover.png" alt="Brand Design Workflow Kit — 3-Stage Studio Showcase" width="840">
 </p>
@@ -26,7 +33,7 @@ Transform raw moodboards (Finder folders, Pinterest drops, `NOTES.md`, or `.libr
 </p>
 
 <p align="center">
-  <a href="#why-unified-brand-design--exemplary-taste-parity">Why this exists</a> · <a href="#15-second-motion-showreel-120-bpm--60fps-3x-tmix--bw--50-shades-of-gray">15s Showreel</a> · <a href="#master-skill-contents-agentsskillsbrand-design">Skill &amp; Scripts</a> · <a href="#quickstart--cross-runtime-installation">Quickstart</a> · <a href="#testing-contributing--license">Tests &amp; License</a>
+  <a href="#why-unified-brand-design--exemplary-taste-parity">Why this exists</a> · <a href="#15-second-motion-showreel-120-bpm--60fps-3x-tmix--bw--50-shades-of-gray">15s Showreel</a> · <a href="#master-skill-contents-agentsskillsbrand-design">Skill &amp; Scripts</a> · <a href="#layout-design-draft-agentsskillslayout-design">Layout Design (draft)</a> · <a href="#quickstart--cross-runtime-installation">Quickstart</a> · <a href="#testing-contributing--license">Tests &amp; License</a>
 </p>
 
 ---
@@ -38,7 +45,7 @@ Weak AI identity work fails in three places:
 2. **Artboard-First Failure:** A mark looks acceptable on a clean white artboard, then vanishes on dark liquid cups, gets hidden by the customer's hand, plugs shut on a rubber stamp, or breaks stacked Vietnamese diacritics (`ắ, ệ, ữ`).
 3. **Gate Skipping & Vector Drift:** Without deterministic CLI pre-flight guards (`gate_check.py`), script-rendered `1-bit` & overlay visual diffs (`build_peer_sheet.py`, `verify_svg_suite.py gate4-diff`), and real outline extraction (`font_to_svg_path.py`, `trace_organic_svg.py`), agents silently skip user decisions or hand-code distorted SVGs.
 
-This kit solves all three with **One Unified Master Skill (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..06_*.md`), backed by **`13` self-contained Python tools** (plus `2` thin root wrappers using Python 3.10+ stdlib + `Pillow`; Stage 4–5 SVG rasterization uses an installed system backend such as `rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) across a strict **5-Stage, 5-Gate Pipeline** plus an optional **Post-Stage 5 Read-Only Applied Visual Study** extension:
+This kit solves all three with **One Unified Master Skill for brand work (`.agents/skills/brand-design/`)** organized by progressive craft knowledge (`references/01..06_*.md`), backed by **`13` self-contained Python tools** (plus `2` thin root wrappers and `1` docs builder, using Python 3.10+ stdlib + `Pillow`; Stage 4–5 SVG rasterization uses an installed system backend such as `rsvg-convert`, ImageMagick, Chrome, or macOS `qlmanage`) across a strict **5-Stage, 5-Gate Pipeline** plus an optional **Post-Stage 5 Read-Only Applied Visual Study** extension:
 
 ```mermaid
 flowchart LR
@@ -90,6 +97,7 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 | :--- | :--- |
 | [`scripts/new_project.py`](./scripts/new_project.py) | Thin root wrapper mirroring `.agents/skills/brand-design/scripts/new_project.py` (scaffolds isolated `./projects/<slug>/` workspaces from [`templates/BRIEF.template.md`](./templates/BRIEF.template.md)) |
 | [`scripts/gate_check.py`](./scripts/gate_check.py) | Thin root wrapper mirroring `.agents/skills/brand-design/scripts/gate_check.py` (enforces Hard-Gate preconditions `--stage 2\|3a\|3b\|4\|5\|study` and Taste/Roster/Concept/Delivery locks) |
+| [`scripts/build_docs_demo.py`](./scripts/build_docs_demo.py) | Maintainer tool: rebuilds the GitHub Pages demo assets and `docs/images/cover.png`. Takes no flags and overwrites files in `docs/` as soon as it runs |
 | [`ingest_refs.py`](./.agents/skills/brand-design/scripts/ingest_refs.py) | Source-agnostic importer: raw drops, Finder subfolders/prefixes, `NOTES.md`, legacy `eagle_source_map.json`, optional `--from-eagle <.library>`, URL/SHA-256 dedup, and `--strict-supplemental` primary-source provenance guard |
 | [`build_moodboard.py`](./.agents/skills/brand-design/scripts/build_moodboard.py) | Lossless metadata merge, role-scoped `00_north_star/` buckets (with non-empty `palette_craft/` fallback), `aesthetic_lane` signals, `<150`-line digest, and interactive `moodboard.html` |
 | [`stage_clean_refs.py`](./.agents/skills/brand-design/scripts/stage_clean_refs.py) | Crops clean mark-only / wordmark-only anchors, enforces `ImagePaths <= 3` batch hygiene, and composites deterministic Stage 3B 2D specimen panels (`--compose-3b-panel`) |
@@ -101,6 +109,34 @@ Supports both **Geometric / `ttf_derived`** (constructed grids + `font_to_svg_pa
 | [`package_google_fonts.py`](./.agents/skills/brand-design/scripts/package_google_fonts.py) | Bundles offline `.ttf`, `OFL.txt`, `.woff2`, `fonts.css`, and client-ready `.zip` |
 | [`export_brand_tokens.py`](./.agents/skills/brand-design/scripts/export_brand_tokens.py) | Emits Stage 5 W3C DTCG `tokens/brand-tokens.json`, `tokens/tokens.css`, and Google Labs `DESIGN.md` for downstream UI/Figma handoff |
 | [`visual_study.py`](./.agents/skills/brand-design/scripts/visual_study.py) | Post-Stage 5 Read-Only Applied Visual Study engine: SHA-256 brand-kit integrity seal, search-budget & primary-source validator, trade-dress cloning guardrails, `A–C` board composer, `--critic-verdict` quality gate, `REPORT.md`, & `studies/history.json` dedup |
+
+---
+
+## Layout Design (Draft) (`.agents/skills/layout-design/`)
+
+A seven-step guide for taking a client's text to a finished PDF plus an editable file, covering both clean typesetting and art direction (cut-out images, text that follows a shape, one big idea per spread). It has its own **4 approval points** and does not use the 5 gates, `BRIEF.md`, or `gate_check.py`; each job keeps its rules in `projects/<slug>/STYLE-RULES.md`.
+
+| File | Purpose |
+| :--- | :--- |
+| [`SKILL.md`](./.agents/skills/layout-design/SKILL.md) | The seven steps, the approval points, and what must happen before "draft" is dropped |
+| [`references/rules.md`](./.agents/skills/layout-design/references/rules.md) | Type, grid, and art-direction rules, each labelled approved, seen once, or assumed |
+| [`references/checks.md`](./.agents/skills/layout-design/references/checks.md) | Checks for text, pages, and images before delivery |
+
+**Current limits:** the guide is written in Vietnamese, has been used on one A4 proposal, and has not been tried on a second job, on press, or in InDesign. The scripts that built that first job are not included.
+
+---
+
+## Knowledge Packs (`knowledge/`)
+
+[`knowledge/MAP.md`](./knowledge/MAP.md) (Vietnamese) routes each question to one guide.
+
+| Pack | Covers |
+| :--- | :--- |
+| [`knowledge/brand-tokens-handoff/`](./knowledge/brand-tokens-handoff/) | W3C DTCG tokens, WCAG 2.2 contrast, colour-vision simulation |
+| [`knowledge/prepress-print-and-typography/`](./knowledge/prepress-print-and-typography/) | CMYK ink and halftone limits, bleed and glue areas, signage scale, OpenType numerals, hyphenation |
+| [`knowledge/visual-study-translation/`](./knowledge/visual-study-translation/) | Copyright, trade dress, translating a reference into formal direction |
+
+`MAP.md` also lists an `editorial-layout` pack. It is distilled from copyrighted books, so it stays on the author's machine and those links do not open here.
 
 ---
 
@@ -127,6 +163,8 @@ Start Stage 1 (or Stage 2 Discovery if references/raw/ is empty), run the Gate 1
 ```
 
 ### Cross-Runtime & Standalone Installation
+Both plugin manifests point at `.agents/skills/`, so they include `layout-design` too. Only `CLAUDE.md` routes layout jobs to it automatically; in other runtimes, name `.agents/skills/layout-design/SKILL.md` in your prompt.
+
 | Runtime | Entry / Manifest | Skill Path |
 | :--- | :--- | :--- |
 | **Google Antigravity / Cursor** | [`AGENTS.md`](./AGENTS.md) | [`.agents/skills/brand-design/`](./.agents/skills/brand-design/SKILL.md) |
@@ -160,7 +198,9 @@ python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir>
 ├── README.md
 ├── AGENTS.md                                              # Hard-Gate routing, Taste Contract & Turn-Boundary rules
 ├── CLAUDE.md                                              # Claude Code entry point (imports AGENTS.md)
-├── .claude/skills/brand-design                            # Symlink → .agents/skills/brand-design
+├── CONTRIBUTING.md, LICENSE, NOTICE
+├── .claude/skills/{brand-design,layout-design}            # Symlinks → .agents/skills/
+├── .github/                                               # CI workflow, issue & PR templates
 ├── pyproject.toml                                         # Python 3.10+ & Pillow package metadata
 ├── .claude-plugin/plugin.json                             # Claude Code plugin manifest
 ├── .codex-plugin/plugin.json                              # OpenAI Codex plugin manifest
@@ -168,24 +208,31 @@ python3 .agents/skills/brand-design/scripts/visual_study.py finalize <study_dir>
 │   └── BRIEF.template.md                                  # Project brief template with 5-Gate Ledger & Taste Contract
 ├── scripts/
 │   ├── new_project.py                                     # Thin root wrapper → skill scripts/new_project.py
+│   ├── build_docs_demo.py                                 # Rebuilds docs/ demo assets (maintainers)
 │   └── gate_check.py                                      # Thin root wrapper → skill scripts/gate_check.py
 ├── .agents/
 │   └── skills/
-│       └── brand-design/                                  # Self-contained Unified Master Skill
-│           ├── SKILL.md                                   # Includes Runtime Capability Mapping table
-│           ├── templates/BRIEF.template.md                # Bundled brief template for standalone installs
-│           ├── references/01..06_*.md                     # Progressive-loaded Art Direction, Production & Visual Study guides
-│           └── scripts/                                   # 13 stdlib + Pillow tools + co-located tests/
+│       ├── brand-design/                                  # Self-contained Unified Master Skill
+│       │   ├── SKILL.md                                   # Includes Runtime Capability Mapping table
+│       │   ├── templates/BRIEF.template.md                # Bundled brief template for standalone installs
+│       │   ├── references/01..06_*.md                     # Progressive-loaded Art Direction, Production & Visual Study guides
+│       │   └── scripts/                                   # 13 stdlib + Pillow tools + co-located tests/
+│       └── layout-design/                                 # Draft: multi-page document layout (no scripts yet)
+│           ├── SKILL.md
+│           └── references/{rules,checks}.md
+├── docs/                                                  # GitHub Pages site, SVG workbench & showreel
 ├── knowledge/
+│   ├── MAP.md                                             # Routes each question to one guide
 │   ├── brand-tokens-handoff/                              # Ontology-first W3C DTCG, WCAG 2.2 & Machado CVD knowledge pack
+│   ├── prepress-print-and-typography/                     # Ontology-first CMYK, bleed, signage & OpenType pack
 │   └── visual-study-translation/                          # Ontology-first Copyright, Trade-Dress & Formal Lever translation pack
 ├── examples/
 │   ├── design-os-games/                                   # End-to-end 5-Stage, 5-Gate DESIGN:OS Games case study
 │   └── kestrel-demo/                                      # Tracked anonymized Stage 1→5 demo fixture for CI & users
 ├── tests/
-│   └── test_*.py                                          # Automated kit, tokens, wordmark, visual-study & packaging suites
-└── projects/                                              # Git-ignored per-brand workspaces
-    └── <slug>/
+│   └── test_*.py                                          # Automated kit, tokens, wordmark, visual-study, packaging & README-sync suites
+└── projects/                                              # Git-ignored per-project workspaces
+    └── <slug>/                                            # Brand project shown; layout jobs keep STYLE-RULES.md instead of BRIEF.md
         ├── BRIEF.md                                       # Single source of truth across chat sessions
         ├── references/                                    # raw/, 00_north_star/, 05_surface_benchmarks/, moodboard.html
         ├── concepts/                                      # drafts_*/, _locked_3a/, _peer_taste_sheet*.png, boards, _gate4_receipt.json, archived _00_master_*.svg

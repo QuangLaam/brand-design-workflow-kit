@@ -38,7 +38,7 @@ Please make sure every Pull Request preserves these four non-negotiable kit inva
    ```
 3. **Make Focused Changes & Add Tests:**
    - Update or add test cases in `tests/test_kit_engine.py` when changing script logic or gate behavior.
-   - Update `README.md` or `.agents/skills/brand-design/SKILL.md` if CLI flags or stage behavior change.
+   - Follow the **README Sync Rule** in [`AGENTS.md`](./AGENTS.md): large changes update `README.md` in the same commit. Update the skill's `SKILL.md` if CLI flags or stage behavior change.
 4. **Verify Locally Before Pushing:**
    ```bash
    python3 -m unittest discover -s tests -v
