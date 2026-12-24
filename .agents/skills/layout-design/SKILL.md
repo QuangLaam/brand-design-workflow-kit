@@ -36,6 +36,8 @@ Có 4 điểm duyệt. Tới mỗi điểm: đưa kết quả, hỏi **một** c
 - **Khách không có hình: tìm ý lớn trước khi chọn mẫu.** Lấy một vật có thật trong nội dung và cho nó đổi trạng thái qua các trang (nguyên, tháo rời, dựng lại). Nói cả điểm yếu của ý đó. [Đã thấy: Sách]
 - Số liệu trong bài cũng là hình: vẽ đúng tỉ lệ, cả trang có thể là biểu đồ. Không vẽ quá điều câu chữ nói. [Đã thấy: Sách]
 - Thiếu mẫu cho một vai thì tìm thêm, xem ảnh thật rồi mới chọn, và ghi link. Vai nào không có mẫu thì nói rõ. [Đã thấy: Sách]
+- **Số liệu và lời trích: mở nguồn gốc ra đọc**, không dựa vào đoạn tóm tắt ở trang tìm kiếm hay bài kể lại. Ghi link nguồn gốc cạnh con số. Không mở được thì ghi "chưa kiểm". [Duyệt]
+- **Tìm xong thì ghi điều chưa tìm ra** và chỗ các nguồn nói khác nhau, rồi đưa designer xem ở điểm duyệt 1. Không lấp chỗ trống bằng phỏng đoán. [Duyệt]
 - Designer đưa mẫu họ thích. Đo số thật (cột, lề, cỡ chữ, độ dày kẻ), không đoán bằng mắt.
 - Mỗi mẫu một vai: mẫu nào là chuẩn chính, mẫu nào chỉ cho tiêu đề, mẫu nào chỉ cho trang ảnh.
 - Xem mẫu cho **cả hai phần**: lưới chữ và art direction. [Đã thấy: job đầu chỉ xem lưới trước nên phải làm lại phần hình]
