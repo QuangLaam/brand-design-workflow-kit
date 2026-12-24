@@ -9,7 +9,7 @@ Transform raw moodboards (Finder folders, Pinterest drops, `NOTES.md`, or `.libr
 | Skill | Use it for | Status |
 | :--- | :--- | :--- |
 | [`brand-design`](./.agents/skills/brand-design/SKILL.md) | Logos, brand identity, packaging concepts, pure-`<path>` SVG suites | Stable: scripts, tests, CI fixture, public case study |
-| [`layout-design`](./.agents/skills/layout-design/SKILL.md) | Multi-page documents: proposals, brochures, reports, magazines | **Draft 0.1:** written guide drawn from one job, plus one fictional [example](./examples/lo-may-brochure/README.md); the skill itself has no scripts yet |
+| [`layout-design`](./.agents/skills/layout-design/SKILL.md) | Multi-page documents: proposals, brochures, reports, magazines | **Draft 0.2:** written guide drawn from two jobs (a proposal and a book chapter), plus one fictional [example](./examples/lo-may-brochure/README.md); the skill itself has no scripts yet |
 
 Everything below describes `brand-design` unless it says otherwise.
 
@@ -119,7 +119,7 @@ A seven-step guide for taking a client's text to a finished PDF plus an editable
 | File | Purpose |
 | :--- | :--- |
 | [`SKILL.md`](./.agents/skills/layout-design/SKILL.md) | The seven steps, the approval points, and what must happen before "draft" is dropped |
-| [`references/rules.md`](./.agents/skills/layout-design/references/rules.md) | Type, grid, and art-direction rules, each labelled approved, seen once, or assumed |
+| [`references/rules.md`](./.agents/skills/layout-design/references/rules.md) | Type, grid, and art-direction rules, each labelled approved, seen in practice, or assumed, with how it held up in the second job |
 | [`references/checks.md`](./.agents/skills/layout-design/references/checks.md) | Checks for text, pages, and images before delivery |
 
 **Example:** [Lò Mây](./examples/lo-may-brochure/README.md) (Vietnamese), an 8-page A4 brochure for a fictional pottery workshop, with what was offered and chosen at each of the 4 approval points, the reading PDF, and an IDML file checked in Affinity.
